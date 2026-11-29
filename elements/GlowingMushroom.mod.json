@@ -10,7 +10,7 @@
     "spacing": 2,
     "separation": 0,
     "restrictionBiomes": [
-      "CUSTOM:MushroomInfection"
+      "CUSTOM:MultiShroomyFields"
     ],
     "terrainAdaptation": "none",
     "generationStep": "SURFACE_STRUCTURES",

@@ -2,13 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "a"
+    "aa",
+    "aa"
   ],
   "key": {
     "a": "alternate_dimension:hemp"
   },
   "result": {
     "id": "alternate_dimension:weak_thread",
-    "count": 2
+    "count": 4
   }
 }

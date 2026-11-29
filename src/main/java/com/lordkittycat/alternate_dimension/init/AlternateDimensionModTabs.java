@@ -46,7 +46,6 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModBlocks.METEORITE_BLOCK.get().asItem());
 				tabData.accept(AlternateDimensionModItems.RATIONS.get());
 				tabData.accept(AlternateDimensionModBlocks.CLOUD_BLOCK.get().asItem());
-				tabData.accept(AlternateDimensionModBlocks.AERO_CORE.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.BUSH_LEAVES.get().asItem());
 				tabData.accept(AlternateDimensionModItems.HEMP_SEEDS.get());
 				tabData.accept(AlternateDimensionModItems.BARLEY_SEEDS.get());
@@ -121,11 +120,6 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModBlocks.GREEN_MUSHROOM_BLOCK.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.YELLOW_MUSHROOM_BLOCK.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.SHROOMIUM_ORE.get().asItem());
-				tabData.accept(AlternateDimensionModBlocks.HYDROGEN_PLASMA_BLOCK.get().asItem());
-				tabData.accept(AlternateDimensionModBlocks.HELIUM_PLASMA_BLOCK.get().asItem());
-				tabData.accept(AlternateDimensionModBlocks.HYDROGEN_PLASMA_PYROLITE_ORE.get().asItem());
-				tabData.accept(AlternateDimensionModBlocks.PLASMOLIUM_ORE.get().asItem());
-				tabData.accept(AlternateDimensionModItems.LIQUID_PLASMA_BUCKET.get());
 				tabData.accept(AlternateDimensionModBlocks.SHALE.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.SHALE_COBBLE.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.SHALE_ALUMINUM_ORE.get().asItem());
@@ -260,7 +254,9 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.PYROLITE_CHUNK.get());
 				tabData.accept(AlternateDimensionModItems.PYROBRICKS.get());
 				tabData.accept(AlternateDimensionModItems.TOOL_ROD.get());
+				tabData.accept(AlternateDimensionModItems.PUFF_FLUFF.get());
 				tabData.accept(AlternateDimensionModItems.CLOTH.get());
+				tabData.accept(AlternateDimensionModItems.ENCHANTED_LINEN.get());
 				tabData.accept(AlternateDimensionModItems.SCORCHED_BOWL.get());
 				tabData.accept(AlternateDimensionModItems.PINE_BOWL.get());
 				tabData.accept(AlternateDimensionModItems.REDWOOD_BOWL.get());
@@ -282,16 +278,6 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.RAW_METALMEAT.get());
 				tabData.accept(AlternateDimensionModItems.COOKED_METALMEAT.get());
 				tabData.accept(AlternateDimensionModItems.BLESSED_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.FROZEN_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.LIVING_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.CORRUPTED_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.CALCINATED_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.SPIKY_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.SANGUINE_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.HALLOWED_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.ECTOPLASMIC_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.ENCHANTED_FLESH.get());
-				tabData.accept(AlternateDimensionModItems.CHARRED_FLESH.get());
 				tabData.accept(AlternateDimensionModItems.VENOM_GLAND.get());
 				tabData.accept(AlternateDimensionModItems.STARDUST.get());
 				tabData.accept(AlternateDimensionModItems.BEETLE_SHELL.get());
@@ -309,10 +295,7 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.MANA_CRYSTAL.get());
 				tabData.accept(AlternateDimensionModItems.FRUIT_PASTE.get());
 				tabData.accept(AlternateDimensionModItems.FRUIT_SALAD.get());
-				tabData.accept(AlternateDimensionModItems.ROCKET.get());
 				tabData.accept(AlternateDimensionModItems.TERM.get());
-				tabData.accept(AlternateDimensionModItems.GOLDEN_BEEF.get());
-				tabData.accept(AlternateDimensionModItems.GOLDEN_STEAK.get());
 				tabData.accept(AlternateDimensionModItems.SAPPHIRE.get());
 				tabData.accept(AlternateDimensionModItems.TOPAZ.get());
 				tabData.accept(AlternateDimensionModItems.RUBY.get());
@@ -344,20 +327,17 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.PHOSPHORUS.get());
 				tabData.accept(AlternateDimensionModItems.PHOSPHORIUM_INGOT.get());
 				tabData.accept(AlternateDimensionModItems.HALLOWEEN_QUEST_DISC.get());
-				tabData.accept(AlternateDimensionModItems.ENCHANTED_LINEN.get());
 			}).withTabsBefore(ALTERNATE_DIMENSION_WORLD.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ALTERNATE_DIMENSION_EQUIPMENT = REGISTRY.register("alternate_dimension_equipment",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.alternate_dimension.alternate_dimension_equipment")).icon(() -> new ItemStack(AlternateDimensionModItems.BEETLE_SWORD.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(AlternateDimensionModItems.MATH_WORKBOOK.get());
 				tabData.accept(AlternateDimensionModItems.FUNCTION_BLASTER.get());
 				tabData.accept(AlternateDimensionModItems.SIGMA_NOTATOR.get());
-				tabData.accept(AlternateDimensionModItems.RPG.get());
 				tabData.accept(AlternateDimensionModItems.STARCALLER_SCEPTER.get());
 				tabData.accept(AlternateDimensionModItems.MINERS_PET.get());
 				tabData.accept(AlternateDimensionModItems.ADVENTURERS_PET.get());
 				tabData.accept(AlternateDimensionModItems.WARRIORS_PET.get());
 				tabData.accept(AlternateDimensionModItems.CHEESE_SWORD.get());
-				tabData.accept(AlternateDimensionModItems.SEED_GUN.get());
 				tabData.accept(AlternateDimensionModItems.BEETLE_SWORD.get());
 				tabData.accept(AlternateDimensionModItems.BEETLE_ARMOR_HELMET.get());
 				tabData.accept(AlternateDimensionModItems.BEETLE_ARMOR_CHESTPLATE.get());
@@ -365,7 +345,6 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.BEETLE_ARMOR_BOOTS.get());
 				tabData.accept(AlternateDimensionModItems.CRYONIC_SCIMITAR.get());
 				tabData.accept(AlternateDimensionModItems.BREADSTICK_LAUNCHER.get());
-				tabData.accept(AlternateDimensionModItems.ROMAN_SPEAR.get());
 				tabData.accept(AlternateDimensionModItems.NIGHT_VISION_ARMOR_HELMET.get());
 				tabData.accept(AlternateDimensionModItems.ENCHANTED_HELMET.get());
 				tabData.accept(AlternateDimensionModItems.ITEM_INCINERATOR.get());
@@ -408,9 +387,9 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModBlocks.HOME_BLOCK.get().asItem());
 				tabData.accept(AlternateDimensionModItems.PORTAL_WAND.get());
 				tabData.accept(AlternateDimensionModItems.MUSHROOM_CATALYST.get());
-				tabData.accept(AlternateDimensionModItems.SUN_IDOL.get());
 				tabData.accept(AlternateDimensionModItems.WRENCH.get());
 				tabData.accept(AlternateDimensionModItems.POSITION_CARD.get());
+				tabData.accept(AlternateDimensionModItems.DEATH_POS_CARD.get());
 				tabData.accept(AlternateDimensionModItems.MANA_METER.get());
 				tabData.accept(AlternateDimensionModItems.MANA_INSERTER.get());
 				tabData.accept(AlternateDimensionModBlocks.SPIKES.get().asItem());
@@ -457,9 +436,7 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModBlocks.SHALE_FURNACE.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.MANTLE_FURNACE.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.VERIDIUM_FURNACE.get().asItem());
-				tabData.accept(AlternateDimensionModBlocks.PLASMA_FURNACE.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.BLOCK_SHAPER_CASING.get().asItem());
-				tabData.accept(AlternateDimensionModItems.DEATH_POS_CARD.get());
 			}).withTabsBefore(ALTERNATE_DIMENSION_EQUIPMENT.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ALTERNATE_DIMENSION_DECOR = REGISTRY.register("alternate_dimension_decor",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.alternate_dimension.alternate_dimension_decor")).icon(() -> new ItemStack(AlternateDimensionModBlocks.ASTRAL_BRICKS.get())).displayItems((parameters, tabData) -> {
@@ -645,6 +622,9 @@ public class AlternateDimensionModTabs {
 			}).withTabsBefore(ALTERNATE_DIMENSION_UTILITIES.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ALTERNATE_DIMENSION_MOBS = REGISTRY.register("alternate_dimension_mobs", () -> CreativeModeTab.builder()
 			.title(Component.translatable("item_group.alternate_dimension.alternate_dimension_mobs")).icon(() -> new ItemStack(AlternateDimensionModItems.CORRUPTED_ELF_SPAWN_EGG.get())).displayItems((parameters, tabData) -> {
+				tabData.accept(AlternateDimensionModItems.PUFF_SPAWN_EGG.get());
+				tabData.accept(AlternateDimensionModItems.SHROOMITE_SPAWN_EGG.get());
+				tabData.accept(AlternateDimensionModItems.SKY_TURTLE_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.BEETLE_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.BEETLE_BRUTE_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.BEETLE_CHASER_SPAWN_EGG.get());
@@ -658,57 +638,14 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.ELF_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.CORRUPTED_ELF_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.DARK_WOLF_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.CLOUD_KITTY_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.CLOUDY_WOLF_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.SKY_TURTLE_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.LIFE_SPIRIT_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.FIRE_SPIRIT_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.ICE_SPIRIT_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.CANDY_SPIRIT_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.GOLDEN_COW_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.QUARTZ_COW_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.MANA_CRYSTAL_COW_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.ALUMINUM_COW_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.URANIUM_COW_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.EVILSTONE_COW_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.TITANIUM_COW_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.MYTHRIL_COW_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.SAPPHIRE_CHICKEN_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.RUBY_CHICKEN_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.TOPAZ_CHICKEN_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.ONYX_CHICKEN_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.KYANITE_CHICKEN_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.JADE_CHICKEN_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.TOURMALINE_CHICKEN_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.VIKING_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.ROMAN_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.SHROOMITE_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.SPORE_SPREADER_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.HALLOWED_ONE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.POSSESSED_ARMOR_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.ARMINIONITE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.FROSTY_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.PERMACHILL_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.OVERGROWN_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.VERDANT_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.CORRUPTED_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.CALCIFIED_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.IRON_GIANT_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.CACTUS_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.BLOOD_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.PUMPKIN_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.SPECTRAL_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.ENCHANTED_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.MAGMATIC_ZOMBIE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.HERO_ZOMBRINE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.SPIDER_HYDRA_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.INCENDIARY_SPIDER_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.VENOMOUS_SPIDER_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.ELECTRIFIED_SPIDER_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.AXIOMORPH_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.SURVIVALIST_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.FROSTFIRE_STEVE_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.MANA_NINJA_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.BASIC_GOODIE_BAG.get());
 				tabData.accept(AlternateDimensionModItems.ENCHANTED_GOODIE_BAG.get());
 				tabData.accept(AlternateDimensionModItems.METALLIC_GOODIE_BAG.get());
@@ -719,5 +656,6 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.FROSTY_GOODIE_BAG.get());
 				tabData.accept(AlternateDimensionModItems.UMBRAL_GOODIE_BAG.get());
 				tabData.accept(AlternateDimensionModItems.ANGELIC_GOODIE_BAG.get());
+				tabData.accept(AlternateDimensionModItems.MIMIC_SPAWN_EGG.get());
 			}).withTabsBefore(ALTERNATE_DIMENSION_DECOR.getId()).build());
 }

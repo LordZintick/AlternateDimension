@@ -100,20 +100,6 @@
               "count": 1
             }
           ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "alternate_dimension:frozen_flesh",
-          "weight": 4,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 3,
-                "max": 6
-              }
-            }
-          ]
         }
       ]
     },

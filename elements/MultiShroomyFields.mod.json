@@ -36,24 +36,24 @@
     "spawnInCaves": false,
     "spawnBiomeNether": false,
     "genTemperature": {
-      "min": -0.5,
+      "min": 0.15,
       "max": 0.5
     },
     "genHumidity": {
-      "min": -0.5,
+      "min": 0.15,
       "max": 0.5
     },
     "genContinentalness": {
       "min": 0.3,
-      "max": 1.0
-    },
-    "genErosion": {
-      "min": -0.5,
       "max": 0.5
     },
+    "genErosion": {
+      "min": -0.3,
+      "max": -0.15
+    },
     "genWeirdness": {
-      "min": -1.0,
-      "max": 1.0
+      "min": 0.3,
+      "max": 0.5
     },
     "genDepth": {
       "min": 0.2,

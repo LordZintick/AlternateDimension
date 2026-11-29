@@ -249,7 +249,7 @@
           }
         },
         {
-          "biome": "alternate_dimension:mushroom_infection",
+          "biome": "alternate_dimension:multi_shroomy_fields",
           "parameters": {
             "temperature": [
               0.15,

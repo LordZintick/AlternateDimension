@@ -1,6 +1,6 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "alternate_dimension:mushroom_infection",
+  "biomes": "alternate_dimension:multi_shroomy_fields",
   "features": "alternate_dimension:shroomium_ore",
   "step": "underground_ores"
 }

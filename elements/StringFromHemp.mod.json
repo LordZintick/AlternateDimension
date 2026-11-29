@@ -3,7 +3,7 @@
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "recipeRetstackSize": 2,
+    "recipeRetstackSize": 4,
     "group": "",
     "unlockingItems": [
       "CUSTOM:Hemp"
@@ -17,11 +17,11 @@
       "",
       "",
       "",
-      "",
+      "CUSTOM:Hemp",
       "CUSTOM:Hemp",
       "",
-      "",
-      "",
+      "CUSTOM:Hemp",
+      "CUSTOM:Hemp",
       ""
     ],
     "recipeReturnStack": "CUSTOM:WeakThread",

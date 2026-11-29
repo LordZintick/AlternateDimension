@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "alternate_dimension:puff_fluff"
+  },
+  "result": {
+    "id": "alternate_dimension:weak_thread",
+    "count": 3
+  }
+}
