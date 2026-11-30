@@ -103,6 +103,7 @@ public class AlternateDimensionModVariables {
 		clone.lastPouchOpened = original.lastPouchOpened;
 		clone.lastDeathPos = original.lastDeathPos;
 		clone.deathCount = original.deathCount;
+		clone.hasBeenGraced = original.hasBeenGraced;
 		if (!event.isWasDeath()) {
 			clone.mana = original.mana;
 		}
@@ -274,6 +275,7 @@ public class AlternateDimensionModVariables {
 		public double lastPouchOpened = 0;
 		public Vec3 lastDeathPos = Vec3.ZERO;
 		public double deathCount = 0;
+		public boolean hasBeenGraced = false;
 
 		@Override
 		public void serialize(ValueOutput output) {
@@ -287,6 +289,7 @@ public class AlternateDimensionModVariables {
 			output.putDouble("lastPouchOpened", lastPouchOpened);
 			output.store("lastDeathPos", Vec3.CODEC, lastDeathPos);
 			output.putDouble("deathCount", deathCount);
+			output.putBoolean("hasBeenGraced", hasBeenGraced);
 		}
 
 		@Override
@@ -301,6 +304,7 @@ public class AlternateDimensionModVariables {
 			lastPouchOpened = input.getDoubleOr("lastPouchOpened", 0);
 			lastDeathPos = input.read("lastDeathPos", Vec3.CODEC).orElse(Vec3.ZERO);
 			deathCount = input.getDoubleOr("deathCount", 0);
+			hasBeenGraced = input.getBooleanOr("hasBeenGraced", false);
 		}
 
 		public void markSyncDirty() {

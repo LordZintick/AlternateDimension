@@ -52,12 +52,19 @@ public class PlayerTickProcedure {
 		double meteorX = 0;
 		double meteorZ = 0;
 		if ((entity.level().dimension()) == Level.OVERWORLD) {
-			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-				_entity.addEffect(new MobEffectInstance(AlternateDimensionModMobEffects.GRACE_EFFECT, 12000, 0, false, false));
-			if (entity instanceof Player _player) {
-				ItemStack _setstack = new ItemStack(AlternateDimensionModItems.STARTER_BLUEPRINT_BUNDLE.get()).copy();
-				_setstack.setCount(1);
-				_player.getInventory().placeItemBackInInventory(_setstack);
+			if (!entity.getData(AlternateDimensionModVariables.PLAYER_VARIABLES).hasBeenGraced) {
+				{
+					AlternateDimensionModVariables.PlayerVariables _vars = entity.getData(AlternateDimensionModVariables.PLAYER_VARIABLES);
+					_vars.hasBeenGraced = true;
+					_vars.markSyncDirty();
+				}
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(AlternateDimensionModMobEffects.GRACE_EFFECT, 12000, 0, false, false));
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(AlternateDimensionModItems.STARTER_BLUEPRINT_BUNDLE.get()).copy();
+					_setstack.setCount(1);
+					_player.getInventory().placeItemBackInInventory(_setstack);
+				}
 			}
 			if (world instanceof ServerLevel _origLevel) {
 				LevelAccessor _switchworld9 = _origLevel.getServer().getLevel(ResourceKey.create(Registries.DIMENSION, Identifier.parse("alternate_dimension:eleroth")));
