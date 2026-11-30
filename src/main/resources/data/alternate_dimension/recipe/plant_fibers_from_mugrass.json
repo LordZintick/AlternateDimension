@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "plant_fibers",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "alternate_dimension:mugrass_stalk"
+  },
+  "result": {
+    "id": "alternate_dimension:plant_fibers",
+    "count": 1
+  }
+}

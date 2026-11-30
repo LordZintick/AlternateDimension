@@ -1850,7 +1850,7 @@
           "src/main/resources/data/alternate_dimension/recipe/string_from_hemp.json"
         ]
       },
-      "path": "~/GeneralFeatures/Growables/Hemp"
+      "path": "~/GeneralFeatures/Misc"
     },
     {
       "name": "ApplyRegeneration",
@@ -8947,7 +8947,7 @@
           "src/main/resources/assets/alternate_dimension/models/block/blue_mushroom_block.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "BlueMushroom",
@@ -8965,7 +8965,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/blocks/blue_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "BlueMushroomBlockRecipe",
@@ -8979,7 +8979,7 @@
           "src/main/resources/data/alternate_dimension/recipe/blue_mushroom_block_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GlowingMycelium",
@@ -8996,7 +8996,7 @@
           "src/main/resources/assets/alternate_dimension/items/glowing_mycelium.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GlowingMushroomPatch",
@@ -9011,7 +9011,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/configured_feature/glowing_mushroom_patch.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "Eleroth",
@@ -9200,19 +9200,6 @@
       "path": "~/World/Eleroth/Strata"
     },
     {
-      "name": "FrostbittenPlains",
-      "type": "biome",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "frostbitten_plains",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/biome/frostbitten_plains.json"
-        ]
-      },
-      "path": "~/World/Eleroth"
-    },
-    {
       "name": "Shroomite",
       "type": "livingentity",
       "compiles": true,
@@ -9227,7 +9214,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/ShroomiteRenderer.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PyreSlab",
@@ -9650,7 +9637,7 @@
           "src/main/resources/assets/alternate_dimension/items/shroomium_ore.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumChunk",
@@ -9665,7 +9652,7 @@
           "src/main/resources/assets/alternate_dimension/items/shroomium_chunk.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "BlueMushroomSlab",
@@ -9763,7 +9750,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/structure/shroom_orb.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "CowShroomOrb",
@@ -9778,7 +9765,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/cow_shroom_orb.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiteShroomOrb",
@@ -9793,7 +9780,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/structure_set/shroomite_shroom_orb.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumShroomOrb",
@@ -9808,7 +9795,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/structure/shroomium_shroom_orb.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GlowingMushroom",
@@ -9823,7 +9810,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "SmallGlowingMushroom",
@@ -9838,7 +9825,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/small_glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "TallGlowingMushroom",
@@ -9853,7 +9840,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/structure/tall_glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomcapGlowingMushroom",
@@ -9868,7 +9855,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/shroomcap_glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "AeroShrine",
@@ -9899,7 +9886,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/supermega_glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumOreSmelting",
@@ -9913,7 +9900,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/shroomium_ore_smelting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumOreBlasting",
@@ -9927,7 +9914,7 @@
           "src/main/resources/data/alternate_dimension/recipe/shroomium_ore_blasting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MortarAndPestle",
@@ -12792,7 +12779,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/shroomy_crafting_table.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomyCraftingTableRecipe",
@@ -12806,7 +12793,7 @@
           "src/main/resources/data/alternate_dimension/recipe/shroomy_crafting_table_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "CheckForHighlands",
@@ -14316,7 +14303,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/RequiresMushyToolProcedure.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PlanetCore",
@@ -17744,7 +17731,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/potion/ShroomyInfectionMobEffect.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "SporeSpreader",
@@ -17761,7 +17748,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/SporeSpreaderRenderer.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "OnSkyRendered",
@@ -20884,21 +20871,6 @@
       "path": "~/GeneralFeatures/Elemental/Life"
     },
     {
-      "name": "VerdantCube",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "verdant_cube",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/structure/verdant_cube.json",
-          "src/main/resources/data/alternate_dimension/worldgen/structure_set/verdant_cube.json",
-          "src/main/resources/data/alternate_dimension/worldgen/template_pool/verdant_cube.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Elemental/Life"
-    },
-    {
       "name": "Collector",
       "type": "block",
       "compiles": true,
@@ -22121,65 +22093,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/chests/mushy_gneral_loot.json"
         ]
       },
-      "path": "~/World/Mushrooms"
-    },
-    {
-      "name": "VikingTowerLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "viking_tower_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/chests/viking_tower_loot.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
-      "name": "CommonVikingTower",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "common_viking_tower",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/structure/common_viking_tower.json",
-          "src/main/resources/data/alternate_dimension/worldgen/structure_set/common_viking_tower.json",
-          "src/main/resources/data/alternate_dimension/worldgen/template_pool/common_viking_tower.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
-      "name": "VikingTower",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "viking_tower",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/structure/viking_tower.json",
-          "src/main/resources/data/alternate_dimension/worldgen/template_pool/viking_tower.json",
-          "src/main/resources/data/alternate_dimension/worldgen/structure_set/viking_tower.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Misc"
-    },
-    {
-      "name": "VikingShip",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "viking_ship",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/structure/viking_ship.json",
-          "src/main/resources/data/alternate_dimension/worldgen/template_pool/viking_ship.json",
-          "src/main/resources/data/alternate_dimension/worldgen/structure_set/viking_ship.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Misc"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MushroomCottage",
@@ -22194,7 +22108,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/mushroom_cottage.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MachineRuinsAlpha",
@@ -24456,7 +24370,7 @@
           "src/main/resources/assets/alternate_dimension/blockstates/shroomy_box.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomyBoxRecipe",
@@ -24470,7 +24384,7 @@
           "src/main/resources/data/alternate_dimension/recipe/shroomy_box_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "HandleBoxInteraction",
@@ -25433,7 +25347,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/glowing_mycelium_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GlowingMyceliumLoot",
@@ -25446,7 +25360,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/blocks/glowing_mycelium.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "BlueMushroomBlockDecompacting",
@@ -25460,7 +25374,7 @@
           "src/main/resources/data/alternate_dimension/recipe/blue_mushroom_block_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PlayAnvilHitSound",
@@ -25635,7 +25549,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/blocks/mushroom_soil.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "LiquidMycelium",
@@ -25655,7 +25569,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/fluid/types/LiquidMyceliumFluidType.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MultiShroomyFields",
@@ -25668,7 +25582,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/biome/multi_shroomy_fields.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroomBlock",
@@ -25686,7 +25600,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/purple_mushroom_block.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroomBlock",
@@ -25704,7 +25618,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/block/GreenMushroomBlockBlock.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroomBlock",
@@ -25722,7 +25636,7 @@
           "src/main/resources/assets/alternate_dimension/models/block/yellow_mushroom_block.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroom",
@@ -25740,7 +25654,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/purple_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroom",
@@ -25758,7 +25672,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/blocks/green_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroom",
@@ -25776,7 +25690,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/block/YellowMushroomBlock.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroomCompacting",
@@ -25790,7 +25704,7 @@
           "src/main/resources/data/alternate_dimension/recipe/purple_mushroom_compacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroomCompacting",
@@ -25804,7 +25718,7 @@
           "src/main/resources/data/alternate_dimension/recipe/green_mushroom_compacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroomCompacting",
@@ -25818,7 +25732,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/yellow_mushroom_compacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroomDecompacting",
@@ -25832,7 +25746,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/purple_mushroom_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroomDecompacting",
@@ -25846,7 +25760,7 @@
           "src/main/resources/data/alternate_dimension/recipe/green_mushroom_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroomDecompacting",
@@ -25860,7 +25774,7 @@
           "src/main/resources/data/alternate_dimension/recipe/yellow_mushroom_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GiantBlueMushroom",
@@ -25875,7 +25789,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/placed_feature/giant_blue_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GiantGreenMushroom",
@@ -25890,7 +25804,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/placed_feature/giant_green_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GiantPurpleMushroom",
@@ -25905,7 +25819,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/placed_feature/giant_purple_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GiantYellowMushroom",
@@ -25920,7 +25834,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/configured_feature/giant_yellow_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "SkyStoneLoot",
@@ -25951,7 +25865,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/block/BlockOfShroomiumBlock.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumCompacting",
@@ -25965,7 +25879,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/shroomium_compacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumDecompacting",
@@ -25979,7 +25893,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/shroomium_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MushroomCatalyst",
@@ -25994,7 +25908,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/item/MushroomCatalystItem.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MushroomCatalystRecipe",
@@ -26008,7 +25922,7 @@
           "src/main/resources/data/alternate_dimension/recipe/mushroom_catalyst_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "FungalProcessor",
@@ -26090,7 +26004,7 @@
           "src/main/resources/data/alternate_dimension/recipe/blue_mushrooms_refining.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroomsRefining",
@@ -26103,7 +26017,7 @@
           "src/main/resources/data/alternate_dimension/recipe/purple_mushrooms_refining.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroomsRefining",
@@ -26116,7 +26030,7 @@
           "src/main/resources/data/alternate_dimension/recipe/green_mushrooms_refining.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroomsRefining",
@@ -26129,7 +26043,7 @@
           "src/main/resources/data/alternate_dimension/recipe/yellow_mushrooms_refining.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "FungalProcessorRecipe",
@@ -26641,6 +26555,10 @@
       "metadata": {
         "dependencies": [
           {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
             "name": "itemstack",
             "type": "itemstack"
           },
@@ -26759,6 +26677,390 @@
         ]
       },
       "path": "~/GeneralFeatures/Monsters"
+    },
+    {
+      "name": "TauFlowerLoot",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tau_flower_loot",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/TauFlowerLootProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "Taupetal",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "taupetal",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/TaupetalItem.java",
+          "src/main/resources/assets/alternate_dimension/models/item/taupetal.json",
+          "src/main/resources/assets/alternate_dimension/items/taupetal.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "PlantTauFlower",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant_tau_flower",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "direction",
+            "type": "direction"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/PlantTauFlowerProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "TauFlower",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tau_flower",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/block/TauFlowerBlock.java",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower_3.json",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower_0.json",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower_2.json",
+          "src/main/resources/assets/alternate_dimension/blockstates/tau_flower.json",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower_1.json",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "TauSeeds",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tau_seeds",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/TauSeedsItem.java",
+          "src/main/resources/assets/alternate_dimension/items/tau_seeds.json",
+          "src/main/resources/assets/alternate_dimension/models/item/tau_seeds.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "MugrassSeeds",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mugrass_seeds",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/MugrassSeedsItem.java",
+          "src/main/resources/assets/alternate_dimension/models/item/mugrass_seeds.json",
+          "src/main/resources/assets/alternate_dimension/items/mugrass_seeds.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "MugrassLoot",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mugrass_loot",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/MugrassLootProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "PlantMugrass",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant_mugrass",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "direction",
+            "type": "direction"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/PlantMugrassProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "Mugrass",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mugrass",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/alternate_dimension/blockstates/mugrass.json",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass_0.json",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass_1.json",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass_3.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/block/MugrassBlock.java",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass_2.json",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "MugrassStalk",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mugrass_stalk",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/MugrassStalkItem.java",
+          "src/main/resources/assets/alternate_dimension/items/mugrass_stalk.json",
+          "src/main/resources/assets/alternate_dimension/models/item/mugrass_stalk.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "PlantFibers",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant_fibers",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/PlantFibersItem.java",
+          "src/main/resources/assets/alternate_dimension/models/item/plant_fibers.json",
+          "src/main/resources/assets/alternate_dimension/items/plant_fibers.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "PlantFibersFromMugrass",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant_fibers_from_mugrass",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/recipe/plant_fibers_from_mugrass.json",
+          "src/main/resources/data/alternate_dimension/advancement/recipes/plant_fibers_from_mugrass.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "WeakThreadFromHemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weak_thread_from_hemp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/recipe/weak_thread_from_hemp.json",
+          "src/main/resources/data/alternate_dimension/advancement/recipes/weak_thread_from_hemp.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "ReducePuffSnipCooldown",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reduce_puff_snip_cooldown",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/ReducePuffSnipCooldownProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Animals"
+    },
+    {
+      "name": "BonemealPlant",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bonemeal_plant",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/BonemealPlantProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "FloralBlend",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "floral_blend",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/alternate_dimension/items/floral_blend.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/item/FloralBlendItem.java",
+          "src/main/resources/assets/alternate_dimension/models/item/floral_blend.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "FloralBlendRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "floral_blend_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/recipe/floral_blend_recipe.json",
+          "src/main/resources/data/alternate_dimension/advancement/recipes/floral_blend_recipe.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
     }
   ],
   "variable_elements": [
@@ -27047,8 +27349,7 @@
       "CUSTOM:RedwoodForest",
       "CUSTOM:FruityGardens",
       "CUSTOM:CalmOcean",
-      "CUSTOM:EnchantedForest",
-      "CUSTOM:FrostbittenPlains"
+      "CUSTOM:EnchantedForest"
     ],
     "ITEMS:mod:titanium_tier": [
       "TAG:mod:mythril_tier"
@@ -28390,7 +28691,9 @@
       "StrawberryBush",
       "RaspberryBush",
       "BlueberryBush",
-      "BlackberryBush"
+      "BlackberryBush",
+      "TauSeeds",
+      "MugrassSeeds"
     ],
     "CUSTOM:AlternateDimensionMaterials": [
       "RawAluminum",
@@ -28538,7 +28841,10 @@
       "Sulfur",
       "Phosphorus",
       "PhosphoriumIngot",
-      "HalloweenQuestDisc"
+      "HalloweenQuestDisc",
+      "Taupetal",
+      "MugrassStalk",
+      "PlantFibers"
     ],
     "CUSTOM:AlternateDimensionEquipment": [
       "MathWorkbook",
@@ -28643,7 +28949,8 @@
       "ShaleFurnace",
       "MantleFurnace",
       "VeridiumFurnace",
-      "BlockShaperCasing"
+      "BlockShaperCasing",
+      "FloralBlend"
     ],
     "CUSTOM:AlternateDimensionDecor": [
       "AluminumChain",
@@ -29183,7 +29490,6 @@
       "gui.alternate_dimension.mana_bar.label_mana": "Mana",
       "item.alternate_dimension.icy_shards": "Icy Shards",
       "block.alternate_dimension.permafrost_block": "Permafrost Block",
-      "biome.alternate_dimension.frostbitten_plains": "Frostbitten Tundra",
       "subtitles.frostbitten_plains": "",
       "subtitles.mushroom_infection": "",
       "entity.alternate_dimension.shroomite": "Shroomite",
@@ -30013,7 +30319,7 @@
       "item.alternate_dimension.liquid_mycelium_bucket": "Liquid Mycelium Bucket",
       "fluid_type.alternate_dimension.liquid_mycelium": "Liquid Mycelium",
       "block.alternate_dimension.liquid_mycelium": "Liquid Mycelium",
-      "biome.alternate_dimension.multi_shroomy_fields": "Multi-Shroomy Fields",
+      "biome.alternate_dimension.multi_shroomy_fields": "Mushroom Forest",
       "item.alternate_dimension.purple_mushroom_block": "Purple Mushroom Block",
       "item.alternate_dimension.green_mushroom_block": "Green Mushroom Block",
       "item.alternate_dimension.yellow_mushroom_block": "Yellow Mushroom Block",
@@ -30218,7 +30524,18 @@
       "item.alternate_dimension.mimic_spawn_egg": "Mimic Spawn Egg",
       "entity.alternate_dimension.mimic": "Mimic",
       "entity.alternate_dimension.beholder": "Beholder",
-      "item.alternate_dimension.beholder_spawn_egg": "Beholder Spawn Egg"
+      "item.alternate_dimension.beholder_spawn_egg": "Beholder Spawn Egg",
+      "item.alternate_dimension.taupetal": "Taupetal",
+      "item.alternate_dimension.tau_flower": "Tau Flower",
+      "item.alternate_dimension.tau_seeds": "Tau Seeds",
+      "item.alternate_dimension.mugrass_seeds": "Mugrass Seeds",
+      "item.alternate_dimension.mugrass": "Mugrass",
+      "item.alternate_dimension.mugrass_stalk": "Mugrass Stalk",
+      "item.alternate_dimension.plant_fibers": "Plant Fibers",
+      "material.alternate_dimension.plant_fibers": "Plant Fibers",
+      "material.alternate_dimension.taupetal": "Taupetal",
+      "item.alternate_dimension.floral_blend": "Floral Blend",
+      "item.alternate_dimension.floral_blend.description_0": "Use on plants to induce growth."
     }
   },
   "metadata": {
@@ -30327,12 +30644,12 @@
               {
                 "name": "RedwoodForest",
                 "children": []
+              },
+              {
+                "name": "Mushrooms",
+                "children": []
               }
             ]
-          },
-          {
-            "name": "Mushrooms",
-            "children": []
           }
         ]
       },
@@ -30364,6 +30681,10 @@
               },
               {
                 "name": "Barley",
+                "children": []
+              },
+              {
+                "name": "Greek Plants",
                 "children": []
               }
             ]

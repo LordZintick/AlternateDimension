@@ -649,6 +649,12 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> PUFF_SPAWN_EGG;
 	public static final DeferredItem<Item> MIMIC_SPAWN_EGG;
 	public static final DeferredItem<Item> BEHOLDER_SPAWN_EGG;
+	public static final DeferredItem<Item> TAUPETAL;
+	public static final DeferredItem<Item> TAU_SEEDS;
+	public static final DeferredItem<Item> MUGRASS_SEEDS;
+	public static final DeferredItem<Item> MUGRASS_STALK;
+	public static final DeferredItem<Item> PLANT_FIBERS;
+	public static final DeferredItem<Item> FLORAL_BLEND;
 	static {
 		TITANIUM_INGOT = register("titanium_ingot", TitaniumIngotItem::new);
 		TITANIUM_BLOCK = block(AlternateDimensionModBlocks.TITANIUM_BLOCK);
@@ -1268,6 +1274,12 @@ public class AlternateDimensionModItems {
 		PUFF_SPAWN_EGG = register("puff_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(AlternateDimensionModEntities.PUFF.get())));
 		MIMIC_SPAWN_EGG = register("mimic_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(AlternateDimensionModEntities.MIMIC.get())));
 		BEHOLDER_SPAWN_EGG = register("beholder_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(AlternateDimensionModEntities.BEHOLDER.get())));
+		TAUPETAL = register("taupetal", TaupetalItem::new);
+		TAU_SEEDS = register("tau_seeds", TauSeedsItem::new);
+		MUGRASS_SEEDS = register("mugrass_seeds", MugrassSeedsItem::new);
+		MUGRASS_STALK = register("mugrass_stalk", MugrassStalkItem::new);
+		PLANT_FIBERS = register("plant_fibers", PlantFibersItem::new);
+		FLORAL_BLEND = register("floral_blend", FloralBlendItem::new);
 	}
 	// Start of user code block custom items
 	public static final DeferredItem<ModularItem> MODULAR_ITEM = register("modular_item", ModularItem::new);

@@ -1,0 +1,29 @@
+{
+  "name_key": "material.alternate_dimension.taupetal",
+  "color": 5614543,
+  "durability_multiplier": 1.2,
+  "power_factor": 1.0,
+  "ingredient": "alternate_dimension:taupetal",
+  "name_affix": {
+    "position": "prefix",
+    "priority": 30,
+    "translation_key": "material.alternate_dimension.taupetal",
+    "tint_with_material": true
+  },
+  "components": [
+    {
+      "name": "part.alternate_dimension.backpack",
+      "part_types": [
+        "alternate_dimension:backpack"
+      ],
+      "trait_descriptions": [
+        "trait.alternate_dimension.small_backpack"
+      ],
+      "components": {
+        "alternate_dimension:backpack": {
+          "slots": 9
+        }
+      }
+    }
+  ]
+}

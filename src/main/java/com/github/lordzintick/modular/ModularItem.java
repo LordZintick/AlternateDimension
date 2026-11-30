@@ -142,7 +142,7 @@ public class ModularItem extends Item implements ICurioItem {
     public <T extends LivingEntity> int damageItem(ItemStack stack, int amount, @Nullable T entity, Consumer<Item> onBroken) {
         GearPartsComponent partsComp = stack.get(AlternateDimensionModComponents.GEAR_PARTS);
         if (partsComp != null) {
-            partsComp.damageBy(stack, amount);
+            partsComp.damageBy(stack, amount, entity);
 
             if (partsComp.parts().isEmpty()) {
                 stack.shrink(1);

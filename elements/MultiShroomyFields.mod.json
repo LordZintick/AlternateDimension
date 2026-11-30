@@ -2,7 +2,7 @@
   "_fv": 89,
   "_type": "biome",
   "definition": {
-    "name": "Multi-Shroomy Fields",
+    "name": "Mushroom Forest",
     "groundBlock": "CUSTOM:GlowingMycelium",
     "undergroundBlock": "CUSTOM:RichDirt",
     "underwaterBlock": "",

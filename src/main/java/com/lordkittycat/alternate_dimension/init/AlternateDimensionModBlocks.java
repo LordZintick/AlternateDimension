@@ -428,6 +428,8 @@ public class AlternateDimensionModBlocks {
 	public static final DeferredBlock<Block> YELLOW_MUSHROOM;
 	public static final DeferredBlock<Block> BLOCK_OF_SHROOMIUM;
 	public static final DeferredBlock<Block> FUNGAL_PROCESSOR;
+	public static final DeferredBlock<Block> TAU_FLOWER;
+	public static final DeferredBlock<Block> MUGRASS;
 	static {
 		TITANIUM_BLOCK = register("titanium_block", TitaniumBlockBlock::new);
 		SCORCHED_EARTH = register("scorched_earth", ScorchedEarthBlock::new);
@@ -832,6 +834,8 @@ public class AlternateDimensionModBlocks {
 		YELLOW_MUSHROOM = register("yellow_mushroom", YellowMushroomBlock::new);
 		BLOCK_OF_SHROOMIUM = register("block_of_shroomium", BlockOfShroomiumBlock::new);
 		FUNGAL_PROCESSOR = register("fungal_processor", FungalProcessorBlock::new);
+		TAU_FLOWER = register("tau_flower", TauFlowerBlock::new);
+		MUGRASS = register("mugrass", MugrassBlock::new);
 	}
 
 	// Start of user code block custom blocks

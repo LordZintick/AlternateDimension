@@ -33,6 +33,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.HolderSet;
 
 import com.lordkittycat.alternate_dimension.procedures.SnipPuffProcedure;
+import com.lordkittycat.alternate_dimension.procedures.ReducePuffSnipCooldownProcedure;
 import com.lordkittycat.alternate_dimension.procedures.AlwaysProcedure;
 import com.lordkittycat.alternate_dimension.init.AlternateDimensionModEntities;
 
@@ -131,7 +132,7 @@ public class PuffEntity extends Animal {
 		Entity entity = this;
 		Level world = this.level();
 
-		SnipPuffProcedure.execute(world, x, y, z, itemstack);
+		SnipPuffProcedure.execute(world, x, y, z, entity, itemstack);
 		return retval;
 	}
 
@@ -141,6 +142,12 @@ public class PuffEntity extends Animal {
 		if (this.level().isClientSide()) {
 			this.animationState0.animateWhen(AlwaysProcedure.execute(), this.tickCount);
 		}
+	}
+
+	@Override
+	public void baseTick() {
+		super.baseTick();
+		ReducePuffSnipCooldownProcedure.execute(this);
 	}
 
 	@Override
