@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d63c5b1c-e49b-4b76-859e-577c435bcbf8" name="Changes" comment="Alternate Dimension 2.1.2 - The Farming Update&#10;&#10;- Removed the Frostbitten Tundra.&#10;- Added the Mugrass and Tau Flower plants to grow.&#10;- Added a snipping cooldown to the Puff and made it do 16 damage to the item.&#10;- Removed Weak Thread and Magic Dust from the bush drop table, to make them more difficult to get.&#10;- Nerfed Hemp significantly; now you need 4 hemp to make 1 Weak Thread.&#10;- Added Plant Fibers, a new Vest material that is made from Mugrass or Hemp.&#10;- Added Taupetals, which can be used as a soft material for Grips, Armor Lining, and Backpacks.&#10;- Added a breaking sound for modular items.&#10;- Fixed the surface builder for the Mushroom Forest.&#10;- Added the Floral Blend as a Bone Meal replacement.&#10;- Removed the Viking Tower and Verdant Cube, as their spawners no longer work.&#10;- Next: I need to make pickaxe tiers work again. This every-pick-mines-everything wrecks the balance and progression.&#10;- Various other minor fixes and changes." />
+    <list default="true" id="d63c5b1c-e49b-4b76-859e-577c435bcbf8" name="Changes" comment="Alternate Dimension 2.1.2p1&#10;&#10;- Fixed the Grace effect and the Blueprint package to only be granted on first spawn-in.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/COMMIT_EDITMSG" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/COMMIT_EDITMSG" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/index" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/index" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/refs/heads/master" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/refs/heads/master" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/alternate_dimension.mcreator" beforeDir="false" afterPath="$PROJECT_DIR$/alternate_dimension.mcreator" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/elements/PlayerTick.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/PlayerTick.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/network/AlternateDimensionModVariables.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/network/AlternateDimensionModVariables.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/procedures/PlayerTickProcedure.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/procedures/PlayerTickProcedure.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -77,61 +86,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.014125040536411" />
-      <entry key="MS500" value="1.7146036512295872" />
-      <entry key="S2" value="4.970670667150974" />
-      <entry key="S5" value="10.648100755012422" />
-      <entry key="S10" value="17.464923569236763" />
-      <entry key="S30" value="33.05347160642139" />
-      <entry key="S60" value="42.70813889056414" />
-      <entry key="M2" value="51.92680403180276" />
-      <entry key="M5" value="65.10823927852338" />
-      <entry key="M10" value="81.84913007082598" />
-      <entry key="M15" value="99.4057327103459" />
-      <entry key="M30" value="145.6930174114046" />
-      <entry key="H1" value="224.76949421883995" />
-      <entry key="H2" value="390.2291050318013" />
-      <entry key="H4" value="691.4306670832292" />
-      <entry key="D1" value="2192.9960921532233" />
-      <entry key="W1" value="4007.500815013175" />
+      <entry key="MS100" value="1.0652828174406355" />
+      <entry key="MS500" value="1.8474000812617142" />
+      <entry key="S2" value="4.980403877859224" />
+      <entry key="S5" value="11.125499266691756" />
+      <entry key="S10" value="17.78859305371675" />
+      <entry key="S30" value="26.765517773419305" />
+      <entry key="S60" value="30.073064322879898" />
+      <entry key="M2" value="31.96653447877158" />
+      <entry key="M5" value="35.760135938381815" />
+      <entry key="M10" value="50.21967717523902" />
+      <entry key="M15" value="68.34407160630845" />
+      <entry key="M30" value="120.46274095729927" />
+      <entry key="H1" value="207.92166959030558" />
+      <entry key="H2" value="377.7602807936089" />
+      <entry key="H4" value="683.4019056648757" />
+      <entry key="D1" value="2206.06747714425" />
+      <entry key="W1" value="4038.966688988147" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.0489874413830341E-144" />
-      <entry key="S10" value="2.5713568021324276E-72" />
-      <entry key="S30" value="6.381152249056005E-24" />
-      <entry key="S60" value="9.173557644789132E-12" />
-      <entry key="M2" value="1.1505794918266634E-5" />
-      <entry key="M5" value="0.05343705457937472" />
-      <entry key="M10" value="0.8945452390438522" />
-      <entry key="M15" value="2.291750484260079" />
-      <entry key="M30" value="6.333018784889275" />
-      <entry key="H1" value="19.34945483920696" />
-      <entry key="H2" value="81.14990124659269" />
-      <entry key="H4" value="256.57757808651695" />
-      <entry key="D1" value="1470.8905616775646" />
-      <entry key="W1" value="2980.5394362343686" />
+      <entry key="S5" value="2.435830197798953E-230" />
+      <entry key="S10" value="3.9183272489877694E-115" />
+      <entry key="S30" value="3.408358171810161E-38" />
+      <entry key="S60" value="6.704414465512149E-19" />
+      <entry key="M2" value="3.1104853403465796E-9" />
+      <entry key="M5" value="0.001998053552178896" />
+      <entry key="M10" value="0.17297550797361988" />
+      <entry key="M15" value="0.7663412489874936" />
+      <entry key="M30" value="3.662167562468453" />
+      <entry key="H1" value="14.714057578529461" />
+      <entry key="H2" value="70.76521891141817" />
+      <entry key="H4" value="239.59879568800537" />
+      <entry key="D1" value="1454.2018164571346" />
+      <entry key="W1" value="2975.684743921357" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.972905153214279" />
-      <entry key="MS500" value="1.701043556560651" />
-      <entry key="S2" value="4.959665726660075" />
-      <entry key="S5" value="10.632993635594753" />
-      <entry key="S10" value="17.449943886556582" />
-      <entry key="S30" value="33.04411113220071" />
-      <entry key="S60" value="42.702194226748816" />
-      <entry key="M2" value="51.92295025856774" />
-      <entry key="M5" value="65.15905058622944" />
-      <entry key="M10" value="82.73850093021075" />
-      <entry key="M15" value="101.68988213096695" />
-      <entry key="M30" value="152.01642468497107" />
-      <entry key="H1" value="244.10706718911058" />
-      <entry key="H2" value="471.3583185293872" />
-      <entry key="H4" value="947.9758591269059" />
-      <entry key="D1" value="3663.8562918724147" />
-      <entry key="W1" value="6988.031579350777" />
+      <entry key="MS100" value="1.0223240252622516" />
+      <entry key="MS500" value="1.8334746653099656" />
+      <entry key="S2" value="4.971458183837994" />
+      <entry key="S5" value="11.114341468202063" />
+      <entry key="S10" value="17.77406246304515" />
+      <entry key="S30" value="26.754335731378266" />
+      <entry key="S60" value="30.066045678097527" />
+      <entry key="M2" value="31.962592942817498" />
+      <entry key="M5" value="35.760342860241316" />
+      <entry key="M10" value="50.39078124253617" />
+      <entry key="M15" value="69.10728346819013" />
+      <entry key="M30" value="124.11905224881922" />
+      <entry key="H1" value="222.62654124760778" />
+      <entry key="H2" value="448.507383715001" />
+      <entry key="H4" value="922.970420506587" />
+      <entry key="D1" value="3660.2392697954497" />
+      <entry key="W1" value="7014.6427742321575" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -442,7 +451,8 @@
     <MESSAGE value="Bumped version and regenerated code." />
     <MESSAGE value="Alternate Dimension 2.1.2a1 - Mob Revamp&#10;&#10;- Removed the half-implemented Solaria and Shroomia.&#10;- Removed all the boring variant mobs, along side the half-implemented Romans, Vikings, and other miscellaneous monsters.&#10;- Added new animals and monsters, including the Puff, Mimic, and more." />
     <MESSAGE value="Alternate Dimension 2.1.2 - The Farming Update&#10;&#10;- Removed the Frostbitten Tundra.&#10;- Added the Mugrass and Tau Flower plants to grow.&#10;- Added a snipping cooldown to the Puff and made it do 16 damage to the item.&#10;- Removed Weak Thread and Magic Dust from the bush drop table, to make them more difficult to get.&#10;- Nerfed Hemp significantly; now you need 4 hemp to make 1 Weak Thread.&#10;- Added Plant Fibers, a new Vest material that is made from Mugrass or Hemp.&#10;- Added Taupetals, which can be used as a soft material for Grips, Armor Lining, and Backpacks.&#10;- Added a breaking sound for modular items.&#10;- Fixed the surface builder for the Mushroom Forest.&#10;- Added the Floral Blend as a Bone Meal replacement.&#10;- Removed the Viking Tower and Verdant Cube, as their spawners no longer work.&#10;- Next: I need to make pickaxe tiers work again. This every-pick-mines-everything wrecks the balance and progression.&#10;- Various other minor fixes and changes." />
-    <option name="LAST_COMMIT_MESSAGE" value="Alternate Dimension 2.1.2 - The Farming Update&#10;&#10;- Removed the Frostbitten Tundra.&#10;- Added the Mugrass and Tau Flower plants to grow.&#10;- Added a snipping cooldown to the Puff and made it do 16 damage to the item.&#10;- Removed Weak Thread and Magic Dust from the bush drop table, to make them more difficult to get.&#10;- Nerfed Hemp significantly; now you need 4 hemp to make 1 Weak Thread.&#10;- Added Plant Fibers, a new Vest material that is made from Mugrass or Hemp.&#10;- Added Taupetals, which can be used as a soft material for Grips, Armor Lining, and Backpacks.&#10;- Added a breaking sound for modular items.&#10;- Fixed the surface builder for the Mushroom Forest.&#10;- Added the Floral Blend as a Bone Meal replacement.&#10;- Removed the Viking Tower and Verdant Cube, as their spawners no longer work.&#10;- Next: I need to make pickaxe tiers work again. This every-pick-mines-everything wrecks the balance and progression.&#10;- Various other minor fixes and changes." />
+    <MESSAGE value="Bumped Version" />
+    <option name="LAST_COMMIT_MESSAGE" value="Bumped Version" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
