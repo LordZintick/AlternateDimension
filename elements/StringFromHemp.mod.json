@@ -3,7 +3,7 @@
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "recipeRetstackSize": 2,
+    "recipeRetstackSize": 1,
     "group": "",
     "unlockingItems": [
       "CUSTOM:Hemp"
@@ -24,7 +24,7 @@
       "",
       ""
     ],
-    "recipeReturnStack": "CUSTOM:WeakThread",
+    "recipeReturnStack": "CUSTOM:PlantFibers",
     "name": "string_from_hemp",
     "namespace": "mod"
   }

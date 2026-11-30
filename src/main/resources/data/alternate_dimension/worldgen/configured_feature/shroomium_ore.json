@@ -6,10 +6,8 @@
     "targets": [
       {
         "target": {
-          "predicate_type": "blockstate_match",
-          "block_state": {
-            "Name": "alternate_dimension:rooted_stone"
-          }
+          "predicate_type": "tag_match",
+          "tag": "alternate_dimension:rootable"
         },
         "state": {
           "Name": "alternate_dimension:shroomium_ore"

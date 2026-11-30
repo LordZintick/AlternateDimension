@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "alternate_dimension:puff_fluff",
+    "alternate_dimension:puff_fluff",
+    "alternate_dimension:puff_fluff",
+    "alternate_dimension:puff_fluff"
+  ],
+  "result": {
+    "id": "alternate_dimension:cloth",
+    "count": 4
+  }
+}

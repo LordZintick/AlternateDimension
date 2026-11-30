@@ -38,6 +38,7 @@
         }
       ]
     },
+    "minecraft:weapon": {},
     "minecraft:attribute_modifiers": [
       {
         "type": "minecraft:attack_damage",

@@ -40,11 +40,14 @@ public class AlternateDimensionModModels {
 		event.registerLayerDefinition(Modelcrystal_chest.LAYER_LOCATION, Modelcrystal_chest::createBodyLayer);
 		event.registerLayerDefinition(Modelspore_spreader.LAYER_LOCATION, Modelspore_spreader::createBodyLayer);
 		event.registerLayerDefinition(Modelspider_hydra.LAYER_LOCATION, Modelspider_hydra::createBodyLayer);
+		event.registerLayerDefinition(Modelmimic.LAYER_LOCATION, Modelmimic::createBodyLayer);
 		event.registerLayerDefinition(Modelroman.LAYER_LOCATION, Modelroman::createBodyLayer);
 		event.registerLayerDefinition(Modelviking.LAYER_LOCATION, Modelviking::createBodyLayer);
 		event.registerLayerDefinition(Modelcat.LAYER_LOCATION, Modelcat::createBodyLayer);
 		event.registerLayerDefinition(Modelwolf.LAYER_LOCATION, Modelwolf::createBodyLayer);
 		event.registerLayerDefinition(Modelcow_fixed.LAYER_LOCATION, Modelcow_fixed::createBodyLayer);
+		event.registerLayerDefinition(Modelbeholder.LAYER_LOCATION, Modelbeholder::createBodyLayer);
+		event.registerLayerDefinition(Modelpuff.LAYER_LOCATION, Modelpuff::createBodyLayer);
 		event.registerLayerDefinition(Modelshroomite.LAYER_LOCATION, Modelshroomite::createBodyLayer);
 		event.registerLayerDefinition(Modelpossessed_armor.LAYER_LOCATION, Modelpossessed_armor::createBodyLayer);
 		event.registerLayerDefinition(Modelmeteoroid.LAYER_LOCATION, Modelmeteoroid::createBodyLayer);

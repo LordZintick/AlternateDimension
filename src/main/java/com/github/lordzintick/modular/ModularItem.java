@@ -81,6 +81,19 @@ public class ModularItem extends Item implements ICurioItem {
         return false;
     }
 
+    public static boolean isSwordTool(ItemStack stack) {
+        Tool tool = stack.get(DataComponents.TOOL);
+        if (tool == null) return false;
+
+        for (Tool.Rule rule : tool.rules()) {
+            if (rule.blocks() instanceof HolderSet.Named<Block> named
+                    && named.key().equals(BlockTags.SWORD_EFFICIENT)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     @Override
     public void inventoryTick(ItemStack itemStack, ServerLevel level, Entity owner, @Nullable EquipmentSlot slot) {
         GearPartsComponent gearParts = itemStack.get(AlternateDimensionModComponents.GEAR_PARTS);
@@ -129,7 +142,7 @@ public class ModularItem extends Item implements ICurioItem {
     public <T extends LivingEntity> int damageItem(ItemStack stack, int amount, @Nullable T entity, Consumer<Item> onBroken) {
         GearPartsComponent partsComp = stack.get(AlternateDimensionModComponents.GEAR_PARTS);
         if (partsComp != null) {
-            partsComp.damageBy(stack, amount);
+            partsComp.damageBy(stack, amount, entity);
 
             if (partsComp.parts().isEmpty()) {
                 stack.shrink(1);

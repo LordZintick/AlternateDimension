@@ -1,7 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "alternate_dimension:block/hydrogen_plasma_pyrolite_ore",
-    "particle": "alternate_dimension:block/hydrogen_plasma_pyrolite_ore"
-  }
-}

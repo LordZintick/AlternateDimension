@@ -123,10 +123,10 @@
     "fluidRestrictions": [],
     "generateFeature": true,
     "restrictionBiomes": [
-      "CUSTOM:MushroomInfection"
+      "CUSTOM:MultiShroomyFields"
     ],
     "blocksToReplace": [
-      "CUSTOM:RootedStone"
+      "TAG:mod:rootable"
     ],
     "generationShape": "UNIFORM",
     "frequencyPerChunks": 12,

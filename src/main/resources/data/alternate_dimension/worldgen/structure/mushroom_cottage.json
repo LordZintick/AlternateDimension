@@ -10,6 +10,6 @@
     "absolute": 0
   },
   "project_start_to_heightmap": "WORLD_SURFACE_WG",
-  "biomes": "alternate_dimension:mushroom_infection",
+  "biomes": "alternate_dimension:multi_shroomy_fields",
   "use_expansion_hack": false
 }

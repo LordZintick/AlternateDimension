@@ -5,13 +5,18 @@ import com.github.lordzintick.init.AlternateDimensionModRegistries;
 import com.github.lordzintick.modular.util.ComponentMerger;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.resources.RegistryFixedCodec;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.levelgen.LegacyRandomSource;
 
@@ -48,7 +53,7 @@ public record GearPartsComponent(Map<Holder<GearPartType>, GearPart> parts) {
                 .mapToInt(Integer::intValue).sum();
     }
 
-    public void damageBy(ItemStack stack, int amount) {
+    public void damageBy(ItemStack stack, int amount, LivingEntity entity) {
         RandomSource random = new LegacyRandomSource(System.currentTimeMillis());
 
         List<Holder<GearPartType>> gearPartTypes = parts.keySet().stream().toList();
@@ -64,6 +69,8 @@ public record GearPartsComponent(Map<Holder<GearPartType>, GearPart> parts) {
 
         if (newPart.durability <= 0) {
             partsMap.remove(target.get());
+            if (entity != null)
+                entity.level().playSound(null, entity.blockPosition(), SoundEvents.ITEM_BREAK.value(), SoundSource.PLAYERS);
         } else {
             partsMap.put(target.get(), newPart);
         }

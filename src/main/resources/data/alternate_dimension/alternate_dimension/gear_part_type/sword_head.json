@@ -26,6 +26,20 @@
     "material_cost": 2
   },
   "components": {
+    "minecraft:tool": {
+      "rules": [
+        {
+          "blocks": "#minecraft:incorrect_for_diamond_tool",
+          "correct_for_drops": false
+        },
+        {
+          "blocks": "#minecraft:sword_efficient",
+          "speed": 2.0,
+          "correct_for_drops": true
+        }
+      ]
+    },
+    "minecraft:weapon": {},
     "minecraft:attribute_modifiers": [
       {
         "type": "minecraft:attack_damage",

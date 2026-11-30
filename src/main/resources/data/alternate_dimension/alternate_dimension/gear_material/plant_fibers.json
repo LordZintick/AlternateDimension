@@ -1,0 +1,13 @@
+{
+  "name_key": "material.alternate_dimension.plant_fibers",
+  "color": 3175729,
+  "durability_multiplier": 0.4,
+  "power_factor": 0.9,
+  "ingredient": "alternate_dimension:plant_fibers",
+  "name_affix": {
+    "position": "prefix",
+    "priority": 30,
+    "translation_key": "material.alternate_dimension.plant_fibers",
+    "tint_with_material": true
+  }
+}

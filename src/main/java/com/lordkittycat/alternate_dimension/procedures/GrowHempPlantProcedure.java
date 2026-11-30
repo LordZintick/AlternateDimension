@@ -8,7 +8,7 @@ import net.minecraft.core.BlockPos;
 
 public class GrowHempPlantProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
-		if ((getPropertyByName(blockstate, "blockstate") instanceof IntegerProperty _getip1 ? blockstate.getValue(_getip1) : -1) < 4) {
+		if ((getPropertyByName(blockstate, "blockstate") instanceof IntegerProperty _getip1 ? blockstate.getValue(_getip1) : -1) < 4 && Math.random() <= 0.3) {
 			{
 				int _value = (getPropertyByName(blockstate, "blockstate") instanceof IntegerProperty _getip3 ? blockstate.getValue(_getip3) : -1) + 1;
 				BlockPos _pos = BlockPos.containing(x, y, z);

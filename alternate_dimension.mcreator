@@ -905,34 +905,6 @@
       "path": "~/World/Eleroth/CandiedPlain"
     },
     {
-      "name": "SeedProjectile",
-      "type": "projectile",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "seed_projectile",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/SeedProjectileEntity.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Weapons"
-    },
-    {
-      "name": "SeedGun",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "seed_gun",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/item/SeedGunItem.java",
-          "src/main/resources/assets/alternate_dimension/models/item/seed_gun.json",
-          "src/main/resources/assets/alternate_dimension/items/seed_gun.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Weapons"
-    },
-    {
       "name": "Variable",
       "type": "item",
       "compiles": true,
@@ -1084,12 +1056,7 @@
         "files": [
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/EntityAttackedProcedure.java"
         ],
-        "dependencies": [
-          {
-            "name": "sourceentity",
-            "type": "entity"
-          }
-        ]
+        "dependencies": []
       },
       "path": "~/GeneralFeatures/GlobalTriggers"
     },
@@ -1366,20 +1333,6 @@
         ]
       },
       "path": "~/World/Eleroth/Wasteland/Beetles"
-    },
-    {
-      "name": "SeedGunRecipe",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "seed_gun_recipe",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/recipe/seed_gun_recipe.json",
-          "src/main/resources/data/alternate_dimension/advancement/recipes/seed_gun_recipe.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Weapons"
     },
     {
       "name": "CookieBlockFromCookies",
@@ -1897,7 +1850,7 @@
           "src/main/resources/data/alternate_dimension/recipe/string_from_hemp.json"
         ]
       },
-      "path": "~/GeneralFeatures/Growables/Hemp"
+      "path": "~/GeneralFeatures/Misc"
     },
     {
       "name": "ApplyRegeneration",
@@ -3117,40 +3070,6 @@
       "path": "~/World/Eleroth/Highlands"
     },
     {
-      "name": "CloudKitty",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cloud_kitty",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/CloudKittyRenderer.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/cloud_kitty_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/models/item/cloud_kitty_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/CloudKittyEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/cloud_kitty_spawn_egg.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
-      "name": "CloudyWolf",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cloudy_wolf",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/cloudy_wolf_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/cloudy_wolf_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/CloudyWolfRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/cloudy_wolf_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/CloudyWolfEntity.java"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
       "name": "LightEssence",
       "type": "item",
       "compiles": true,
@@ -3164,32 +3083,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Elemental/Hallowed"
-    },
-    {
-      "name": "CloudKittyLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cloud_kitty_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/cloud_kitty.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
-      "name": "CloudyWolfLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cloudy_wolf_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/cloudy_wolf.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
     },
     {
       "name": "NegateFallDamage",
@@ -3476,49 +3369,6 @@
       "path": "~/World/Eleroth/Wasteland/Beetles"
     },
     {
-      "name": "Rocket",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "rocket",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/item/RocketItem.java",
-          "src/main/resources/assets/alternate_dimension/items/rocket.json",
-          "src/main/resources/assets/alternate_dimension/models/item/rocket.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Weapons"
-    },
-    {
-      "name": "RocketProjectile",
-      "type": "projectile",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "rocket_projectile",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/RocketProjectileEntity.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Weapons"
-    },
-    {
-      "name": "RPG",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "rpg",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/rpg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/rpg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/RPGItem.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Weapons"
-    },
-    {
       "name": "Explode",
       "type": "procedure",
       "compiles": true,
@@ -3548,34 +3398,6 @@
         ]
       },
       "path": "~/GeneralFeatures/UtilProcedures"
-    },
-    {
-      "name": "RocketRecipe",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "rocket_recipe",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/recipe/rocket_recipe.json",
-          "src/main/resources/data/alternate_dimension/advancement/recipes/rocket_recipe.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Weapons"
-    },
-    {
-      "name": "RPGRecipe",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "rpg_recipe",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/advancement/recipes/rpg_recipe.json",
-          "src/main/resources/data/alternate_dimension/recipe/rpg_recipe.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Weapons"
     },
     {
       "name": "SpawnFlameParticle",
@@ -4088,67 +3910,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Decor/Recipes"
-    },
-    {
-      "name": "SpawnCloudMobs",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spawn_cloud_mobs",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/SpawnCloudMobsProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
-      "name": "AeroCore",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "aero_core",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/blockstates/aero_core.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/AeroCoreBlock.java",
-          "src/main/resources/assets/alternate_dimension/models/block/aero_core.json",
-          "src/main/resources/assets/alternate_dimension/items/aero_core.json",
-          "src/main/resources/assets/alternate_dimension/models/item/aero_core.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
-      "name": "AeroCoreLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "aero_core_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/blocks/aero_core.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
     },
     {
       "name": "CloudTempleGeneralLoot",
@@ -8354,95 +8115,6 @@
       "path": "~/GeneralFeatures/Misc"
     },
     {
-      "name": "GoldenCow",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "golden_cow",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/GoldenCowRenderer.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/GoldenCowEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/golden_cow_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/golden_cow_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/golden_cow_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "GoldenBeef",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "golden_beef",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/item/GoldenBeefItem.java",
-          "src/main/resources/assets/alternate_dimension/items/golden_beef.json",
-          "src/main/resources/assets/alternate_dimension/models/item/golden_beef.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "GoldenSteak",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "golden_steak",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/golden_steak.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/GoldenSteakItem.java",
-          "src/main/resources/assets/alternate_dimension/models/item/golden_steak.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "GoldenBeefSmelting",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "golden_beef_smelting",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/recipe/golden_beef_smelting.json",
-          "src/main/resources/data/alternate_dimension/advancement/recipes/golden_beef_smelting.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "GoldenBeefSmoking",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "golden_beef_smoking",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/advancement/recipes/golden_beef_smoking.json",
-          "src/main/resources/data/alternate_dimension/recipe/golden_beef_smoking.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "GoldenBeefCooking",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "golden_beef_cooking",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/recipe/golden_beef_cooking.json",
-          "src/main/resources/data/alternate_dimension/advancement/recipes/golden_beef_cooking.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "Sapphire",
       "type": "item",
       "compiles": true,
@@ -8679,23 +8351,6 @@
         ]
       },
       "path": "~/GeneralFeatures/UtilProcedures"
-    },
-    {
-      "name": "Viking",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "viking",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/viking_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/VikingRenderer.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/VikingEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/viking_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/viking_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Vikings"
     },
     {
       "name": "Graphite",
@@ -9292,7 +8947,7 @@
           "src/main/resources/assets/alternate_dimension/models/block/blue_mushroom_block.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "BlueMushroom",
@@ -9310,7 +8965,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/blocks/blue_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "BlueMushroomBlockRecipe",
@@ -9324,7 +8979,7 @@
           "src/main/resources/data/alternate_dimension/recipe/blue_mushroom_block_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GlowingMycelium",
@@ -9341,7 +8996,7 @@
           "src/main/resources/assets/alternate_dimension/items/glowing_mycelium.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GlowingMushroomPatch",
@@ -9356,7 +9011,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/configured_feature/glowing_mushroom_patch.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "Eleroth",
@@ -9545,32 +9200,6 @@
       "path": "~/World/Eleroth/Strata"
     },
     {
-      "name": "FrostbittenPlains",
-      "type": "biome",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "frostbitten_plains",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/biome/frostbitten_plains.json"
-        ]
-      },
-      "path": "~/World/Eleroth"
-    },
-    {
-      "name": "MushroomInfection",
-      "type": "biome",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "mushroom_infection",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/biome/mushroom_infection.json"
-        ]
-      },
-      "path": "~/World/Mushrooms"
-    },
-    {
       "name": "Shroomite",
       "type": "livingentity",
       "compiles": true,
@@ -9585,7 +9214,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/ShroomiteRenderer.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PyreSlab",
@@ -10008,7 +9637,7 @@
           "src/main/resources/assets/alternate_dimension/items/shroomium_ore.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumChunk",
@@ -10023,7 +9652,7 @@
           "src/main/resources/assets/alternate_dimension/items/shroomium_chunk.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "BlueMushroomSlab",
@@ -10121,7 +9750,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/structure/shroom_orb.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "CowShroomOrb",
@@ -10136,7 +9765,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/cow_shroom_orb.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiteShroomOrb",
@@ -10151,7 +9780,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/structure_set/shroomite_shroom_orb.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumShroomOrb",
@@ -10166,7 +9795,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/structure/shroomium_shroom_orb.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GlowingMushroom",
@@ -10181,7 +9810,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "SmallGlowingMushroom",
@@ -10196,7 +9825,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/small_glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "TallGlowingMushroom",
@@ -10211,7 +9840,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/structure/tall_glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomcapGlowingMushroom",
@@ -10226,7 +9855,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/shroomcap_glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "AeroShrine",
@@ -10257,7 +9886,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/supermega_glowing_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumOreSmelting",
@@ -10271,7 +9900,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/shroomium_ore_smelting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumOreBlasting",
@@ -10285,7 +9914,7 @@
           "src/main/resources/data/alternate_dimension/recipe/shroomium_ore_blasting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MortarAndPestle",
@@ -11875,21 +11504,6 @@
       "path": "~/World/Eleroth/Strata"
     },
     {
-      "name": "StoneRooting",
-      "type": "feature",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stone_rooting",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/placed_feature/stone_rooting.json",
-          "src/main/resources/data/alternate_dimension/worldgen/configured_feature/stone_rooting.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/stone_rooting_biome_modifier.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Strata"
-    },
-    {
       "name": "ShaleCluster",
       "type": "feature",
       "compiles": true,
@@ -13165,7 +12779,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/shroomy_crafting_table.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomyCraftingTableRecipe",
@@ -13179,42 +12793,7 @@
           "src/main/resources/data/alternate_dimension/recipe/shroomy_crafting_table_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
-    },
-    {
-      "name": "TargetPlayersAndRomans",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "target_players_and_romans",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/TargetPlayersAndRomansProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Vikings"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "CheckForHighlands",
@@ -13249,79 +12828,6 @@
       "path": "~/GeneralFeatures/UtilProcedures"
     },
     {
-      "name": "OnKillViking",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "on_kill_viking",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "immediatesourceentity",
-            "type": "entity"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/OnKillVikingProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Vikings"
-    },
-    {
-      "name": "OnKillRoman",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "on_kill_roman",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "immediatesourceentity",
-            "type": "entity"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/OnKillRomanProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Romans"
-    },
-    {
-      "name": "TargetPlayersAndVikings",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "target_players_and_vikings",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/TargetPlayersAndVikingsProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Romans"
-    },
-    {
       "name": "PyroliteChunk",
       "type": "item",
       "compiles": true,
@@ -13348,23 +12854,6 @@
       "path": "~/GeneralFeatures/Ores/Pyrolite"
     },
     {
-      "name": "Roman",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "roman",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/roman_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/RomanRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/roman_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/roman_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/RomanEntity.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Romans"
-    },
-    {
       "name": "TatteredLeather",
       "type": "item",
       "compiles": true,
@@ -13378,32 +12867,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Misc"
-    },
-    {
-      "name": "VikingLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "viking_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/viking.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Vikings"
-    },
-    {
-      "name": "RomanLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "roman_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/roman.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Romans"
     },
     {
       "name": "Candybloom",
@@ -13541,21 +13004,6 @@
       "path": "~/World/Eleroth/CandiedPlain"
     },
     {
-      "name": "RomanSpear",
-      "type": "tool",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "roman_spear",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/roman_spear.json",
-          "src/main/resources/assets/alternate_dimension/models/item/roman_spear.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/RomanSpearItem.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs/Romans"
-    },
-    {
       "name": "PhosphoriumIngot",
       "type": "item",
       "compiles": true,
@@ -13688,19 +13136,6 @@
         ]
       },
       "path": "~/World/Eleroth/Strata"
-    },
-    {
-      "name": "GoldenCowLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "golden_cow_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/golden_cow.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "MantleFurnace",
@@ -14868,7 +14303,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/RequiresMushyToolProcedure.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PlanetCore",
@@ -16545,23 +15980,6 @@
       "path": "~/GeneralFeatures/Misc"
     },
     {
-      "name": "PossessedArmor",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "possessed_armor",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/PossessedArmorRenderer.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/PossessedArmorEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/possessed_armor_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/possessed_armor_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/possessed_armor_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "SemiWoodBlocksToToolRods",
       "type": "recipe",
       "compiles": true,
@@ -16617,20 +16035,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Misc"
-    },
-    {
-      "name": "ClothFromHemp",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cloth_from_hemp",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/recipe/cloth_from_hemp.json",
-          "src/main/resources/data/alternate_dimension/advancement/recipes/cloth_from_hemp.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Growables/Hemp"
     },
     {
       "name": "FrostedGrassBlockLoot",
@@ -18327,7 +17731,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/potion/ShroomyInfectionMobEffect.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "SporeSpreader",
@@ -18344,7 +17748,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/SporeSpreaderRenderer.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "OnSkyRendered",
@@ -18491,40 +17895,6 @@
       "path": "~/GeneralFeatures/Events"
     },
     {
-      "name": "FrostyZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "frosty_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/frosty_zombie_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/frosty_zombie_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/FrostyZombieEntity.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/FrostyZombieRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/frosty_zombie_spawn_egg.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "OvergrownZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "overgrown_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/overgrown_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/OvergrownZombieRenderer.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/overgrown_zombie_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/models/item/overgrown_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/OvergrownZombieEntity.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "ApplySlowness",
       "type": "procedure",
       "compiles": true,
@@ -18561,57 +17931,6 @@
         ]
       },
       "path": "~/GeneralFeatures/UtilProcedures"
-    },
-    {
-      "name": "CorruptedZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "corrupted_zombie",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/CorruptedZombieRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/corrupted_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/CorruptedZombieEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/corrupted_zombie_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/corrupted_zombie_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "CalcifiedZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "calcified_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/calcified_zombie_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/items/calcified_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/CalcifiedZombieRenderer.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/CalcifiedZombieEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/calcified_zombie_spawn_egg.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "CactusZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cactus_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/cactus_zombie_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/cactus_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/CactusZombieEntity.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/CactusZombieRenderer.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/cactus_zombie_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "ReflectDamage",
@@ -18695,91 +18014,6 @@
         ]
       },
       "path": "~/GeneralFeatures/UtilProcedures"
-    },
-    {
-      "name": "BloodZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "blood_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/blood_zombie_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/blood_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/BloodZombieRenderer.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/BloodZombieEntity.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/blood_zombie_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "PumpkinZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "pumpkin_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/pumpkin_zombie_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/items/pumpkin_zombie_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/pumpkin_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/PumpkinZombieEntity.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/PumpkinZombieRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SpectralZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spectral_zombie",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/SpectralZombieRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/spectral_zombie_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/spectral_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/SpectralZombieEntity.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/spectral_zombie_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "EnchantedZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enchanted_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/enchanted_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/EnchantedZombieRenderer.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/enchanted_zombie_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/EnchantedZombieEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/enchanted_zombie_spawn_egg.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "MagmaticZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "magmatic_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/magmatic_zombie_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/MagmaticZombieEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/magmatic_zombie_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/magmatic_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/MagmaticZombieRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "ApplyCrudeSalveEffects",
@@ -18918,51 +18152,6 @@
       "path": "~/GeneralFeatures/Misc"
     },
     {
-      "name": "FrozenFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "frozen_flesh",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/item/FrozenFleshItem.java",
-          "src/main/resources/assets/alternate_dimension/items/frozen_flesh.json",
-          "src/main/resources/assets/alternate_dimension/models/item/frozen_flesh.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "LivingFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "living_flesh",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/living_flesh.json",
-          "src/main/resources/assets/alternate_dimension/items/living_flesh.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/LivingFleshItem.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "CorruptedFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "corrupted_flesh",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/item/CorruptedFleshItem.java",
-          "src/main/resources/assets/alternate_dimension/items/corrupted_flesh.json",
-          "src/main/resources/assets/alternate_dimension/models/item/corrupted_flesh.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "ApplyDarkness",
       "type": "procedure",
       "compiles": true,
@@ -18980,36 +18169,6 @@
         ]
       },
       "path": "~/GeneralFeatures/UtilProcedures"
-    },
-    {
-      "name": "CalcinatedFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "calcinated_flesh",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/calcinated_flesh.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/CalcinatedFleshItem.java",
-          "src/main/resources/assets/alternate_dimension/items/calcinated_flesh.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SpikyFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spiky_flesh",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/spiky_flesh.json",
-          "src/main/resources/assets/alternate_dimension/models/item/spiky_flesh.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/SpikyFleshItem.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "HurtEntityThorns",
@@ -19045,81 +18204,6 @@
         ]
       },
       "path": "~/GeneralFeatures/UtilProcedures"
-    },
-    {
-      "name": "SanguineFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sanguine_flesh",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/item/SanguineFleshItem.java",
-          "src/main/resources/assets/alternate_dimension/models/item/sanguine_flesh.json",
-          "src/main/resources/assets/alternate_dimension/items/sanguine_flesh.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "HallowedFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "hallowed_flesh",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/hallowed_flesh.json",
-          "src/main/resources/assets/alternate_dimension/items/hallowed_flesh.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/HallowedFleshItem.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "EctoplasmicFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "ectoplasmic_flesh",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/ectoplasmic_flesh.json",
-          "src/main/resources/assets/alternate_dimension/items/ectoplasmic_flesh.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/EctoplasmicFleshItem.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "EnchantedFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enchanted_flesh",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/item/EnchantedFleshItem.java",
-          "src/main/resources/assets/alternate_dimension/items/enchanted_flesh.json",
-          "src/main/resources/assets/alternate_dimension/models/item/enchanted_flesh.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "CharredFlesh",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "charred_flesh",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/charred_flesh.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/CharredFleshItem.java",
-          "src/main/resources/assets/alternate_dimension/models/item/charred_flesh.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "DormantManaStone",
@@ -19311,136 +18395,6 @@
       "path": "~/GeneralFeatures/Ores/ManaCrystal"
     },
     {
-      "name": "FrostyZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "frosty_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/frosty_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "OvergrownZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "overgrown_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/overgrown_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "CorruptedZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "corrupted_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/corrupted_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "CalcifiedZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "calcified_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/calcified_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "CactusZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cactus_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/cactus_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "BloodZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "blood_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/blood_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "PumpkinZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "pumpkin_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/pumpkin_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SpectralZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spectral_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/spectral_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "EnchantedZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "enchanted_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/enchanted_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "MagmaticZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "magmatic_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/magmatic_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "Popcorn",
       "type": "item",
       "compiles": true,
@@ -19468,40 +18422,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Misc"
-    },
-    {
-      "name": "SpiderHydra",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spider_hydra",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/spider_hydra_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/SpiderHydraEntity.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/SpiderHydraRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/spider_hydra_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/spider_hydra_spawn_egg.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "IncendiarySpider",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "incendiary_spider",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/IncendiarySpiderEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/incendiary_spider_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/incendiary_spider_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/IncendiarySpiderRenderer.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/incendiary_spider_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "FireTrail",
@@ -19535,23 +18455,6 @@
       "path": "~/GeneralFeatures/UtilProcedures"
     },
     {
-      "name": "VenomousSpider",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "venomous_spider",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/VenomousSpiderRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/venomous_spider_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/venomous_spider_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/VenomousSpiderEntity.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/venomous_spider_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "PoisonAndNauseateEntity",
       "type": "procedure",
       "compiles": true,
@@ -19569,45 +18472,6 @@
         ]
       },
       "path": "~/GeneralFeatures/UtilProcedures"
-    },
-    {
-      "name": "SpiderHydraLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spider_hydra_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/spider_hydra.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "IncendiarySpiderLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "incendiary_spider_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/incendiary_spider.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "VenomousSpiderLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "venomous_spider_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/venomous_spider.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "VenomGland",
@@ -21655,66 +20519,6 @@
       "path": "~/GeneralFeatures/Decor/Foliage"
     },
     {
-      "name": "IronGiant",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "iron_giant",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/IronGiantEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/iron_giant_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/iron_giant_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/IronGiantRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "IronGiantLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "iron_giant_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/iron_giant.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SpawnCalcifiedZombie",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spawn_calcified_zombie",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/SpawnCalcifiedZombieProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "DivineSmite",
       "type": "damagetype",
       "compiles": true,
@@ -21774,113 +20578,6 @@
       "path": "~/GeneralFeatures/UtilProcedures"
     },
     {
-      "name": "IsCalcifiedZombieShaking",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "is_calcified_zombie_shaking",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ],
-        "return_type": "logic",
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/IsCalcifiedZombieShakingProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "TransformIntoIronGiant",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "transform_into_iron_giant",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "itemstack",
-            "type": "itemstack"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/TransformIntoIronGiantProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "PermachillZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "permachill_zombie",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/permachill_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/PermachillZombieEntity.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/permachill_zombie_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/items/permachill_zombie_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/PermachillZombieRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SpawnFrostyZombie",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spawn_frosty_zombie",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/SpawnFrostyZombieProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "FrostCore",
       "type": "item",
       "compiles": true,
@@ -21894,19 +20591,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Elemental/Ice"
-    },
-    {
-      "name": "PermachillZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "permachill_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/permachill_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "LockBlock",
@@ -22187,21 +20871,6 @@
       "path": "~/GeneralFeatures/Elemental/Life"
     },
     {
-      "name": "VerdantCube",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "verdant_cube",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/structure/verdant_cube.json",
-          "src/main/resources/data/alternate_dimension/worldgen/structure_set/verdant_cube.json",
-          "src/main/resources/data/alternate_dimension/worldgen/template_pool/verdant_cube.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Elemental/Life"
-    },
-    {
       "name": "Collector",
       "type": "block",
       "compiles": true,
@@ -22447,67 +21116,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Decor/Recipes"
-    },
-    {
-      "name": "VerdantZombie",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "verdant_zombie",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/VerdantZombieRenderer.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/VerdantZombieEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/verdant_zombie_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/verdant_zombie_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/verdant_zombie_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SpawnOvergrownZombie",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "spawn_overgrown_zombie",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/SpawnOvergrownZombieProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "VerdantZombieLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "verdant_zombie_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/verdant_zombie.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "EssencePouch",
@@ -23061,23 +21669,6 @@
       "path": "~/GeneralFeatures/Misc"
     },
     {
-      "name": "ElectrifiedSpider",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "electrified_spider",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/ElectrifiedSpiderRenderer.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/ElectrifiedSpiderEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/electrified_spider_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/electrified_spider_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/electrified_spider_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "StrikeLightning",
       "type": "procedure",
       "compiles": true,
@@ -23127,19 +21718,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Elemental/Lightning"
-    },
-    {
-      "name": "ElectrifiedSpiderLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "electrified_spider_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/electrified_spider.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "ClaimGravestone",
@@ -23473,7 +22051,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/ApplyCryonicScimitarEffectsProcedure.java"
         ]
       },
-      "path": "~/GeneralFeatures/Weapons"
+      "path": "~/GeneralFeatures/Misc"
     },
     {
       "name": "CryonicScimitar",
@@ -23488,7 +22066,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/cryonic_scimitar.json"
         ]
       },
-      "path": "~/GeneralFeatures/Weapons"
+      "path": "~/GeneralFeatures/Misc"
     },
     {
       "name": "CryonicScimitarRecipe",
@@ -23502,7 +22080,7 @@
           "src/main/resources/data/alternate_dimension/recipe/cryonic_scimitar_recipe.json"
         ]
       },
-      "path": "~/GeneralFeatures/Weapons"
+      "path": "~/GeneralFeatures/Misc"
     },
     {
       "name": "MushyGeneralLoot",
@@ -23515,65 +22093,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/chests/mushy_gneral_loot.json"
         ]
       },
-      "path": "~/World/Mushrooms"
-    },
-    {
-      "name": "VikingTowerLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "viking_tower_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/chests/viking_tower_loot.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
-      "name": "CommonVikingTower",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "common_viking_tower",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/structure/common_viking_tower.json",
-          "src/main/resources/data/alternate_dimension/worldgen/structure_set/common_viking_tower.json",
-          "src/main/resources/data/alternate_dimension/worldgen/template_pool/common_viking_tower.json"
-        ]
-      },
-      "path": "~/World/Eleroth/Highlands"
-    },
-    {
-      "name": "VikingTower",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "viking_tower",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/structure/viking_tower.json",
-          "src/main/resources/data/alternate_dimension/worldgen/template_pool/viking_tower.json",
-          "src/main/resources/data/alternate_dimension/worldgen/structure_set/viking_tower.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Misc"
-    },
-    {
-      "name": "VikingShip",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "viking_ship",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/structure/viking_ship.json",
-          "src/main/resources/data/alternate_dimension/worldgen/template_pool/viking_ship.json",
-          "src/main/resources/data/alternate_dimension/worldgen/structure_set/viking_ship.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Misc"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MushroomCottage",
@@ -23588,7 +22108,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/template_pool/mushroom_cottage.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MachineRuinsAlpha",
@@ -24251,23 +22771,6 @@
       "path": "~/GeneralFeatures/Math"
     },
     {
-      "name": "HeroZombrine",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "hero_zombrine",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/hero_zombrine_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/HeroZombrineEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/hero_zombrine_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/hero_zombrine_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/HeroZombrineRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "ChanceCondition",
       "type": "procedure",
       "compiles": true,
@@ -24281,125 +22784,6 @@
         ]
       },
       "path": "~/GeneralFeatures/UtilProcedures"
-    },
-    {
-      "name": "MythrilCow",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "mythril_cow",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/mythril_cow_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/MythrilCowEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/mythril_cow_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/MythrilCowRenderer.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/mythril_cow_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "AluminumCow",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "aluminum_cow",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/AluminumCowRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/aluminum_cow_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/aluminum_cow_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/AluminumCowEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/aluminum_cow_spawn_egg.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "EvilstoneCow",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "evilstone_cow",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/EvilstoneCowEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/evilstone_cow_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/evilstone_cow_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/models/item/evilstone_cow_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/EvilstoneCowRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "ManaCrystalCow",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "mana_crystal_cow",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/mana_crystal_cow_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/ManaCrystalCowEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/mana_crystal_cow_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/ManaCrystalCowRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/mana_crystal_cow_spawn_egg.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "TitaniumCow",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "titanium_cow",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/titanium_cow_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/items/titanium_cow_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/TitaniumCowRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/titanium_cow_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/TitaniumCowEntity.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "UraniumCow",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "uranium_cow",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/uranium_cow_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/UraniumCowEntity.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/UraniumCowRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/uranium_cow_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/uranium_cow_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "QuartzCow",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "quartz_cow",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/QuartzCowRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/quartz_cow_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/QuartzCowEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/quartz_cow_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/quartz_cow_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "OreEssence",
@@ -24558,110 +22942,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Ores"
-    },
-    {
-      "name": "MythrilCowLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "mythril_cow_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/mythril_cow.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "AluminumCowLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "aluminum_cow_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/aluminum_cow.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "EvilstoneCowLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "evilstone_cow_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/evilstone_cow.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "ManaCrystalCowLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "mana_crystal_cow_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/mana_crystal_cow.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "TitaniumCowLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "titanium_cow_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/titanium_cow.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "UraniumCowLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "uranium_cow_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/uranium_cow.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "QuartzCowLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "quartz_cow_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/quartz_cow.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "HerozombrineLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "herozombrine_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/hero_zombrine.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
     },
     {
       "name": "MathEssenceFromUmberflower",
@@ -26090,7 +24370,7 @@
           "src/main/resources/assets/alternate_dimension/blockstates/shroomy_box.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomyBoxRecipe",
@@ -26104,7 +24384,7 @@
           "src/main/resources/data/alternate_dimension/recipe/shroomy_box_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "HandleBoxInteraction",
@@ -26960,264 +25240,6 @@
       "path": "~/GeneralFeatures/UniqueTreasures"
     },
     {
-      "name": "ConfigureRandomEquipment",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "configure_random_equipment",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/ConfigureRandomEquipmentProcedure.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "Survivalist",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "survivalist",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/SurvivalistEntity.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/SurvivalistRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/survivalist_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/survivalist_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/items/survivalist_spawn_egg.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SurvivalistWeapons",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "survivalist_weapons",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/survivalist_weapon.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SurvivalistLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "survivalist_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/survivalist.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "FrostfireSteve",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "frostfire_steve",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/FrostfireSteveRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/frostfire_steve_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/frostfire_steve_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/frostfire_steve_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/FrostfireSteveEntity.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "ManaCrystalProjectile",
-      "type": "projectile",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "mana_crystal_projectile",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/ManaCrystalProjectileEntity.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "ManaNinja",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "mana_ninja",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/ManaNinjaEntity.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/mana_ninja_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/models/item/mana_ninja_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/mana_ninja_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/ManaNinjaRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "FrostfireSteveLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "frostfire_steve_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/frostfire_steve.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "ManaNinjaLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "mana_ninja_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/mana_ninja.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "SapphireChicken",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sapphire_chicken",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/SapphireChickenRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/sapphire_chicken_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/SapphireChickenEntity.java",
-          "src/main/resources/assets/alternate_dimension/models/item/sapphire_chicken_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/sapphire_chicken_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "RubyChicken",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "ruby_chicken",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/ruby_chicken_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/items/ruby_chicken_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/RubyChickenEntity.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/ruby_chicken_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/RubyChickenRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "TopazChicken",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "topaz_chicken",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/TopazChickenEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/topaz_chicken_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/topaz_chicken_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/TopazChickenRenderer.java",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/topaz_chicken_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "OnyxChicken",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "onyx_chicken",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/item/onyx_chicken_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/onyx_chicken_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/OnyxChickenEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/onyx_chicken_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/OnyxChickenRenderer.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "KyaniteChicken",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_chicken",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/KyaniteChickenRenderer.java",
-          "src/main/resources/assets/alternate_dimension/items/kyanite_chicken_spawn_egg.json",
-          "src/main/resources/assets/alternate_dimension/models/item/kyanite_chicken_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/kyanite_chicken_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/KyaniteChickenEntity.java"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "JadeChicken",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "jade_chicken",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/jade_chicken_spawn_egg.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/JadeChickenEntity.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/JadeChickenRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/jade_chicken_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/jade_chicken_biome_modifier.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "TourmalineChicken",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "tourmaline_chicken",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/entity/TourmalineChickenEntity.java",
-          "src/main/resources/assets/alternate_dimension/items/tourmaline_chicken_spawn_egg.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/tourmaline_chicken_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/TourmalineChickenRenderer.java",
-          "src/main/resources/assets/alternate_dimension/models/item/tourmaline_chicken_spawn_egg.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "ApplyResistanceShort",
       "type": "procedure",
       "compiles": true,
@@ -27314,97 +25336,6 @@
       "path": "~/GeneralFeatures/Misc"
     },
     {
-      "name": "SapphireChickenLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sapphire_chicken_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/sapphire_chicken.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "RubyChickenLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "ruby_chicken_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/ruby_chicken.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "TopazChickenLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "topaz_chicken_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/topaz_chicken.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "OnyxChickenLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "onyx_chicken_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/onyx_chicken.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "KyaniteChickenLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_chicken_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/kyanite_chicken.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "JadeChickenLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "jade_chicken_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/jade_chicken.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
-      "name": "TourmalineChickenLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "tourmaline_chicken_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/entities/tourmaline_chicken.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Mobs"
-    },
-    {
       "name": "GlowingMyceliumRecipe",
       "type": "recipe",
       "compiles": true,
@@ -27416,7 +25347,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/glowing_mycelium_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GlowingMyceliumLoot",
@@ -27429,7 +25360,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/blocks/glowing_mycelium.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "BlueMushroomBlockDecompacting",
@@ -27443,7 +25374,7 @@
           "src/main/resources/data/alternate_dimension/recipe/blue_mushroom_block_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PlayAnvilHitSound",
@@ -27618,7 +25549,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/blocks/mushroom_soil.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "LiquidMycelium",
@@ -27638,7 +25569,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/fluid/types/LiquidMyceliumFluidType.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MultiShroomyFields",
@@ -27651,7 +25582,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/biome/multi_shroomy_fields.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroomBlock",
@@ -27669,7 +25600,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/purple_mushroom_block.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroomBlock",
@@ -27687,7 +25618,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/block/GreenMushroomBlockBlock.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroomBlock",
@@ -27705,7 +25636,7 @@
           "src/main/resources/assets/alternate_dimension/models/block/yellow_mushroom_block.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroom",
@@ -27723,7 +25654,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/purple_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroom",
@@ -27741,7 +25672,7 @@
           "src/main/resources/data/alternate_dimension/loot_table/blocks/green_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroom",
@@ -27759,7 +25690,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/block/YellowMushroomBlock.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroomCompacting",
@@ -27773,7 +25704,7 @@
           "src/main/resources/data/alternate_dimension/recipe/purple_mushroom_compacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroomCompacting",
@@ -27787,7 +25718,7 @@
           "src/main/resources/data/alternate_dimension/recipe/green_mushroom_compacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroomCompacting",
@@ -27801,7 +25732,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/yellow_mushroom_compacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroomDecompacting",
@@ -27815,7 +25746,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/purple_mushroom_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroomDecompacting",
@@ -27829,7 +25760,7 @@
           "src/main/resources/data/alternate_dimension/recipe/green_mushroom_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroomDecompacting",
@@ -27843,7 +25774,7 @@
           "src/main/resources/data/alternate_dimension/recipe/yellow_mushroom_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GiantBlueMushroom",
@@ -27858,28 +25789,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/placed_feature/giant_blue_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
-    },
-    {
-      "name": "Shroomia",
-      "type": "dimension",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "shroomia",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/world/teleporter/ShroomiaPortalShape.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/ShroomiaPortalBlock.java",
-          "src/main/resources/data/alternate_dimension/dimension/shroomia.json",
-          "src/main/resources/data/alternate_dimension/dimension_type/shroomia.json",
-          "src/main/resources/assets/alternate_dimension/models/block/shroomia_portal_ew.json",
-          "src/main/resources/assets/alternate_dimension/models/block/shroomia_portal_ns.json",
-          "src/main/resources/assets/alternate_dimension/blockstates/shroomia_portal.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/world/teleporter/ShroomiaTeleporter.java",
-          "src/main/resources/data/alternate_dimension/timeline/shroomia_effects.json"
-        ]
-      },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GiantGreenMushroom",
@@ -27894,7 +25804,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/placed_feature/giant_green_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GiantPurpleMushroom",
@@ -27909,7 +25819,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/placed_feature/giant_purple_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GiantYellowMushroom",
@@ -27924,7 +25834,7 @@
           "src/main/resources/data/alternate_dimension/worldgen/configured_feature/giant_yellow_mushroom.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "SkyStoneLoot",
@@ -27955,7 +25865,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/block/BlockOfShroomiumBlock.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumCompacting",
@@ -27969,7 +25879,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/shroomium_compacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "ShroomiumDecompacting",
@@ -27983,43 +25893,7 @@
           "src/main/resources/data/alternate_dimension/advancement/recipes/shroomium_decompacting.json"
         ]
       },
-      "path": "~/World/Mushrooms"
-    },
-    {
-      "name": "ActivateShroomiaPortal",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "activate_shroomia_portal",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "direction",
-            "type": "direction"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "return_type": "actionresulttype",
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/ActivateShroomiaPortalProcedure.java"
-        ]
-      },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MushroomCatalyst",
@@ -28034,7 +25908,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/item/MushroomCatalystItem.java"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "MushroomCatalystRecipe",
@@ -28048,7 +25922,7 @@
           "src/main/resources/data/alternate_dimension/recipe/mushroom_catalyst_recipe.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "FungalProcessor",
@@ -28130,7 +26004,7 @@
           "src/main/resources/data/alternate_dimension/recipe/blue_mushrooms_refining.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "PurpleMushroomsRefining",
@@ -28143,7 +26017,7 @@
           "src/main/resources/data/alternate_dimension/recipe/purple_mushrooms_refining.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "GreenMushroomsRefining",
@@ -28156,7 +26030,7 @@
           "src/main/resources/data/alternate_dimension/recipe/green_mushrooms_refining.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "YellowMushroomsRefining",
@@ -28169,7 +26043,7 @@
           "src/main/resources/data/alternate_dimension/recipe/yellow_mushrooms_refining.json"
         ]
       },
-      "path": "~/World/Mushrooms"
+      "path": "~/World/Eleroth/Mushrooms"
     },
     {
       "name": "FungalProcessorRecipe",
@@ -28250,132 +26124,6 @@
       "path": "~/GeneralFeatures/Machinery/Recipes"
     },
     {
-      "name": "HydrogenPlasmaBlock",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "hydrogen_plasma_block",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/hydrogen_plasma_block.json",
-          "src/main/resources/assets/alternate_dimension/models/block/hydrogen_plasma_block.json",
-          "src/main/resources/assets/alternate_dimension/models/item/hydrogen_plasma_block.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/HydrogenPlasmaBlockBlock.java",
-          "src/main/resources/data/alternate_dimension/loot_table/blocks/hydrogen_plasma_block.json",
-          "src/main/resources/assets/alternate_dimension/blockstates/hydrogen_plasma_block.json"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
-      "name": "HeliumPlasmaBlock",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "helium_plasma_block",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/blockstates/helium_plasma_block.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/HeliumPlasmaBlockBlock.java",
-          "src/main/resources/data/alternate_dimension/loot_table/blocks/helium_plasma_block.json",
-          "src/main/resources/assets/alternate_dimension/models/block/helium_plasma_block.json",
-          "src/main/resources/assets/alternate_dimension/models/item/helium_plasma_block.json",
-          "src/main/resources/assets/alternate_dimension/items/helium_plasma_block.json"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
-      "name": "LiquidPlasma",
-      "type": "fluid",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "liquid_plasma",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/block/LiquidPlasmaBlock.java",
-          "src/main/resources/assets/alternate_dimension/blockstates/liquid_plasma.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/fluid/LiquidPlasmaFluid.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/client/fluid/LiquidPlasmaFluidExtension.java",
-          "src/main/resources/assets/alternate_dimension/models/block/liquid_plasma.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/item/LiquidPlasmaItem.java",
-          "src/main/resources/assets/alternate_dimension/items/liquid_plasma_bucket.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/fluid/types/LiquidPlasmaFluidType.java"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
-      "name": "SolarFields",
-      "type": "biome",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "solar_fields",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/biome/solar_fields.json"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
-      "name": "Solaria",
-      "type": "dimension",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "solaria",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/world/teleporter/SolariaPortalShape.java",
-          "src/main/resources/data/alternate_dimension/dimension/solaria.json",
-          "src/main/resources/assets/alternate_dimension/models/block/solaria_portal_ns.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/world/teleporter/SolariaTeleporter.java",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/SolariaPortalBlock.java",
-          "src/main/resources/data/alternate_dimension/dimension_type/solaria.json",
-          "src/main/resources/data/alternate_dimension/timeline/solaria_fixed.json",
-          "src/main/resources/assets/alternate_dimension/blockstates/solaria_portal.json",
-          "src/main/resources/assets/alternate_dimension/models/block/solaria_portal_ew.json"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
-      "name": "ActivateSolariaPortal",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "activate_solaria_portal",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "direction",
-            "type": "direction"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "return_type": "actionresulttype",
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/procedures/ActivateSolariaPortalProcedure.java"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
       "name": "RawPlasmolium",
       "type": "item",
       "compiles": true,
@@ -28432,135 +26180,6 @@
         ]
       },
       "path": "~/GeneralFeatures/Ores/Plasmolium"
-    },
-    {
-      "name": "PlasmoliumOre",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "plasmolium_ore",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/worldgen/placed_feature/plasmolium_ore.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/plasmolium_ore_biome_modifier.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/PlasmoliumOreBlock.java",
-          "src/main/resources/assets/alternate_dimension/items/plasmolium_ore.json",
-          "src/main/resources/assets/alternate_dimension/blockstates/plasmolium_ore.json",
-          "src/main/resources/assets/alternate_dimension/models/item/plasmolium_ore.json",
-          "src/main/resources/assets/alternate_dimension/models/block/plasmolium_ore.json",
-          "src/main/resources/data/alternate_dimension/worldgen/configured_feature/plasmolium_ore.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Ores/Plasmolium"
-    },
-    {
-      "name": "PlasmoliumOreLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "plasmolium_ore_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/blocks/plasmolium_ore.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Ores/Plasmolium"
-    },
-    {
-      "name": "PlasmaFurnace",
-      "type": "block",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "plasma_furnace",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/items/plasma_furnace.json",
-          "src/main/resources/assets/alternate_dimension/blockstates/plasma_furnace.json",
-          "src/main/resources/assets/alternate_dimension/models/block/plasma_furnace.json",
-          "src/main/resources/assets/alternate_dimension/models/block/plasma_furnace_0.json",
-          "src/main/resources/data/alternate_dimension/loot_table/blocks/plasma_furnace.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/PlasmaFurnaceBlock.java",
-          "src/main/resources/assets/alternate_dimension/models/item/plasma_furnace.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/entity/PlasmaFurnaceBlockEntity.java"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
-      "name": "PlasmaFurnaceRecipe",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "plasma_furnace_recipe",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/recipe/plasma_furnace_recipe.json",
-          "src/main/resources/data/alternate_dimension/advancement/recipes/plasma_furnace_recipe.json"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
-      "name": "HydrogenPlasmaPyroliteOre",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "hydrogen_plasma_pyrolite_ore",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/alternate_dimension/models/block/hydrogen_plasma_pyrolite_ore.json",
-          "src/main/resources/assets/alternate_dimension/blockstates/hydrogen_plasma_pyrolite_ore.json",
-          "src/main/java/com/lordkittycat/alternate_dimension/block/HydrogenPlasmaPyroliteOreBlock.java",
-          "src/main/resources/assets/alternate_dimension/items/hydrogen_plasma_pyrolite_ore.json",
-          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/hydrogen_plasma_pyrolite_ore_biome_modifier.json",
-          "src/main/resources/assets/alternate_dimension/models/item/hydrogen_plasma_pyrolite_ore.json",
-          "src/main/resources/data/alternate_dimension/worldgen/placed_feature/hydrogen_plasma_pyrolite_ore.json",
-          "src/main/resources/data/alternate_dimension/worldgen/configured_feature/hydrogen_plasma_pyrolite_ore.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Ores/Pyrolite"
-    },
-    {
-      "name": "HydrogenPlasmaPyroliteOreLoot",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "hydrogen_plasma_pyrolite_ore_loot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/loot_table/blocks/hydrogen_plasma_pyrolite_ore.json"
-        ]
-      },
-      "path": "~/GeneralFeatures/Ores/Pyrolite"
-    },
-    {
-      "name": "SunIdol",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sun_idol",
-      "metadata": {
-        "files": [
-          "src/main/java/com/lordkittycat/alternate_dimension/item/SunIdolItem.java",
-          "src/main/resources/assets/alternate_dimension/items/sun_idol.json",
-          "src/main/resources/assets/alternate_dimension/models/item/sun_idol.json"
-        ]
-      },
-      "path": "~/World/Solaria"
-    },
-    {
-      "name": "SunIdolRecipe",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sun_idol_recipe",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/alternate_dimension/advancement/recipes/sun_idol_recipe.json",
-          "src/main/resources/data/alternate_dimension/recipe/sun_idol_recipe.json"
-        ]
-      },
-      "path": "~/World/Solaria"
     },
     {
       "name": "InstatunnelUpgradeRecipe",
@@ -28911,6 +26530,537 @@
         ]
       },
       "path": "~/GeneralFeatures/Machinery/Recipes"
+    },
+    {
+      "name": "PuffFluff",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "puff_fluff",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/PuffFluffItem.java",
+          "src/main/resources/assets/alternate_dimension/items/puff_fluff.json",
+          "src/main/resources/assets/alternate_dimension/models/item/puff_fluff.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Animals"
+    },
+    {
+      "name": "SnipPuff",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "snip_puff",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/SnipPuffProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Animals"
+    },
+    {
+      "name": "Puff",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "puff",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/entity/PuffEntity.java",
+          "src/main/resources/assets/alternate_dimension/models/item/puff_spawn_egg.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/PuffRenderer.java",
+          "src/main/resources/assets/alternate_dimension/items/puff_spawn_egg.json",
+          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/puff_biome_modifier.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Animals"
+    },
+    {
+      "name": "PuffFluffIntoString",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "puff_fluff_into_string",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/advancement/recipes/puff_fluff_into_string.json",
+          "src/main/resources/data/alternate_dimension/recipe/puff_fluff_into_string.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Animals"
+    },
+    {
+      "name": "PuffFluffIntoStrongThread",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "puff_fluff_into_strong_thread",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/recipe/puff_fluff_into_strong_thread.json",
+          "src/main/resources/data/alternate_dimension/advancement/recipes/puff_fluff_into_strong_thread.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Animals"
+    },
+    {
+      "name": "PuffFluffIntoCloth",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "puff_fluff_into_cloth",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/recipe/puff_fluff_into_cloth.json",
+          "src/main/resources/data/alternate_dimension/advancement/recipes/puff_fluff_into_cloth.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Animals"
+    },
+    {
+      "name": "Mimic",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mimic",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/entity/MimicEntity.java",
+          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/mimic_biome_modifier.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/MimicRenderer.java",
+          "src/main/resources/assets/alternate_dimension/items/mimic_spawn_egg.json",
+          "src/main/resources/assets/alternate_dimension/models/item/mimic_spawn_egg.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Monsters"
+    },
+    {
+      "name": "Beholder",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "beholder",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/BeholderRenderer.java",
+          "src/main/resources/assets/alternate_dimension/items/beholder_spawn_egg.json",
+          "src/main/resources/assets/alternate_dimension/models/item/beholder_spawn_egg.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/entity/BeholderEntity.java",
+          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/beholder_biome_modifier.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Monsters"
+    },
+    {
+      "name": "TauFlowerLoot",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tau_flower_loot",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/TauFlowerLootProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "Taupetal",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "taupetal",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/TaupetalItem.java",
+          "src/main/resources/assets/alternate_dimension/models/item/taupetal.json",
+          "src/main/resources/assets/alternate_dimension/items/taupetal.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "PlantTauFlower",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant_tau_flower",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "direction",
+            "type": "direction"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/PlantTauFlowerProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "TauFlower",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tau_flower",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/block/TauFlowerBlock.java",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower_3.json",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower_0.json",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower_2.json",
+          "src/main/resources/assets/alternate_dimension/blockstates/tau_flower.json",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower_1.json",
+          "src/main/resources/assets/alternate_dimension/models/block/tau_flower.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "TauSeeds",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tau_seeds",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/TauSeedsItem.java",
+          "src/main/resources/assets/alternate_dimension/items/tau_seeds.json",
+          "src/main/resources/assets/alternate_dimension/models/item/tau_seeds.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "MugrassSeeds",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mugrass_seeds",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/MugrassSeedsItem.java",
+          "src/main/resources/assets/alternate_dimension/models/item/mugrass_seeds.json",
+          "src/main/resources/assets/alternate_dimension/items/mugrass_seeds.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "MugrassLoot",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mugrass_loot",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/MugrassLootProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "PlantMugrass",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant_mugrass",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "direction",
+            "type": "direction"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/PlantMugrassProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "Mugrass",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mugrass",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/alternate_dimension/blockstates/mugrass.json",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass_0.json",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass_1.json",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass_3.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/block/MugrassBlock.java",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass_2.json",
+          "src/main/resources/assets/alternate_dimension/models/block/mugrass.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "MugrassStalk",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mugrass_stalk",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/MugrassStalkItem.java",
+          "src/main/resources/assets/alternate_dimension/items/mugrass_stalk.json",
+          "src/main/resources/assets/alternate_dimension/models/item/mugrass_stalk.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Growables/Greek Plants"
+    },
+    {
+      "name": "PlantFibers",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant_fibers",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/item/PlantFibersItem.java",
+          "src/main/resources/assets/alternate_dimension/models/item/plant_fibers.json",
+          "src/main/resources/assets/alternate_dimension/items/plant_fibers.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "PlantFibersFromMugrass",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plant_fibers_from_mugrass",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/recipe/plant_fibers_from_mugrass.json",
+          "src/main/resources/data/alternate_dimension/advancement/recipes/plant_fibers_from_mugrass.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "WeakThreadFromHemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weak_thread_from_hemp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/recipe/weak_thread_from_hemp.json",
+          "src/main/resources/data/alternate_dimension/advancement/recipes/weak_thread_from_hemp.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "ReducePuffSnipCooldown",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reduce_puff_snip_cooldown",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/ReducePuffSnipCooldownProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Animals"
+    },
+    {
+      "name": "BonemealPlant",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bonemeal_plant",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/BonemealPlantProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "FloralBlend",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "floral_blend",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/alternate_dimension/items/floral_blend.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/item/FloralBlendItem.java",
+          "src/main/resources/assets/alternate_dimension/models/item/floral_blend.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "FloralBlendRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "floral_blend_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/alternate_dimension/recipe/floral_blend_recipe.json",
+          "src/main/resources/data/alternate_dimension/advancement/recipes/floral_blend_recipe.json"
+        ]
+      },
+      "path": "~/GeneralFeatures/Misc"
     }
   ],
   "variable_elements": [
@@ -29180,7 +27330,6 @@
     ],
     "ENTITIES:minecraft:impact_projectiles": [
       "CUSTOM:PlusProjectile",
-      "CUSTOM:SeedProjectile",
       "CUSTOM:VarProjectile"
     ],
     "BIOMES:mod:highlands_biomes": [
@@ -29200,9 +27349,7 @@
       "CUSTOM:RedwoodForest",
       "CUSTOM:FruityGardens",
       "CUSTOM:CalmOcean",
-      "CUSTOM:EnchantedForest",
-      "CUSTOM:FrostbittenPlains",
-      "CUSTOM:MushroomInfection"
+      "CUSTOM:EnchantedForest"
     ],
     "ITEMS:mod:titanium_tier": [
       "TAG:mod:mythril_tier"
@@ -29222,10 +27369,8 @@
       "TAG:minecraft:axes",
       "TAG:minecraft:swords",
       "CUSTOM:MathWorkbook",
-      "CUSTOM:SeedGun",
       "CUSTOM:FunctionBlaster",
-      "CUSTOM:BreadstickLauncher",
-      "CUSTOM:RPG"
+      "CUSTOM:BreadstickLauncher"
     ],
     "BLOCKS:minecraft:animals_spawnable_on": [
       "CUSTOM:GlowingMycelium",
@@ -29379,15 +27524,12 @@
     ],
     "ENTITIES:mod:void_mobs": [
       "CUSTOM:CorruptedElf",
-      "CUSTOM:DarkWolf",
-      "CUSTOM:CorruptedZombie"
+      "CUSTOM:DarkWolf"
     ],
     "ENTITIES:mod:hallowed_mobs": [
       "CUSTOM:HallowedOne"
     ],
-    "ENTITIES:mod:vikings": [
-      "CUSTOM:Viking"
-    ],
+    "ENTITIES:mod:vikings": [],
     "BLOCKS:mod:pine_logs": [
       "CUSTOM:PineLog",
       "CUSTOM:PineWood",
@@ -29410,9 +27552,7 @@
       "CUSTOM:HempSeeds",
       "CUSTOM:BarleySeeds"
     ],
-    "ENTITIES:mod:romans": [
-      "CUSTOM:Roman"
-    ],
+    "ENTITIES:mod:romans": [],
     "ITEMS:mod:furnaces": [
       "CUSTOM:ShaleFurnace",
       "CUSTOM:MantleFurnace",
@@ -29790,17 +27930,6 @@
     ],
     "ITEMS:mod:natural_drops": [
       "CUSTOM:Gingerbread",
-      "CUSTOM:GoldenBeef",
-      "CUSTOM:FrozenFlesh",
-      "CUSTOM:LivingFlesh",
-      "CUSTOM:CorruptedFlesh",
-      "CUSTOM:CalcinatedFlesh",
-      "CUSTOM:SpikyFlesh",
-      "CUSTOM:SanguineFlesh",
-      "CUSTOM:HallowedFlesh",
-      "CUSTOM:EctoplasmicFlesh",
-      "CUSTOM:EnchantedFlesh",
-      "CUSTOM:CharredFlesh",
       "CUSTOM:VenomGland",
       "CUSTOM:FrostCore",
       "CUSTOM:Stardust",
@@ -29821,12 +27950,7 @@
       "CUSTOM:OreEssence"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~MantleMythrilOre@CUSTOM:MantleMythrilOre",
-      "~ShaleMythrilOre@CUSTOM:ShaleMythrilOre",
-      "~VeridiumMythrilOre@CUSTOM:VeridiumMythrilOre",
       "~ShroomiumOre@CUSTOM:ShroomiumOre",
-      "~HydrogenPlasmaPyroliteOre@CUSTOM:HydrogenPlasmaPyroliteOre",
-      "~PlasmoliumOre@CUSTOM:PlasmoliumOre",
       "~FungalProcessor@CUSTOM:FungalProcessor",
       "~BlockOfShroomium@CUSTOM:BlockOfShroomium",
       "~Extractor@CUSTOM:Extractor",
@@ -29874,6 +27998,9 @@
       "~PureBrickSlab@CUSTOM:PureBrickSlab",
       "~PureBricks@CUSTOM:PureBricks",
       "~ElementalInscriber@CUSTOM:ElementalInscriber",
+      "~MantleMythrilOre@CUSTOM:MantleMythrilOre",
+      "~ShaleMythrilOre@CUSTOM:ShaleMythrilOre",
+      "~VeridiumMythrilOre@CUSTOM:VeridiumMythrilOre",
       "~AluminumChain@CUSTOM:AluminumChain",
       "~FrostedGlassPane@CUSTOM:FrostedGlassPane",
       "~CandiedGlassPane@CUSTOM:CandiedGlassPane",
@@ -29966,7 +28093,6 @@
       "~ScorchedEarthSlab@CUSTOM:ScorchedEarthSlab",
       "~UraniumBlock@CUSTOM:UraniumBlock",
       "~EvilstoneBlock@CUSTOM:EvilstoneBlock",
-      "~AeroCore@CUSTOM:AeroCore",
       "~CloudPillar@CUSTOM:CloudPillar",
       "~CloudBrickStairs@CUSTOM:CloudBrickStairs",
       "~CloudBrickSlab@CUSTOM:CloudBrickSlab",
@@ -29987,7 +28113,6 @@
       "~BeetleNest@CUSTOM:BeetleNest",
       "~ScorchedEarth@CUSTOM:ScorchedEarth",
       "~TitaniumBlock@CUSTOM:TitaniumBlock",
-      "~PlasmaFurnace@CUSTOM:PlasmaFurnace",
       "CUSTOM:ShaleFurnace",
       "CUSTOM:MantleFurnace",
       "CUSTOM:VeridiumFurnace"
@@ -30040,25 +28165,15 @@
       "CUSTOM:FireSpirit",
       "CUSTOM:BeetleBrute",
       "CUSTOM:BeetleChaser",
-      "CUSTOM:BeetleQueen",
-      "CUSTOM:MagmaticZombie",
-      "CUSTOM:IncendiarySpider"
+      "CUSTOM:BeetleQueen"
     ],
     "ENTITIES:mod:ice_mobs": [
-      "CUSTOM:CloudKitty",
-      "CUSTOM:CloudyWolf",
       "CUSTOM:SkyTurtle",
-      "CUSTOM:IceSpirit",
-      "CUSTOM:FrostyZombie",
-      "CUSTOM:PermachillZombie"
+      "CUSTOM:IceSpirit"
     ],
     "ENTITIES:mod:life_mobs": [
       "CUSTOM:Elf",
-      "CUSTOM:LifeSpirit",
-      "CUSTOM:OvergrownZombie",
-      "CUSTOM:CactusZombie",
-      "CUSTOM:VenomousSpider",
-      "CUSTOM:VerdantZombie"
+      "CUSTOM:LifeSpirit"
     ],
     "ENTITIES:mod:essence_mobs": [
       "#mod:hallowed_mobs",
@@ -30077,15 +28192,7 @@
     "ITEMS:alternate_dimension:darksteel_sword_repair_items": [],
     "ITEMS:alternate_dimension:darksteel_hoe_repair_items": [],
     "BLOCKS:minecraft:replaceable": [
-      "~LiquidPlasma@CUSTOM:LiquidPlasma",
       "~LiquidMycelium@CUSTOM:LiquidMycelium"
-    ],
-    "BLOCKS:minecraft:overworld_carver_replaceables": [
-      "~Solaria@CUSTOM:HeliumPlasmaBlock",
-      "~Solaria@CUSTOM:HydrogenPlasmaBlock",
-      "~Shroomia@CUSTOM:MushroomSoil",
-      "~Shroomia@CUSTOM:GlowingMycelium",
-      "~Shroomia@CUSTOM:RichDirt"
     ],
     "ITEMS:alternate_dimension:plasmolium_pickaxe_repair_items": [],
     "ITEMS:alternate_dimension:plasmolium_axe_repair_items": [],
@@ -30114,19 +28221,17 @@
       "~EnchantedHelmet@CUSTOM:EnchantedHelmet",
       "~Wrench@CUSTOM:Wrench",
       "~MortarAndPestle@CUSTOM:MortarAndPestle",
-      "~RPG@CUSTOM:RPG",
       "~ItemIncinerator@CUSTOM:ItemIncinerator",
       "~MathWorkbook@CUSTOM:MathWorkbook"
     ],
     "ITEMS:minecraft:swords": [
       "~CryonicScimitar@CUSTOM:CryonicScimitar",
-      "~RomanSpear@CUSTOM:RomanSpear",
       "~BeetleSword@CUSTOM:BeetleSword",
       "~CheeseSword@CUSTOM:CheeseSword"
     ],
     "BLOCKS:minecraft:mineable/shovel": [
-      "~TheDirtBlock@CUSTOM:TheDirtBlock",
       "~RichFarmland@CUSTOM:RichFarmland",
+      "~TheDirtBlock@CUSTOM:TheDirtBlock",
       "~EnchantedGrassBlock@CUSTOM:EnchantedGrassBlock",
       "~FrostedGrassBlock@CUSTOM:FrostedGrassBlock",
       "~CandiedGrassBlock@CUSTOM:CandiedGrassBlock",
@@ -30153,7 +28258,6 @@
       "~BeetleArmor@CUSTOM:BeetleArmor.boots"
     ],
     "BLOCKS:minecraft:needs_iron_tool": [
-      "~PlasmoliumOre@CUSTOM:PlasmoliumOre",
       "~MantleHolystoneOre@CUSTOM:MantleHolystoneOre",
       "~ShaleHolystoneOre@CUSTOM:ShaleHolystoneOre",
       "~VeridiumHolystoneOre@CUSTOM:VeridiumHolystoneOre",
@@ -30395,9 +28499,7 @@
     ],
     "ITEMS:minecraft:meat": [
       "~CookedMetalmeat@CUSTOM:CookedMetalmeat",
-      "~RawMetalmeat@CUSTOM:RawMetalmeat",
-      "~GoldenSteak@CUSTOM:GoldenSteak",
-      "~GoldenBeef@CUSTOM:GoldenBeef"
+      "~RawMetalmeat@CUSTOM:RawMetalmeat"
     ],
     "BLOCKS:minecraft:walls": [
       "~AstralBrickWall@CUSTOM:AstralBrickWall",
@@ -30421,28 +28523,6 @@
     "BLOCKS:minecraft:mob_interactable_doors": [
       "~CorruptDoor@CUSTOM:CorruptDoor",
       "~PureDoor@CUSTOM:PureDoor"
-    ],
-    "ENTITIES:minecraft:undead": [
-      "~HeroZombrine@CUSTOM:HeroZombrine",
-      "~VerdantZombie@CUSTOM:VerdantZombie",
-      "~PermachillZombie@CUSTOM:PermachillZombie",
-      "~IronGiant@CUSTOM:IronGiant",
-      "~MagmaticZombie@CUSTOM:MagmaticZombie",
-      "~EnchantedZombie@CUSTOM:EnchantedZombie",
-      "~SpectralZombie@CUSTOM:SpectralZombie",
-      "~PumpkinZombie@CUSTOM:PumpkinZombie",
-      "~BloodZombie@CUSTOM:BloodZombie",
-      "~CactusZombie@CUSTOM:CactusZombie",
-      "~CalcifiedZombie@CUSTOM:CalcifiedZombie",
-      "~CorruptedZombie@CUSTOM:CorruptedZombie",
-      "~OvergrownZombie@CUSTOM:OvergrownZombie",
-      "~FrostyZombie@CUSTOM:FrostyZombie"
-    ],
-    "ENTITIES:minecraft:arthropod": [
-      "~ElectrifiedSpider@CUSTOM:ElectrifiedSpider",
-      "~VenomousSpider@CUSTOM:VenomousSpider",
-      "~IncendiarySpider@CUSTOM:IncendiarySpider",
-      "~SpiderHydra@CUSTOM:SpiderHydra"
     ]
   },
   "tab_element_order": {
@@ -30476,7 +28556,6 @@
       "MeteoriteBlock",
       "Rations",
       "CloudBlock",
-      "AeroCore",
       "BushLeaves",
       "HempSeeds",
       "BarleySeeds",
@@ -30551,11 +28630,6 @@
       "GreenMushroomBlock",
       "YellowMushroomBlock",
       "ShroomiumOre",
-      "HydrogenPlasmaBlock",
-      "HeliumPlasmaBlock",
-      "HydrogenPlasmaPyroliteOre",
-      "PlasmoliumOre",
-      "LiquidPlasma",
       "Shale",
       "ShaleCobble",
       "ShaleAluminumOre",
@@ -30617,7 +28691,9 @@
       "StrawberryBush",
       "RaspberryBush",
       "BlueberryBush",
-      "BlackberryBush"
+      "BlackberryBush",
+      "TauSeeds",
+      "MugrassSeeds"
     ],
     "CUSTOM:AlternateDimensionMaterials": [
       "RawAluminum",
@@ -30693,7 +28769,9 @@
       "PyroliteChunk",
       "Pyrobricks",
       "ToolRod",
+      "PuffFluff",
       "Cloth",
+      "EnchantedLinen",
       "ScorchedBowl",
       "PineBowl",
       "RedwoodBowl",
@@ -30715,16 +28793,6 @@
       "RawMetalmeat",
       "CookedMetalmeat",
       "BlessedFlesh",
-      "FrozenFlesh",
-      "LivingFlesh",
-      "CorruptedFlesh",
-      "CalcinatedFlesh",
-      "SpikyFlesh",
-      "SanguineFlesh",
-      "HallowedFlesh",
-      "EctoplasmicFlesh",
-      "EnchantedFlesh",
-      "CharredFlesh",
       "VenomGland",
       "Stardust",
       "BeetleShell",
@@ -30742,10 +28810,7 @@
       "ManaCrystal",
       "FruitPaste",
       "FruitSalad",
-      "Rocket",
       "Term",
-      "GoldenBeef",
-      "GoldenSteak",
       "Sapphire",
       "Topaz",
       "Ruby",
@@ -30777,24 +28842,23 @@
       "Phosphorus",
       "PhosphoriumIngot",
       "HalloweenQuestDisc",
-      "EnchantedLinen"
+      "Taupetal",
+      "MugrassStalk",
+      "PlantFibers"
     ],
     "CUSTOM:AlternateDimensionEquipment": [
       "MathWorkbook",
       "FunctionBlaster",
       "SigmaNotator",
-      "RPG",
       "StarcallerScepter",
       "MinersPet",
       "AdventurersPet",
       "WarriorsPet",
       "CheeseSword",
-      "SeedGun",
       "BeetleSword",
       "BeetleArmor",
       "CryonicScimitar",
       "BreadstickLauncher",
-      "RomanSpear",
       "NightVisionArmor",
       "EnchantedHelmet",
       "ItemIncinerator",
@@ -30836,9 +28900,9 @@
       "HomeBlock",
       "PortalWand",
       "MushroomCatalyst",
-      "SunIdol",
       "Wrench",
       "PositionCard",
+      "DeathPosCard",
       "ManaMeter",
       "ManaInserter",
       "Spikes",
@@ -30885,9 +28949,8 @@
       "ShaleFurnace",
       "MantleFurnace",
       "VeridiumFurnace",
-      "PlasmaFurnace",
       "BlockShaperCasing",
-      "DeathPosCard"
+      "FloralBlend"
     ],
     "CUSTOM:AlternateDimensionDecor": [
       "AluminumChain",
@@ -31071,6 +29134,9 @@
       "AstralBrickWall"
     ],
     "CUSTOM:AlternateDimensionMobs": [
+      "Puff",
+      "Shroomite",
+      "SkyTurtle",
       "Beetle",
       "BeetleBrute",
       "BeetleChaser",
@@ -31084,57 +29150,14 @@
       "Elf",
       "CorruptedElf",
       "DarkWolf",
-      "CloudKitty",
-      "CloudyWolf",
-      "SkyTurtle",
       "LifeSpirit",
       "FireSpirit",
       "IceSpirit",
       "CandySpirit",
-      "GoldenCow",
-      "QuartzCow",
-      "ManaCrystalCow",
-      "AluminumCow",
-      "UraniumCow",
-      "EvilstoneCow",
-      "TitaniumCow",
-      "MythrilCow",
-      "SapphireChicken",
-      "RubyChicken",
-      "TopazChicken",
-      "OnyxChicken",
-      "KyaniteChicken",
-      "JadeChicken",
-      "TourmalineChicken",
-      "Viking",
-      "Roman",
-      "Shroomite",
       "SporeSpreader",
       "HallowedOne",
-      "PossessedArmor",
       "Arminionite",
-      "FrostyZombie",
-      "PermachillZombie",
-      "OvergrownZombie",
-      "VerdantZombie",
-      "CorruptedZombie",
-      "CalcifiedZombie",
-      "IronGiant",
-      "CactusZombie",
-      "BloodZombie",
-      "PumpkinZombie",
-      "SpectralZombie",
-      "EnchantedZombie",
-      "MagmaticZombie",
-      "HeroZombrine",
-      "SpiderHydra",
-      "IncendiarySpider",
-      "VenomousSpider",
-      "ElectrifiedSpider",
       "Axiomorph",
-      "Survivalist",
-      "FrostfireSteve",
-      "ManaNinja",
       "BasicGoodieBag",
       "EnchantedGoodieBag",
       "MetallicGoodieBag",
@@ -31144,7 +29167,9 @@
       "VerdantGoodieBag",
       "FrostyGoodieBag",
       "UmbralGoodieBag",
-      "AngelicGoodieBag"
+      "AngelicGoodieBag",
+      "Mimic",
+      "Beholder"
     ]
   },
   "language_map": {
@@ -31179,7 +29204,6 @@
       "item.alternate_dimension.portal_wand": "Portal Wand",
       "item.alternate_dimension.dark_wolf_spawn_egg": "Dark Wolf Spawn Egg",
       "item.alternate_dimension.halloween_quest_disc.desc": "Halloween Quest - Zane Little Music",
-      "item.alternate_dimension.seed_gun": "Seed Gun",
       "block.alternate_dimension.home_block": "Home Block",
       "item.alternate_dimension.sigma_notator.description_0": "A powerful, explosive math weapon that shoots explosive term projectiles.",
       "item.alternate_dimension.chicken_parmesan": "Chicken Parmesan",
@@ -31203,7 +29227,6 @@
       "item.alternate_dimension.cheese": "Cheese",
       "item.alternate_dimension.beetle_sword": "The Beetle Blade",
       "item.alternate_dimension.titanium_plate": "Titanium Plate",
-      "item.alternate_dimension.rocket": "Rocket",
       "entity.alternate_dimension.dark_wolf": "Dark Wolf",
       "block.alternate_dimension.compressed_bark": "Compressed Bark",
       "block.alternate_dimension.cloud_brick_stairs": "Cloud Brick Stairs",
@@ -31213,7 +29236,6 @@
       "block.alternate_dimension.alloy_smelter": "Alloy Smelter",
       "block.alternate_dimension.generator": "Generator",
       "biome.alternate_dimension.fruity_gardens": "Fruity Gardens",
-      "entity.alternate_dimension.cloud_kitty": "Cloud Guardian Alpha",
       "item.alternate_dimension.meteorite_dust": "Meteorite Dust",
       "biome.alternate_dimension.highlands": "Highlands",
       "gui.alternate_dimension.backpack_gui.label_backpack": "Satchel",
@@ -31227,7 +29249,6 @@
       "entity.alternate_dimension.blue_gummy_bear": "Blue Gummy Bear",
       "death.attack.math_damage.item": "%1$s was caught cheating on %2$s\u0027s math test with %3$s",
       "item.alternate_dimension.halloween_quest_disc.description_0": "I think this is the wrong type of disk...",
-      "entity.alternate_dimension.cloudy_wolf": "Cloud Guardian Beta",
       "block.alternate_dimension.scorched_bush": "Scorched Bush",
       "block.alternate_dimension.titanium_block": "Block of Titanium",
       "item.alternate_dimension.elf_spawn_egg": "Elf Spawn Egg",
@@ -31239,7 +29260,6 @@
       "item.alternate_dimension.candy_cane": "Candy Cane",
       "item.alternate_dimension.red_gummy_bear_item": "Red Gummy Bear",
       "item.alternate_dimension.beetle_shell": "Beetle Shell",
-      "item.alternate_dimension.cloud_kitty_spawn_egg": "Cloud Guardian Alpha Spawn Egg",
       "entity.alternate_dimension.friendly_beetle": "Beetle",
       "block.alternate_dimension.nuclear_reactor": "Nuclear Reactor",
       "entity.alternate_dimension.fire_spirit": "Fire Spirit",
@@ -31275,7 +29295,6 @@
       "block.alternate_dimension.lightning_block": "Lightning Block",
       "block.alternate_dimension.salt_block": "Salt Block",
       "block.alternate_dimension.dried_fruit": "Dried Fruit",
-      "item.alternate_dimension.seed_gun.description_0": "Requires Alternate Dimension seeds as ammo",
       "item.alternate_dimension.item_incinerator": "Item Incinerator",
       "subtitles.boss_battle": "",
       "item.alternate_dimension.life_spirit_spawn_egg": "Life Spirit Spawn Egg",
@@ -31284,7 +29303,6 @@
       "entity.alternate_dimension.waiter": "Waiter",
       "item.alternate_dimension.math_workbook": "Math Workbook",
       "block.alternate_dimension.bush_leaves": "Bush Leaves",
-      "item.alternate_dimension.rpg": "RPG",
       "biome.alternate_dimension.thick_forest": "Lush Forest",
       "item.alternate_dimension.evilstone_gem": "Evilstone Gem",
       "block.alternate_dimension.restless_beetle_nest": "Restless Beetle Nest",
@@ -31339,7 +29357,6 @@
       "item.alternate_dimension.beetle_sword.description_0": "A powerful relic created by a mythril sword swallowed by the beetle queen, infusing it with beetle power.",
       "item.alternate_dimension.chef_spawn_egg": "Chef Spawn Egg",
       "subtitles.redwood_forest": "",
-      "item.alternate_dimension.cloudy_wolf_spawn_egg": "Cloud Guardian Beta Spawn Egg",
       "item.alternate_dimension.uranium_gear": "Uranium Gear",
       "entity.alternate_dimension.candy_spirit": "Candy Spirit",
       "item.alternate_dimension.light_blue_gummy_bear": "Light Blue Gummy Bear",
@@ -31437,11 +29454,6 @@
       "death.attack.spike.item": "%1$s was innards were pierced by %2$s using %3$s",
       "death.attack.spike": "%1$s was impaled by a spike",
       "block.alternate_dimension.spikes": "Spikes",
-      "entity.alternate_dimension.golden_cow": "Golden Cow",
-      "item.alternate_dimension.golden_cow_spawn_egg": "Golden Cow Spawn Egg",
-      "item.alternate_dimension.golden_beef": "Golden Beef",
-      "item.alternate_dimension.golden_steak": "Golden Steak",
-      "item.alternate_dimension.golden_steak.description_0": "The shiniest piece o\u0027 steak y\u0027all\u0027ve ever seen!",
       "item.alternate_dimension.sapphire": "Sapphire",
       "item.alternate_dimension.topaz": "Topaz",
       "item.alternate_dimension.ruby": "Ruby",
@@ -31450,8 +29462,6 @@
       "block.alternate_dimension.ruby_block": "Block of Ruby",
       "block.alternate_dimension.shale": "Shale",
       "block.alternate_dimension.shale_cobble": "Shale Cobble",
-      "entity.alternate_dimension.viking": "Viking",
-      "item.alternate_dimension.viking_spawn_egg": "Viking Spawn Egg",
       "block.alternate_dimension.crystal_chest": "Crystal Chest",
       "item.alternate_dimension.graphite": "Graphite Sheets",
       "block.alternate_dimension.compressed_cobblestone_slab": "Compressed Cobblestone Slab",
@@ -31480,9 +29490,7 @@
       "gui.alternate_dimension.mana_bar.label_mana": "Mana",
       "item.alternate_dimension.icy_shards": "Icy Shards",
       "block.alternate_dimension.permafrost_block": "Permafrost Block",
-      "biome.alternate_dimension.frostbitten_plains": "Frostbitten Tundra",
       "subtitles.frostbitten_plains": "",
-      "biome.alternate_dimension.mushroom_infection": "Mushroom Infection",
       "subtitles.mushroom_infection": "",
       "entity.alternate_dimension.shroomite": "Shroomite",
       "item.alternate_dimension.shroomite_spawn_egg": "Shroomite Spawn Egg",
@@ -31616,13 +29624,10 @@
       "block.alternate_dimension.enchanted_grass_block": "Enchanted Grass Block",
       "block.alternate_dimension.shroomy_crafting_table": "Shroomy Crafting Table",
       "item.alternate_dimension.pyrolite_chunk": "Pyrolite Chunk",
-      "item.alternate_dimension.roman_spawn_egg": "Roman Spawn Egg",
-      "entity.alternate_dimension.roman": "Roman",
       "item.alternate_dimension.tattered_leather": "Tattered Leather Scraps",
       "block.alternate_dimension.candybloom": "Candybloom",
       "block.alternate_dimension.tall_wild_bush": "Tall Wild Bush",
       "block.alternate_dimension.candy_cane_crafting_table": "Candy Cane Crafting Table",
-      "item.alternate_dimension.roman_spear": "Roman Spear",
       "item.alternate_dimension.phosphorium_ingot": "Phosphorium Ingot",
       "block.alternate_dimension.veridium_pyrolite_ore": "Veridium Pyrolite Ore",
       "block.alternate_dimension.shale_pyrolite_ore": "Shale Pyrolite Ore",
@@ -31745,8 +29750,6 @@
       "item.alternate_dimension.instavator.description_1": "Extremely useful for beginner and veteran miners alike!",
       "item.alternate_dimension.instavator.description_0": "Blows out a huge vertical tunnel whilst keeping all the ores.",
       "item.alternate_dimension.instavator.description_2": "WARNING! Steve Mining Co. is not responsible for any fall damage casualties that result from the use of this item.",
-      "entity.alternate_dimension.possessed_armor": "Possessed Armor",
-      "item.alternate_dimension.possessed_armor_spawn_egg": "Possessed Armor Spawn Egg",
       "item.alternate_dimension.cloth": "Cloth",
       "block.alternate_dimension.greenwood_planks": "Greenwood Planks",
       "block.alternate_dimension.greenwood_stairs": "Greenwood Stairs",
@@ -31824,7 +29827,6 @@
       "item.alternate_dimension.cloud_brick_slab": "Cloud Brick Slab",
       "item.alternate_dimension.cloud_brick_stairs": "Cloud Brick Stairs",
       "item.alternate_dimension.cloud_pillar": "Cloud Pillar",
-      "item.alternate_dimension.aero_core": "Aero Core",
       "item.alternate_dimension.home_block": "Home Block",
       "item.alternate_dimension.evilstone_block": "Block of Evilstone",
       "item.alternate_dimension.magic_dust_block": "Block of Magic Dust",
@@ -32092,40 +30094,10 @@
       "item.alternate_dimension.candy_cane_crafting_table": "Candy Cane Crafting Table",
       "item.alternate_dimension.scorched_platform": "Scorched Platform",
       "item.alternate_dimension.cloud_platform": "Cloud Platform",
-      "item.alternate_dimension.frosty_zombie_spawn_egg": "Frosty Zombie Spawn Egg",
-      "entity.alternate_dimension.frosty_zombie": "Frosty Zombie",
-      "item.alternate_dimension.overgrown_zombie_spawn_egg": "Overgrown Zombie Spawn Egg",
-      "entity.alternate_dimension.overgrown_zombie": "Overgrown Zombie",
-      "item.alternate_dimension.corrupted_zombie_spawn_egg": "Corrupted Zombie Spawn Egg",
-      "entity.alternate_dimension.corrupted_zombie": "Corrupted Zombie",
-      "item.alternate_dimension.calcified_zombie_spawn_egg": "Calcified Zombie Spawn Egg",
-      "entity.alternate_dimension.calcified_zombie": "Calcified Zombie",
-      "entity.alternate_dimension.cactus_zombie": "Cactus Zombie",
-      "item.alternate_dimension.cactus_zombie_spawn_egg": "Cactus Zombie Spawn Egg",
-      "item.alternate_dimension.blood_zombie_spawn_egg": "Blood Zombie Spawn Egg",
-      "entity.alternate_dimension.blood_zombie": "Blood Zombie",
-      "item.alternate_dimension.pumpkin_zombie_spawn_egg": "Pumpkin Zombie Spawn Egg",
-      "entity.alternate_dimension.pumpkin_zombie": "Pumpkin Zombie",
-      "item.alternate_dimension.spectral_zombie_spawn_egg": "Spectral Zombie Spawn Egg",
-      "entity.alternate_dimension.spectral_zombie": "Spectral Zombie",
-      "item.alternate_dimension.enchanted_zombie_spawn_egg": "Enchanted Zombie Spawn Egg",
-      "entity.alternate_dimension.enchanted_zombie": "Enchanted Zombie",
-      "item.alternate_dimension.magmatic_zombie_spawn_egg": "Magmatic Zombie Spawn Egg",
-      "entity.alternate_dimension.magmatic_zombie": "Magmatic Zombie",
       "item.alternate_dimension.crude_salve.description_0": "Use to heal 10 HP over 20 seconds.",
       "item.alternate_dimension.crude_salve": "Crude Salve",
       "item.alternate_dimension.crude_bandage": "Crude Bandage",
       "item.alternate_dimension.crude_bandage.description_0": "Instantly heals 3 HP when used.",
-      "item.alternate_dimension.frozen_flesh": "Frozen Flesh",
-      "item.alternate_dimension.living_flesh": "Living Flesh",
-      "item.alternate_dimension.corrupted_flesh": "Corrupted Flesh",
-      "item.alternate_dimension.calcinated_flesh": "Calcinated Flesh",
-      "item.alternate_dimension.spiky_flesh": "Spiky Flesh",
-      "item.alternate_dimension.sanguine_flesh": "Sanguine Flesh",
-      "item.alternate_dimension.hallowed_flesh": "Hallowed Flesh",
-      "item.alternate_dimension.ectoplasmic_flesh": "Ectoplasmic Flesh",
-      "item.alternate_dimension.enchanted_flesh": "Enchanted Flesh",
-      "item.alternate_dimension.charred_flesh": "Charred Flesh",
       "item.alternate_dimension.dormant_mana_stone.description_1": "Use Magic Dust and Mana Crystals to reawaken it.",
       "item.alternate_dimension.dormant_mana_stone.description_0": "A mana stone that has lost its power with time or use.",
       "item.alternate_dimension.dormant_mana_stone": "Dormant Mana Stone",
@@ -32136,12 +30108,6 @@
       "item.alternate_dimension.shale_mana_crystal_ore": "Shale Mana Crystal Ore",
       "item.alternate_dimension.mantle_mana_crystal_ore": "Mantle Mana Crystal Ore",
       "item.alternate_dimension.popcorn": "Popcorn",
-      "entity.alternate_dimension.spider_hydra": "Spider Hydra",
-      "item.alternate_dimension.spider_hydra_spawn_egg": "Spider Hydra Spawn Egg",
-      "item.alternate_dimension.incendiary_spider_spawn_egg": "Incendiary Spider Spawn Egg",
-      "entity.alternate_dimension.incendiary_spider": "Incendiary Spider",
-      "entity.alternate_dimension.venomous_spider": "Venomous Spider",
-      "item.alternate_dimension.venomous_spider_spawn_egg": "Venomous Spider Spawn Egg",
       "item.alternate_dimension.venom_gland": "Venom Gland",
       "item.alternate_dimension.conveyor_belt": "Conveyor Belt",
       "item.alternate_dimension.onyx": "Onyx",
@@ -32181,14 +30147,9 @@
       "item.alternate_dimension.cheeseflower": "Cheeseflower",
       "item.alternate_dimension.lemon_growth": "Lemon Growth",
       "item.alternate_dimension.lime_growth": "Lime Growth",
-      "item.alternate_dimension.iron_giant_spawn_egg": "The Iron Giant Spawn Egg",
-      "entity.alternate_dimension.iron_giant": "The Iron Giant",
       "death.attack.divine_smite": "%1$s was smitten with divine power",
       "death.attack.divine_smite.player": "%1$s could not escape %2$s\u0027s divine judgement",
       "death.attack.divine_smite.item": "%1$s was smitten by %2$s using %3$s",
-      "item.alternate_dimension.corrupted_flesh.description_0": "May have side effects when fed to some mobs.",
-      "entity.alternate_dimension.permachill_zombie": "Permachill Zombie",
-      "item.alternate_dimension.permachill_zombie_spawn_egg": "Permachill Zombie Spawn Egg",
       "item.alternate_dimension.frost_core": "Frost Core",
       "item.alternate_dimension.lock_block": "Lock Block",
       "item.alternate_dimension.key.description_0": "Used to unlock locks. (duh)",
@@ -32208,8 +30169,6 @@
       "item.alternate_dimension.astral_brick_stairs": "Astral Brick Stairs",
       "item.alternate_dimension.astral_brick_wall": "Astral Brick Wall",
       "item.alternate_dimension.stardust": "Stardust",
-      "item.alternate_dimension.verdant_zombie_spawn_egg": "Verdant Zombie Spawn Egg",
-      "entity.alternate_dimension.verdant_zombie": "Verdant Zombie",
       "item.alternate_dimension.essence_pouch": "Essence Pouch",
       "gui.alternate_dimension.essence_pouch_gui.label_backpack": "Essence Pouch",
       "item.alternate_dimension.essence_pouch.description_0": "A specialized stachel dedicated to storing all your essences.",
@@ -32236,8 +30195,6 @@
       "item.alternate_dimension.fruit_pouch.description_0": "A specialized satchel dedicated to storing all your various fruits.",
       "item.alternate_dimension.fruit_pouch": "Fruit Pouch",
       "gui.alternate_dimension.fruit_pouch_gui.label_backpack": "Fruit Pouch",
-      "item.alternate_dimension.electrified_spider_spawn_egg": "Electrified Spider Spawn Egg",
-      "entity.alternate_dimension.electrified_spider": "Electrified Spider",
       "item.alternate_dimension.storm_essence": "Storm Essence",
       "item.alternate_dimension.storm_essence.description_0": "The essence of rare, powerful, stormy creatures - products of thunderous weather mixed with magic.",
       "item.alternate_dimension.gravestone": "Gravestone",
@@ -32275,22 +30232,6 @@
       "item.alternate_dimension.math_workbook.description_0": "A basic math workbook that shoots plus symbols to hurt enemies.",
       "item.alternate_dimension.axiomorph_spawn_egg": "Axiomorph Spawn Egg",
       "entity.alternate_dimension.axiomorph": "Axiomorph",
-      "item.alternate_dimension.hero_zombrine_spawn_egg": "HEROZOMBRINE Spawn Egg",
-      "entity.alternate_dimension.hero_zombrine": "HEROZOMBRINE",
-      "item.alternate_dimension.mythril_cow_spawn_egg": "Mythril Cow Spawn Egg",
-      "entity.alternate_dimension.mythril_cow": "Mythril Cow",
-      "entity.alternate_dimension.aluminum_cow": "Aluminum Cow",
-      "item.alternate_dimension.aluminum_cow_spawn_egg": "Aluminum Cow Spawn Egg",
-      "item.alternate_dimension.evilstone_cow_spawn_egg": "Evilstone Cow Spawn Egg",
-      "entity.alternate_dimension.evilstone_cow": "Evilstone Cow",
-      "entity.alternate_dimension.mana_crystal_cow": "Mana Crystal Cow",
-      "item.alternate_dimension.mana_crystal_cow_spawn_egg": "Mana Crystal Cow Spawn Egg",
-      "item.alternate_dimension.titanium_cow_spawn_egg": "Titanium Cow Spawn Egg",
-      "entity.alternate_dimension.titanium_cow": "Titanium Cow",
-      "entity.alternate_dimension.uranium_cow": "Uranium Cow",
-      "item.alternate_dimension.uranium_cow_spawn_egg": "Uranium Cow Spawn Egg",
-      "item.alternate_dimension.quartz_cow_spawn_egg": "Quartz Cow Spawn Egg",
-      "entity.alternate_dimension.quartz_cow": "Quartz Cow",
       "item.alternate_dimension.ore_essence.description_0": "The essence of metals, gems, and crystals; basically anything found underground.",
       "item.alternate_dimension.ore_essence": "Ore Essence",
       "item.alternate_dimension.brimwood_log": "Brimwood Log",
@@ -32368,26 +30309,6 @@
       "item.alternate_dimension.enchanted_helmet.description_0": "It doesn\u0027t like to be worn...",
       "item.alternate_dimension.enchanted_helmet.description_1": "But it can be used to summon small armor minions to aid you in battle!",
       "item.alternate_dimension.enchanted_helmet": "Enchanted Helmet",
-      "entity.alternate_dimension.survivalist": "Survivalist",
-      "item.alternate_dimension.survivalist_spawn_egg": "Survivalist Spawn Egg",
-      "item.alternate_dimension.frostfire_steve_spawn_egg": "Frostfire Steve Spawn Egg",
-      "entity.alternate_dimension.frostfire_steve": "Frostfire Steve",
-      "item.alternate_dimension.mana_ninja_spawn_egg": "Mana Ninja Spawn Egg",
-      "entity.alternate_dimension.mana_ninja": "Mana Ninja",
-      "item.alternate_dimension.sapphire_chicken_spawn_egg": "Sapphire Chicken Spawn Egg",
-      "entity.alternate_dimension.sapphire_chicken": "Sapphire Chicken",
-      "item.alternate_dimension.ruby_chicken_spawn_egg": "Ruby Chicken Spawn Egg",
-      "entity.alternate_dimension.ruby_chicken": "Ruby Chicken",
-      "item.alternate_dimension.topaz_chicken_spawn_egg": "Topaz Chicken Spawn Egg",
-      "entity.alternate_dimension.topaz_chicken": "Topaz Chicken",
-      "item.alternate_dimension.onyx_chicken_spawn_egg": "Onyx Chicken Spawn Egg",
-      "entity.alternate_dimension.onyx_chicken": "Onyx Chicken",
-      "entity.alternate_dimension.kyanite_chicken": "Kyanite Chicken",
-      "item.alternate_dimension.kyanite_chicken_spawn_egg": "Kyanite Chicken Spawn Egg",
-      "item.alternate_dimension.jade_chicken_spawn_egg": "Jade Chicken Spawn Egg",
-      "entity.alternate_dimension.jade_chicken": "Jade Chicken",
-      "item.alternate_dimension.tourmaline_chicken_spawn_egg": "Tourmaline Chicken Spawn Egg",
-      "entity.alternate_dimension.tourmaline_chicken": "Tourmaline Chicken",
       "item.alternate_dimension.raw_metalmeat": "Raw Metalmeat",
       "item.alternate_dimension.raw_metalmeat.description_0": "Extremely tough and chewy, but highly iron-rich!",
       "item.alternate_dimension.cooked_metalmeat": "Cooked Metalmeat",
@@ -32398,7 +30319,7 @@
       "item.alternate_dimension.liquid_mycelium_bucket": "Liquid Mycelium Bucket",
       "fluid_type.alternate_dimension.liquid_mycelium": "Liquid Mycelium",
       "block.alternate_dimension.liquid_mycelium": "Liquid Mycelium",
-      "biome.alternate_dimension.multi_shroomy_fields": "Multi-Shroomy Fields",
+      "biome.alternate_dimension.multi_shroomy_fields": "Mushroom Forest",
       "item.alternate_dimension.purple_mushroom_block": "Purple Mushroom Block",
       "item.alternate_dimension.green_mushroom_block": "Green Mushroom Block",
       "item.alternate_dimension.yellow_mushroom_block": "Yellow Mushroom Block",
@@ -32412,21 +30333,8 @@
       "item.alternate_dimension.mana_inserter.description_0": "A tool used to manually insert mana into blocks that need it without having to set up mana providers.",
       "item.alternate_dimension.mana_inserter.description_1": "Consumes Mana Crystals or Blocks of Magic Dust from your off-hand.",
       "item.alternate_dimension.mana_inserter": "Mana Inserter",
-      "item.alternate_dimension.hydrogen_plasma_block": "Hydrogen Plasma Block",
-      "item.alternate_dimension.helium_plasma_block": "Helium Plasma Block",
-      "fluid_type.alternate_dimension.liquid_plasma": "Liquid Plasma",
-      "fluid.alternate_dimension.liquid_plasma": "Liquid Plasma",
-      "block.alternate_dimension.liquid_plasma": "Liquid Plasma",
-      "item.alternate_dimension.liquid_plasma_bucket": "Liquid Plasma Bucket",
-      "biome.alternate_dimension.solar_fields": "Solar Fields",
       "item.alternate_dimension.raw_plasmolium": "Raw Plasmolium",
       "item.alternate_dimension.plasmolium_ingot": "Plasmolium Ingot",
-      "item.alternate_dimension.plasmolium_ore": "Plasmolium Ore",
-      "item.alternate_dimension.plasma_furnace": "Plasma Melting Chamber",
-      "item.alternate_dimension.hydrogen_plasma_pyrolite_ore": "Hydrogen Plasma Pyrolite Ore",
-      "item.alternate_dimension.sun_idol.description_1": "Used to activate a portal to Solaria (BRING FIRE RESISTANCE!).",
-      "item.alternate_dimension.sun_idol.description_0": "A conglomeration of fire and light energies, coalesced into this high-density core of light.",
-      "item.alternate_dimension.sun_idol": "Idol of the Sun",
       "block.alternate_dimension.shroomy_box": "Shroomy Box",
       "item.alternate_dimension.modular_item": "Modular Item",
       "item.alternate_dimension.blueprint": "Gear Blueprint",
@@ -32609,14 +30517,31 @@
       "effect.alternate_dimension.incendiary": "Incendiary",
       "item.alternate_dimension.death_pos_card.description_0": "Right-Click on a block to set the position to that block.",
       "item.alternate_dimension.death_pos_card": "Death Position Card",
-      "key.alternate_dimension.open_backpack": "Open/Close Backpack"
+      "key.alternate_dimension.open_backpack": "Open/Close Backpack",
+      "item.alternate_dimension.puff_fluff": "Puff Fluff",
+      "item.alternate_dimension.puff_spawn_egg": "Puff Spawn Egg",
+      "entity.alternate_dimension.puff": "Puff",
+      "item.alternate_dimension.mimic_spawn_egg": "Mimic Spawn Egg",
+      "entity.alternate_dimension.mimic": "Mimic",
+      "entity.alternate_dimension.beholder": "Beholder",
+      "item.alternate_dimension.beholder_spawn_egg": "Beholder Spawn Egg",
+      "item.alternate_dimension.taupetal": "Taupetal",
+      "item.alternate_dimension.tau_flower": "Tau Flower",
+      "item.alternate_dimension.tau_seeds": "Tau Seeds",
+      "item.alternate_dimension.mugrass_seeds": "Mugrass Seeds",
+      "item.alternate_dimension.mugrass": "Mugrass",
+      "item.alternate_dimension.mugrass_stalk": "Mugrass Stalk",
+      "item.alternate_dimension.plant_fibers": "Plant Fibers",
+      "material.alternate_dimension.plant_fibers": "Plant Fibers",
+      "material.alternate_dimension.taupetal": "Taupetal",
+      "item.alternate_dimension.floral_blend": "Floral Blend",
+      "item.alternate_dimension.floral_blend.description_0": "Use on plants to induce growth."
     }
   },
   "metadata": {
     "files": [
       "src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModWoodTypes.java",
       "src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModConfigs.java",
-      "src/main/java/com/lordkittycat/alternate_dimension/client/AlternateDimensionModSkyboxRenderer.java",
       "src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModFluids.java",
       "src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModFluidTypes.java",
       "src/main/java/com/lordkittycat/alternate_dimension/network/MenuStateUpdateMessage.java",
@@ -32719,32 +30644,12 @@
               {
                 "name": "RedwoodForest",
                 "children": []
+              },
+              {
+                "name": "Mushrooms",
+                "children": []
               }
             ]
-          },
-          {
-            "name": "Solaria",
-            "children": []
-          },
-          {
-            "name": "Mythos",
-            "children": []
-          },
-          {
-            "name": "Arcana",
-            "children": []
-          },
-          {
-            "name": "Furgendir",
-            "children": []
-          },
-          {
-            "name": "Quinthalas",
-            "children": []
-          },
-          {
-            "name": "Mushrooms",
-            "children": []
           }
         ]
       },
@@ -32776,6 +30681,10 @@
               },
               {
                 "name": "Barley",
+                "children": []
+              },
+              {
+                "name": "Greek Plants",
                 "children": []
               }
             ]
@@ -32840,23 +30749,6 @@
                 "children": []
               }
             ]
-          },
-          {
-            "name": "Mobs",
-            "children": [
-              {
-                "name": "Romans",
-                "children": []
-              },
-              {
-                "name": "Vikings",
-                "children": []
-              }
-            ]
-          },
-          {
-            "name": "Weapons",
-            "children": []
           },
           {
             "name": "UniqueTreasures",
@@ -32967,6 +30859,14 @@
           {
             "name": "GoodieBags",
             "children": []
+          },
+          {
+            "name": "Animals",
+            "children": []
+          },
+          {
+            "name": "Monsters",
+            "children": []
           }
         ]
       }
@@ -32975,7 +30875,7 @@
   "workspaceSettings": {
     "modid": "alternate_dimension",
     "modName": "AlternateDimension",
-    "version": "2.1.1p1",
+    "version": "2.1.2",
     "description": "Adventure through a fantastical new world filled with new items to find, structures and biomes to explore, enemies to fight, tools to craft, challenges to conquer, and bosses to defeat!",
     "author": "LordZintick",
     "websiteURL": "https://modrinth.com/project/alternate-dimension",

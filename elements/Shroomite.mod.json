@@ -128,7 +128,6 @@
     "minNumberOfMobsPerGroup": 1,
     "maxNumberOfMobsPerGroup": 4,
     "restrictionBiomes": [
-      "CUSTOM:MushroomInfection",
       "CUSTOM:MultiShroomyFields"
     ],
     "spawnInDungeons": false,
