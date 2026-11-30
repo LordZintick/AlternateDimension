@@ -4,73 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d63c5b1c-e49b-4b76-859e-577c435bcbf8" name="Changes" comment="Alternate Dimension 2.1.2 - The Farming Update&#10;&#10;- Removed the Frostbitten Tundra.&#10;- Added the Mugrass and Tau Flower plants to grow.&#10;- Removed Weak Thread and Magic Dust from the bush drop table, to make them more difficult to get.&#10;- Nerfed Hemp significantly; now you need 4 hemp to make 1 Weak Thread.&#10;- Added Plant Fibers, a new Vest material that is made from Mugrass or Hemp.&#10;- Added Taupetals, which can be used as a soft material for Grips, Armor Lining, and Backpacks.&#10;- Added a breaking sound for modular items.&#10;- Fixed the surface builder for the Mushroom Forest.&#10;- Added the Floral Blend as a Bone Meal replacement.&#10;- Removed the Viking Tower and Verdant Cube, as their spawners no longer work.&#10;- Various other minor fixes and changes.">
-      <change afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/alternate_dimension/gear_material/plant_fibers.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/alternate_dimension/gear_material/taupetal.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/COMMIT_EDITMSG" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/COMMIT_EDITMSG" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/index" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/index" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/refs/heads/master" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/refs/heads/master" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mcreator/modElementThumbnails/FrostbittenPlains.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mcreator/modElementThumbnails/StringFromHemp.png" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/modElementThumbnails/StringFromHemp.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/alternate_dimension.mcreator" beforeDir="false" afterPath="$PROJECT_DIR$/alternate_dimension.mcreator" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/CommonVikingTower.mod.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/FrostbittenPlains.mod.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/MultiShroomyFields.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/MultiShroomyFields.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/Puff.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/Puff.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/ScorchedBushLoot.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/ScorchedBushLoot.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/SnipPuff.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/SnipPuff.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/StringFromHemp.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/StringFromHemp.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/TallWildBushLoot.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/TallWildBushLoot.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/VerdantCube.mod.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/VikingShip.mod.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/VikingTower.mod.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/VikingTowerLoot.mod.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/VoidEssenceRecipe.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/VoidEssenceRecipe.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/WildBushLoot.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/WildBushLoot.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/command_history.txt" beforeDir="false" afterPath="$PROJECT_DIR$/run/command_history.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-1.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-1.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-2.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-2.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-3.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-3.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-4.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-4.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-5.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-5.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/latest.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/latest.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/usercache.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/usercache.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/github/lordzintick/modular/ModularItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/github/lordzintick/modular/ModularItem.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/github/lordzintick/modular/parts/GearPartsComponent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/github/lordzintick/modular/parts/GearPartsComponent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/entity/PuffEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/entity/PuffEntity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModBlocks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModBlocks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModItems.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModTabs.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/init/AlternateDimensionModTabs.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/procedures/SnipPuffProcedure.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/procedures/SnipPuffProcedure.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/META-INF/neoforge.mods.toml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/META-INF/neoforge.mods.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/lang/en_us.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/lang/en_us.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/dimension/eleroth.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/dimension/eleroth.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/loot_table/blocks/scorched_bush.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/loot_table/blocks/scorched_bush.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/loot_table/blocks/tall_wild_bush.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/loot_table/blocks/tall_wild_bush.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/loot_table/blocks/wild_bush.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/loot_table/blocks/wild_bush.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/loot_table/chests/viking_tower_loot.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/recipe/string_from_hemp.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/recipe/string_from_hemp.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/recipe/void_essence_recipe.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/recipe/void_essence_recipe.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/alternate_dimension/gear_material/backpack_materials.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/alternate_dimension/gear_material/backpack_materials.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/alternate_dimension/gear_material/soft_materials.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/alternate_dimension/gear_material/soft_materials.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/alternate_dimension/gear_material/string_materials.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/alternate_dimension/gear_material/string_materials.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/worldgen/biome/is_familiar_realm.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/worldgen/biome/is_familiar_realm.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/biome/frostbitten_plains.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/structure/common_viking_tower.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/structure/verdant_cube.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/structure/viking_ship.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/structure/viking_tower.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/structure_set/common_viking_tower.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/structure_set/verdant_cube.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/structure_set/viking_ship.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/structure_set/viking_tower.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/template_pool/common_viking_tower.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/template_pool/verdant_cube.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/template_pool/viking_ship.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/worldgen/template_pool/viking_tower.json" beforeDir="false" />
-    </list>
+    <list default="true" id="d63c5b1c-e49b-4b76-859e-577c435bcbf8" name="Changes" comment="Alternate Dimension 2.1.2 - The Farming Update&#10;&#10;- Removed the Frostbitten Tundra.&#10;- Added the Mugrass and Tau Flower plants to grow.&#10;- Added a snipping cooldown to the Puff and made it do 16 damage to the item.&#10;- Removed Weak Thread and Magic Dust from the bush drop table, to make them more difficult to get.&#10;- Nerfed Hemp significantly; now you need 4 hemp to make 1 Weak Thread.&#10;- Added Plant Fibers, a new Vest material that is made from Mugrass or Hemp.&#10;- Added Taupetals, which can be used as a soft material for Grips, Armor Lining, and Backpacks.&#10;- Added a breaking sound for modular items.&#10;- Fixed the surface builder for the Mushroom Forest.&#10;- Added the Floral Blend as a Bone Meal replacement.&#10;- Removed the Viking Tower and Verdant Cube, as their spawners no longer work.&#10;- Next: I need to make pickaxe tiers work again. This every-pick-mines-everything wrecks the balance and progression.&#10;- Various other minor fixes and changes." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -143,61 +77,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0311072213175247" />
-      <entry key="MS500" value="2.0511714369156957" />
-      <entry key="S2" value="5.8636120651224175" />
-      <entry key="S5" value="11.100240425298" />
-      <entry key="S10" value="14.907326798220156" />
-      <entry key="S30" value="18.63215766466357" />
-      <entry key="S60" value="19.767904286009745" />
-      <entry key="M2" value="20.508239766458246" />
-      <entry key="M5" value="24.73425028379652" />
-      <entry key="M10" value="38.87519261725451" />
-      <entry key="M15" value="56.05015995344638" />
-      <entry key="M30" value="101.25789139849554" />
-      <entry key="H1" value="179.05527142926863" />
-      <entry key="H2" value="344.1190406411441" />
-      <entry key="H4" value="644.6977948868949" />
-      <entry key="D1" value="2142.1307448962248" />
-      <entry key="W1" value="3952.8543133533904" />
+      <entry key="MS100" value="1.014125040536411" />
+      <entry key="MS500" value="1.7146036512295872" />
+      <entry key="S2" value="4.970670667150974" />
+      <entry key="S5" value="10.648100755012422" />
+      <entry key="S10" value="17.464923569236763" />
+      <entry key="S30" value="33.05347160642139" />
+      <entry key="S60" value="42.70813889056414" />
+      <entry key="M2" value="51.92680403180276" />
+      <entry key="M5" value="65.10823927852338" />
+      <entry key="M10" value="81.84913007082598" />
+      <entry key="M15" value="99.4057327103459" />
+      <entry key="M30" value="145.6930174114046" />
+      <entry key="H1" value="224.76949421883995" />
+      <entry key="H2" value="390.2291050318013" />
+      <entry key="H4" value="691.4306670832292" />
+      <entry key="D1" value="2192.9960921532233" />
+      <entry key="W1" value="4007.500815013175" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.7513869E-316" />
-      <entry key="S5" value="9.742012219708992E-127" />
-      <entry key="S10" value="2.478001324856023E-63" />
-      <entry key="S30" value="6.3029738239942726E-21" />
-      <entry key="S60" value="2.8831085415611457E-10" />
-      <entry key="M2" value="6.450274960577785E-5" />
-      <entry key="M5" value="0.10648958921553749" />
-      <entry key="M10" value="1.2628001607144408" />
-      <entry key="M15" value="2.883957648241771" />
-      <entry key="M30" value="7.104304203829018" />
-      <entry key="H1" value="20.493876755303628" />
-      <entry key="H2" value="83.5152314394149" />
-      <entry key="H4" value="260.29003873851525" />
-      <entry key="D1" value="1474.4164545968738" />
-      <entry key="W1" value="2981.5590597813593" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.0489874413830341E-144" />
+      <entry key="S10" value="2.5713568021324276E-72" />
+      <entry key="S30" value="6.381152249056005E-24" />
+      <entry key="S60" value="9.173557644789132E-12" />
+      <entry key="M2" value="1.1505794918266634E-5" />
+      <entry key="M5" value="0.05343705457937472" />
+      <entry key="M10" value="0.8945452390438522" />
+      <entry key="M15" value="2.291750484260079" />
+      <entry key="M30" value="6.333018784889275" />
+      <entry key="H1" value="19.34945483920696" />
+      <entry key="H2" value="81.14990124659269" />
+      <entry key="H4" value="256.57757808651695" />
+      <entry key="D1" value="1470.8905616775646" />
+      <entry key="W1" value="2980.5394362343686" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9959431675924533" />
-      <entry key="MS500" value="2.0358822220880475" />
-      <entry key="S2" value="5.832958593896541" />
-      <entry key="S5" value="11.061612763271185" />
-      <entry key="S10" value="14.877475692172442" />
-      <entry key="S30" value="18.61868490142955" />
-      <entry key="S60" value="19.760626532528665" />
-      <entry key="M2" value="20.504514326668417" />
-      <entry key="M5" value="24.838232724138305" />
-      <entry key="M10" value="40.131676871047055" />
-      <entry key="M15" value="58.925144595994944" />
-      <entry key="M30" value="108.35167962579716" />
-      <entry key="H1" value="199.53668969211128" />
-      <entry key="H2" value="427.61304273412065" />
-      <entry key="H4" value="904.9550092777241" />
-      <entry key="D1" value="3616.5167697467323" />
-      <entry key="W1" value="6934.404698983321" />
+      <entry key="MS100" value="0.972905153214279" />
+      <entry key="MS500" value="1.701043556560651" />
+      <entry key="S2" value="4.959665726660075" />
+      <entry key="S5" value="10.632993635594753" />
+      <entry key="S10" value="17.449943886556582" />
+      <entry key="S30" value="33.04411113220071" />
+      <entry key="S60" value="42.702194226748816" />
+      <entry key="M2" value="51.92295025856774" />
+      <entry key="M5" value="65.15905058622944" />
+      <entry key="M10" value="82.73850093021075" />
+      <entry key="M15" value="101.68988213096695" />
+      <entry key="M30" value="152.01642468497107" />
+      <entry key="H1" value="244.10706718911058" />
+      <entry key="H2" value="471.3583185293872" />
+      <entry key="H4" value="947.9758591269059" />
+      <entry key="D1" value="3663.8562918724147" />
+      <entry key="W1" value="6988.031579350777" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -507,7 +441,8 @@
     <MESSAGE value="Alternate Dimension 2.1.1 - Backpacks and Bugfixes&#10;&#10;- Fixed a very bad bug with the backpack curio slots by just removing them.&#10;- Added Backpacks as a gear part that can be added to chestplates!&#10;- Added the Vest part, made from string materials, that can be made into armor with only an accessory - no need for a lining. BUT, there's less armor and durability in exchange. It is also cheaper to craft both the blueprint and the part.&#10;- Added Enchanted Linen as a second tier to Cloth-related things. Enchants items with Efficiency 2 and can be made into a bigger backpack!&#10;- Renamed the old backpacks to &quot;satchels;&quot; did not remove them because they are still useful.&#10;- Various other minor fixes and changes." />
     <MESSAGE value="Bumped version and regenerated code." />
     <MESSAGE value="Alternate Dimension 2.1.2a1 - Mob Revamp&#10;&#10;- Removed the half-implemented Solaria and Shroomia.&#10;- Removed all the boring variant mobs, along side the half-implemented Romans, Vikings, and other miscellaneous monsters.&#10;- Added new animals and monsters, including the Puff, Mimic, and more." />
-    <option name="LAST_COMMIT_MESSAGE" value="Alternate Dimension 2.1.2a1 - Mob Revamp&#10;&#10;- Removed the half-implemented Solaria and Shroomia.&#10;- Removed all the boring variant mobs, along side the half-implemented Romans, Vikings, and other miscellaneous monsters.&#10;- Added new animals and monsters, including the Puff, Mimic, and more." />
+    <MESSAGE value="Alternate Dimension 2.1.2 - The Farming Update&#10;&#10;- Removed the Frostbitten Tundra.&#10;- Added the Mugrass and Tau Flower plants to grow.&#10;- Added a snipping cooldown to the Puff and made it do 16 damage to the item.&#10;- Removed Weak Thread and Magic Dust from the bush drop table, to make them more difficult to get.&#10;- Nerfed Hemp significantly; now you need 4 hemp to make 1 Weak Thread.&#10;- Added Plant Fibers, a new Vest material that is made from Mugrass or Hemp.&#10;- Added Taupetals, which can be used as a soft material for Grips, Armor Lining, and Backpacks.&#10;- Added a breaking sound for modular items.&#10;- Fixed the surface builder for the Mushroom Forest.&#10;- Added the Floral Blend as a Bone Meal replacement.&#10;- Removed the Viking Tower and Verdant Cube, as their spawners no longer work.&#10;- Next: I need to make pickaxe tiers work again. This every-pick-mines-everything wrecks the balance and progression.&#10;- Various other minor fixes and changes." />
+    <option name="LAST_COMMIT_MESSAGE" value="Alternate Dimension 2.1.2 - The Farming Update&#10;&#10;- Removed the Frostbitten Tundra.&#10;- Added the Mugrass and Tau Flower plants to grow.&#10;- Added a snipping cooldown to the Puff and made it do 16 damage to the item.&#10;- Removed Weak Thread and Magic Dust from the bush drop table, to make them more difficult to get.&#10;- Nerfed Hemp significantly; now you need 4 hemp to make 1 Weak Thread.&#10;- Added Plant Fibers, a new Vest material that is made from Mugrass or Hemp.&#10;- Added Taupetals, which can be used as a soft material for Grips, Armor Lining, and Backpacks.&#10;- Added a breaking sound for modular items.&#10;- Fixed the surface builder for the Mushroom Forest.&#10;- Added the Floral Blend as a Bone Meal replacement.&#10;- Removed the Viking Tower and Verdant Cube, as their spawners no longer work.&#10;- Next: I need to make pickaxe tiers work again. This every-pick-mines-everything wrecks the balance and progression.&#10;- Various other minor fixes and changes." />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
