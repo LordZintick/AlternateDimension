@@ -4,15 +4,54 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d63c5b1c-e49b-4b76-859e-577c435bcbf8" name="Changes" comment="Alternate Dimension 2.1.2p1&#10;&#10;- Fixed the Grace effect and the Blueprint package to only be granted on first spawn-in.">
+    <list default="true" id="d63c5b1c-e49b-4b76-859e-577c435bcbf8" name="Changes" comment="Alternate Dimension 2.1.2p2 - Part 1&#10;&#10;- Fixed Mugrass and Tau Flower not growing.&#10;- Buffed Hemp slightly to grant 2 weak thread per 4 instead of 1.&#10;- Buffed the Puff spawn weight significantly.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/COMMIT_EDITMSG" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/COMMIT_EDITMSG" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/index" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/index" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.mcreator/localHistory/refs/heads/master" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/localHistory/refs/heads/master" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/alternate_dimension.mcreator" beforeDir="false" afterPath="$PROJECT_DIR$/alternate_dimension.mcreator" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements/PlayerTick.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/PlayerTick.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/network/AlternateDimensionModVariables.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/network/AlternateDimensionModVariables.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/procedures/PlayerTickProcedure.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/procedures/PlayerTickProcedure.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/elements/Mugrass.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/Mugrass.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/elements/Puff.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/Puff.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/elements/TauFlower.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/TauFlower.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/elements/WeakThreadFromHemp.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/elements/WeakThreadFromHemp.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/block/MugrassBlock.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/block/MugrassBlock.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/block/TauFlowerBlock.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lordkittycat/alternate_dimension/block/TauFlowerBlock.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/blockstates/mugrass.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/blockstates/mugrass.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/blockstates/tau_flower.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/blockstates/tau_flower.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/items/puff_spawn_egg.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/items/puff_spawn_egg.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/lang/en_us.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/lang/en_us.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass_0.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass_0.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass_1.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass_1.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass_2.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass_2.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass_3.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/mugrass_3.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower_0.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower_0.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower_1.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower_1.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower_2.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower_2.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower_3.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/block/tau_flower_3.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/item/puff_spawn_egg.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/alternate_dimension/models/item/puff_spawn_egg.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/advancement/recipes/weak_thread_from_hemp.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/advancement/recipes/weak_thread_from_hemp.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/neoforge/biome_modifier/puff_biome_modifier.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/neoforge/biome_modifier/puff_biome_modifier.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/recipe/weak_thread_from_hemp.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/recipe/weak_thread_from_hemp.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/fire_mobs.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/fire_mobs.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/ice_mobs.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/ice_mobs.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/life_mobs.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/life_mobs.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/romans.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/romans.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/vikings.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/vikings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/void_mobs.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/entity_type/void_mobs.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/item/natural_drops.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/item/natural_drops.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/item/seeds.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/item/seeds.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/worldgen/biome/is_familiar_realm.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/alternate_dimension/tags/worldgen/biome/is_familiar_realm.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/block/mineable/pickaxe.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/block/mineable/pickaxe.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/block/needs_diamond_tool.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/block/needs_diamond_tool.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/block/needs_iron_tool.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/block/needs_iron_tool.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/block/replaceable.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/block/replaceable.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/entity_type/impact_projectiles.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/entity_type/impact_projectiles.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/item/enchantable/durability.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/item/enchantable/durability.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/item/enchantable/weapon.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/item/enchantable/weapon.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/item/meat.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/item/meat.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/item/swords.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data/minecraft/tags/item/swords.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -86,61 +125,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0652828174406355" />
-      <entry key="MS500" value="1.8474000812617142" />
-      <entry key="S2" value="4.980403877859224" />
-      <entry key="S5" value="11.125499266691756" />
-      <entry key="S10" value="17.78859305371675" />
-      <entry key="S30" value="26.765517773419305" />
-      <entry key="S60" value="30.073064322879898" />
-      <entry key="M2" value="31.96653447877158" />
-      <entry key="M5" value="35.760135938381815" />
-      <entry key="M10" value="50.21967717523902" />
-      <entry key="M15" value="68.34407160630845" />
-      <entry key="M30" value="120.46274095729927" />
-      <entry key="H1" value="207.92166959030558" />
-      <entry key="H2" value="377.7602807936089" />
-      <entry key="H4" value="683.4019056648757" />
-      <entry key="D1" value="2206.06747714425" />
-      <entry key="W1" value="4038.966688988147" />
+      <entry key="MS100" value="1.0039607792179297" />
+      <entry key="MS500" value="1.3308004917644332" />
+      <entry key="S2" value="1.896250890947774" />
+      <entry key="S5" value="3.7402139928640397" />
+      <entry key="S10" value="8.384726094397635" />
+      <entry key="S30" value="25.175362413755753" />
+      <entry key="S60" value="36.994934081827076" />
+      <entry key="M2" value="45.65298999893987" />
+      <entry key="M5" value="52.08475381749563" />
+      <entry key="M10" value="54.51525579866858" />
+      <entry key="M15" value="55.89574929525824" />
+      <entry key="M30" value="67.38178618351816" />
+      <entry key="H1" value="120.07923301663352" />
+      <entry key="H2" value="265.56336521311164" />
+      <entry key="H4" value="564.9480504695897" />
+      <entry key="D1" value="2156.685800676715" />
+      <entry key="W1" value="4067.5521756460785" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="2.435830197798953E-230" />
-      <entry key="S10" value="3.9183272489877694E-115" />
-      <entry key="S30" value="3.408358171810161E-38" />
-      <entry key="S60" value="6.704414465512149E-19" />
-      <entry key="M2" value="3.1104853403465796E-9" />
-      <entry key="M5" value="0.001998053552178896" />
-      <entry key="M10" value="0.17297550797361988" />
-      <entry key="M15" value="0.7663412489874936" />
-      <entry key="M30" value="3.662167562468453" />
-      <entry key="H1" value="14.714057578529461" />
-      <entry key="H2" value="70.76521891141817" />
-      <entry key="H4" value="239.59879568800537" />
-      <entry key="D1" value="1454.2018164571346" />
-      <entry key="W1" value="2975.684743921357" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="1.4866195103257643E-300" />
+      <entry key="S30" value="5.31591793874114E-100" />
+      <entry key="S60" value="8.372928355023749E-50" />
+      <entry key="M2" value="1.0992245496300807E-24" />
+      <entry key="M5" value="1.3179848805276325E-9" />
+      <entry key="M10" value="1.4048704146195877E-4" />
+      <entry key="M15" value="0.006670985098067283" />
+      <entry key="M30" value="0.34168199611396743" />
+      <entry key="H1" value="4.494427644966362" />
+      <entry key="H2" value="39.110271022896235" />
+      <entry key="H4" value="178.12304727506563" />
+      <entry key="D1" value="1384.088723541602" />
+      <entry key="W1" value="2954.752417321043" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0223240252622516" />
-      <entry key="MS500" value="1.8334746653099656" />
-      <entry key="S2" value="4.971458183837994" />
-      <entry key="S5" value="11.114341468202063" />
-      <entry key="S10" value="17.77406246304515" />
-      <entry key="S30" value="26.754335731378266" />
-      <entry key="S60" value="30.066045678097527" />
-      <entry key="M2" value="31.962592942817498" />
-      <entry key="M5" value="35.760342860241316" />
-      <entry key="M10" value="50.39078124253617" />
-      <entry key="M15" value="69.10728346819013" />
-      <entry key="M30" value="124.11905224881922" />
-      <entry key="H1" value="222.62654124760778" />
-      <entry key="H2" value="448.507383715001" />
-      <entry key="H4" value="922.970420506587" />
-      <entry key="D1" value="3660.2392697954497" />
-      <entry key="W1" value="7014.6427742321575" />
+      <entry key="MS100" value="0.9765074189142127" />
+      <entry key="MS500" value="1.3234413857975975" />
+      <entry key="S2" value="1.8935552441007568" />
+      <entry key="S5" value="3.737617785868047" />
+      <entry key="S10" value="8.3805449683951" />
+      <entry key="S30" value="25.166767858375746" />
+      <entry key="S60" value="36.98715338198398" />
+      <entry key="M2" value="45.647679528890045" />
+      <entry key="M5" value="52.08218360144354" />
+      <entry key="M10" value="54.51402454500077" />
+      <entry key="M15" value="55.901459762264146" />
+      <entry key="M30" value="67.72244502074511" />
+      <entry key="H1" value="124.57061385149805" />
+      <entry key="H2" value="304.66350282580765" />
+      <entry key="H4" value="743.0485255658629" />
+      <entry key="D1" value="3540.745937840464" />
+      <entry key="W1" value="7022.295993749177" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -167,7 +206,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "mob__revamp",
+    "git-widget-placeholder": "master",
     "gradle.sync.parallel.migration.suppressed": "false",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/Development/MCreator/MCreatorWorkspaces/alternate_dimension/src/main/resources/data/alternate_dimension/alternate_dimension/gear_material",

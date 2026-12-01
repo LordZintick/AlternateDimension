@@ -40,7 +40,7 @@ public class TauFlowerBlock extends Block implements BonemealableBlock {
 	private final Function<BlockState, VoxelShape> shapes = this.makeShapes();
 
 	public TauFlowerBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.GRASS).instabreak().noCollision().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.GRASS).instabreak().noCollision().randomTicks().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(BLOCKSTATE, 0));
 	}
 
@@ -120,8 +120,8 @@ public class TauFlowerBlock extends Block implements BonemealableBlock {
 	}
 
 	@Override
-	public void tick(BlockState blockstate, ServerLevel world, BlockPos pos, RandomSource random) {
-		super.tick(blockstate, world, pos, random);
+	public void randomTick(BlockState blockstate, ServerLevel world, BlockPos pos, RandomSource random) {
+		super.randomTick(blockstate, world, pos, random);
 		GrowHempPlantProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ(), blockstate);
 	}
 

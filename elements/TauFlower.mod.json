@@ -209,7 +209,7 @@
     "hasCustomOpacity": true,
     "lightOpacity": 0,
     "tickRate": 0,
-    "tickRandomly": false,
+    "tickRandomly": true,
     "isReplaceable": false,
     "canProvidePower": false,
     "emittedRedstonePower": {

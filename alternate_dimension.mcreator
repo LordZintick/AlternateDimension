@@ -27556,7 +27556,9 @@
     ],
     "ITEMS:mod:seeds": [
       "CUSTOM:HempSeeds",
-      "CUSTOM:BarleySeeds"
+      "CUSTOM:BarleySeeds",
+      "CUSTOM:TauSeeds",
+      "CUSTOM:MugrassSeeds"
     ],
     "ENTITIES:mod:romans": [],
     "ITEMS:mod:furnaces": [

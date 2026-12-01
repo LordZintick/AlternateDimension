@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "alternate_dimension:hemp_seeds",
-    "alternate_dimension:barley_seeds"
+    "alternate_dimension:mugrass_seeds",
+    "alternate_dimension:barley_seeds",
+    "alternate_dimension:tau_seeds"
   ]
 }

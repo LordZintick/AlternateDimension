@@ -3,7 +3,7 @@
   "biomes": "#alternate_dimension:is_familiar_realm",
   "spawners": {
     "type": "alternate_dimension:puff",
-    "weight": 20,
+    "weight": 60,
     "minCount": 1,
     "maxCount": 3
   }
