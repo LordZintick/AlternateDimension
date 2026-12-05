@@ -655,6 +655,8 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> MUGRASS_STALK;
 	public static final DeferredItem<Item> PLANT_FIBERS;
 	public static final DeferredItem<Item> FLORAL_BLEND;
+	public static final DeferredItem<Item> EQUATIONITE_SPAWN_EGG;
+	public static final DeferredItem<Item> OMICRON;
 	static {
 		TITANIUM_INGOT = register("titanium_ingot", TitaniumIngotItem::new);
 		TITANIUM_BLOCK = block(AlternateDimensionModBlocks.TITANIUM_BLOCK);
@@ -1280,6 +1282,8 @@ public class AlternateDimensionModItems {
 		MUGRASS_STALK = register("mugrass_stalk", MugrassStalkItem::new);
 		PLANT_FIBERS = register("plant_fibers", PlantFibersItem::new);
 		FLORAL_BLEND = register("floral_blend", FloralBlendItem::new);
+		EQUATIONITE_SPAWN_EGG = register("equationite_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(AlternateDimensionModEntities.EQUATIONITE.get())));
+		OMICRON = register("omicron", OmicronItem::new);
 	}
 	// Start of user code block custom items
 	public static final DeferredItem<ModularItem> MODULAR_ITEM = register("modular_item", ModularItem::new);

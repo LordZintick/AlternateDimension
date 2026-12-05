@@ -24,6 +24,25 @@
           "slots": 9
         }
       }
+    },
+    {
+      "name": "part.alternate_dimension.variable",
+      "part_types": [
+        "alternate_dimension:variable"
+      ],
+      "trait_descriptions": [
+        "trait.alternate_dimension.automatic"
+      ],
+      "components": {
+        "alternate_dimension:ranged_item": {
+          "projectile_look": "alternate_dimension:variable",
+          "auto_fire": true,
+          "sound": {
+            "sound": "ui.button.click",
+            "pitch": 1.25
+          }
+        }
+      }
     }
   ]
 }

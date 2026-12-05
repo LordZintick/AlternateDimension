@@ -9,7 +9,6 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.neoforged.neoforge.registries.DataPackRegistryEvent;
 import net.neoforged.neoforge.registries.NewRegistryEvent;
-import net.neoforged.neoforge.registries.RegistryBuilder;
 
 public class AlternateDimensionModRegistries {
     public static final ResourceKey<Registry<GearMaterial>> MATERIAL_KEY =
@@ -26,6 +25,5 @@ public class AlternateDimensionModRegistries {
     }
 
     public static void registerNormalRegistries(NewRegistryEvent event) {
-
     }
 }

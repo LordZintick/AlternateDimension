@@ -1360,5 +1360,12 @@
   "material.alternate_dimension.plant_fibers": "Plant Fibers",
   "material.alternate_dimension.taupetal": "Taupetal",
   "item.alternate_dimension.floral_blend": "Floral Blend",
-  "item.alternate_dimension.floral_blend.description_0": "Use on plants to induce growth."
+  "item.alternate_dimension.floral_blend.description_0": "Use on plants to induce growth.",
+  "material.alternate_dimension.math_essence": "Math Essence",
+  "part.alternate_dimension.formula": "Formula",
+  "part.alternate_dimension.variable": "Variable",
+  "trait.alternate_dimension.automatic": "§8Automatic",
+  "item.alternate_dimension.equationite_spawn_egg": "Axiomorph Spawn Egg",
+  "entity.alternate_dimension.equationite": "Axiomorph",
+  "item.alternate_dimension.omicron": "Omicron"
 }

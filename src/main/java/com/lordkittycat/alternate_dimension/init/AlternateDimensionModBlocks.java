@@ -3,6 +3,7 @@
  */
 package com.lordkittycat.alternate_dimension.init;
 
+import com.github.lordzintick.world.block.SubworldPortalBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent;
@@ -839,6 +840,7 @@ public class AlternateDimensionModBlocks {
 	}
 
 	// Start of user code block custom blocks
+	public static final DeferredBlock<Block> SUBWORLD_PORTAL = register("subworld_portal", SubworldPortalBlock::new);
 	// End of user code block custom blocks
 	private static <B extends Block> DeferredBlock<B> register(String name, Function<BlockBehaviour.Properties, ? extends B> supplier) {
 		return REGISTRY.registerBlock(name, supplier);

@@ -67,5 +67,7 @@ public class AlternateDimensionModEntityRenderers {
 		event.registerEntityRenderer(AlternateDimensionModEntities.PUFF.get(), PuffRenderer::new);
 		event.registerEntityRenderer(AlternateDimensionModEntities.MIMIC.get(), MimicRenderer::new);
 		event.registerEntityRenderer(AlternateDimensionModEntities.BEHOLDER.get(), BeholderRenderer::new);
+		event.registerEntityRenderer(AlternateDimensionModEntities.EQUATIONITE.get(), EquationiteRenderer::new);
+		event.registerEntityRenderer(AlternateDimensionModEntities.EQUATIONITE_PROJECTILE.get(), ThrownItemRenderer::new);
 	}
 }

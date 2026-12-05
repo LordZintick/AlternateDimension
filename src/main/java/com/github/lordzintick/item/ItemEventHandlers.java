@@ -1,6 +1,7 @@
 package com.github.lordzintick.item;
 
 import com.github.lordzintick.init.AlternateDimensionModComponents;
+import com.github.lordzintick.item.ranged.RangedItemComponent;
 import com.github.lordzintick.modular.parts.GearMaterial;
 import com.github.lordzintick.modular.parts.GearPartsComponent;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
@@ -15,6 +16,8 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.AnvilUpdateEvent;
 import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
+import net.neoforged.neoforge.event.entity.living.LivingEntityUseItemEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
 @EventBusSubscriber(modid = AlternateDimensionMod.MODID)
@@ -114,6 +117,56 @@ public class ItemEventHandlers {
 
         if (weapon.has(AlternateDimensionModComponents.HIT_EFFECTS)) {
             weapon.get(AlternateDimensionModComponents.HIT_EFFECTS).apply(target, (LivingEntity) event.getSource().getDirectEntity());
+        }
+    }
+
+    @SubscribeEvent
+    public static void onItemUseTick(LivingEntityUseItemEvent.Tick event) {
+        ItemStack stack = event.getItem();
+        RangedItemComponent config = stack.get(AlternateDimensionModComponents.RANGED_ITEM);
+        if (config == null || !config.automatic()) {
+            return;
+        }
+
+        LivingEntity shooter = event.getEntity();
+        int heldTicks = stack.getUseDuration(shooter) - event.getDuration();
+
+        if (heldTicks >= config.chargeTime()) {
+            config.fireProjectile(shooter, stack, 1.0f);
+            event.setDuration(stack.getUseDuration(shooter));
+            event.setCanceled(true);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onItemUseStop(LivingEntityUseItemEvent.Stop event) {
+        ItemStack stack = event.getItem();
+        RangedItemComponent config = stack.get(AlternateDimensionModComponents.RANGED_ITEM);
+        if (config == null) {
+            return;
+        }
+
+        LivingEntity shooter = event.getEntity();
+        int heldTicks = stack.getUseDuration(shooter) - event.getDuration();
+
+        if (heldTicks < 3) {
+            return;
+        }
+
+        float charge = config.chargeTime() <= 0
+                ? 1.0f
+                : Math.min(1.0f, (float) heldTicks / config.chargeTime());
+
+        config.fireProjectile(shooter, stack, charge);
+    }
+
+    @SubscribeEvent
+    public static void onPlayerRightClick(PlayerInteractEvent.RightClickItem event) {
+        ItemStack stack = event.getItemStack();
+        Player player = event.getEntity();
+
+        if (stack.has(AlternateDimensionModComponents.RANGED_ITEM) && player.getCooldowns().isOnCooldown(stack)) {
+            event.setCanceled(true);
         }
     }
 }

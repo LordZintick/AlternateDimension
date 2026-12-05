@@ -8,6 +8,22 @@ base.archivesName = "modid"
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
+repositories {
+    maven {
+        name = "Commoble Maven"
+        url = "https://maven.commoble.net/"
+    }
+}
+
+dependencies {
+    implementation "net.commoble.infiniverse:infiniverse:${infiniverse_version}"
+    jarJar("net.commoble.infiniverse:infiniverse:[26.1.0.0,26.2)") {
+        version {
+            prefer "${infiniverse_version}"
+        }
+    }
+}
+
 neoForge {
     version = "26.1.2.95"
 

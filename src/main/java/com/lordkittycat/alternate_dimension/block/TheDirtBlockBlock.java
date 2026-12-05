@@ -1,5 +1,6 @@
 package com.lordkittycat.alternate_dimension.block;
 
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.SoundType;
@@ -10,18 +11,27 @@ import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.network.chat.Component;
 import net.minecraft.core.BlockPos;
 
 import java.util.function.Consumer;
 
+import com.lordkittycat.alternate_dimension.procedures.TheDirtBlockDropsProcedure;
 import com.lordkittycat.alternate_dimension.procedures.CancelItemstackConsumptionProcedure;
 import com.lordkittycat.alternate_dimension.init.AlternateDimensionModBlocks;
 
 public class TheDirtBlockBlock extends Block {
 	public TheDirtBlockBlock(BlockBehaviour.Properties properties) {
 		super(properties.sound(SoundType.GRAVEL).strength(0.2f, 10f).postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true));
+	}
+
+	@Override
+	public boolean onDestroyedByPlayer(BlockState blockstate, Level world, BlockPos pos, Player entity, ItemStack toolStack, boolean willHarvest, FluidState fluid) {
+		boolean retval = super.onDestroyedByPlayer(blockstate, world, pos, entity, toolStack, willHarvest, fluid);
+		TheDirtBlockDropsProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
+		return retval;
 	}
 
 	@Override

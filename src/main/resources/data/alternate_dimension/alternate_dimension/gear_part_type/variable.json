@@ -1,0 +1,29 @@
+{
+  "part_item_name_key": "part.alternate_dimension.variable",
+  "z_index": 1,
+  "is_handheld": true,
+  "contribute_material_name": false,
+  "texture": "alternate_dimension:item/part_variable",
+  "base_durability": 100,
+  "power_factor": 1.0,
+  "materials_allowed": "#alternate_dimension:variable_materials",
+  "name_affix": {
+    "position": "suffix",
+    "priority": 100,
+    "translation_key": "part.alternate_dimension.variable_suffix",
+    "takes_material": true,
+    "tint_with_material": true
+  },
+  "pattern": {
+    "pattern": [
+      "M M",
+      " P ",
+      "M M"
+    ],
+    "key": {
+      "P": "alternate_dimension:cloth",
+      "M": "alternate_dimension:math_essence"
+    },
+    "material_cost": 4
+  }
+}

@@ -51,6 +51,7 @@ import com.github.lordzintick.item.CuriosCompat;
 import com.github.lordzintick.init.AlternateDimensionModRegistries;
 import com.github.lordzintick.init.AlternateDimensionModRecipeSerializers;
 import com.github.lordzintick.init.AlternateDimensionModComponents;
+import com.github.lordzintick.init.AlternateDimensionModChunkGenerators;
 
 @Mod("alternate_dimension")
 public class AlternateDimensionMod {
@@ -76,8 +77,10 @@ public class AlternateDimensionMod {
 		// Start of user code block mod init
 		AlternateDimensionModComponents.register(modEventBus);
 		com.github.lordzintick.init.AlternateDimensionModMenus.register(modEventBus);
+		com.github.lordzintick.init.AlternateDimensionModEntities.register(modEventBus);
 		modEventBus.addListener(AlternateDimensionModRegistries::registerDatapackRegistries);
 		modEventBus.addListener(AlternateDimensionModRegistries::registerNormalRegistries);
+		AlternateDimensionModChunkGenerators.register(modEventBus);
 		AlternateDimensionModRecipeSerializers.register(modEventBus);
 		CuriosCompat.init(modEventBus);
 		// End of user code block mod init

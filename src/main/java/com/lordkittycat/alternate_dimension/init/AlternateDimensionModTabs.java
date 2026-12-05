@@ -49,6 +49,8 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModBlocks.BUSH_LEAVES.get().asItem());
 				tabData.accept(AlternateDimensionModItems.HEMP_SEEDS.get());
 				tabData.accept(AlternateDimensionModItems.BARLEY_SEEDS.get());
+				tabData.accept(AlternateDimensionModItems.TAU_SEEDS.get());
+				tabData.accept(AlternateDimensionModItems.MUGRASS_SEEDS.get());
 				tabData.accept(AlternateDimensionModItems.STRAWBERRY.get());
 				tabData.accept(AlternateDimensionModItems.RASPBERRY.get());
 				tabData.accept(AlternateDimensionModItems.BLUEBERRY.get());
@@ -178,8 +180,6 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModBlocks.UNBREAKABLE_PYRIC_BRICKS.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.UNBREAKABLE_SHALE_BRICKS.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.GRAVESTONE.get().asItem());
-				tabData.accept(AlternateDimensionModItems.TAU_SEEDS.get());
-				tabData.accept(AlternateDimensionModItems.MUGRASS_SEEDS.get());
 			}).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ALTERNATE_DIMENSION_MATERIALS = REGISTRY.register("alternate_dimension_materials", () -> CreativeModeTab.builder()
 			.title(Component.translatable("item_group.alternate_dimension.alternate_dimension_materials")).icon(() -> new ItemStack(AlternateDimensionModItems.ELEMENTIUM_INGOT.get())).displayItems((parameters, tabData) -> {
@@ -246,6 +246,7 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.PLUS.get());
 				tabData.accept(AlternateDimensionModItems.MINUS.get());
 				tabData.accept(AlternateDimensionModItems.VARIABLE.get());
+				tabData.accept(AlternateDimensionModItems.OMICRON.get());
 				tabData.accept(AlternateDimensionModItems.SALT.get());
 				tabData.accept(AlternateDimensionModItems.BIG_BOTTLE.get());
 				tabData.accept(AlternateDimensionModItems.LIGHTNING_BOTTLE.get());
@@ -267,6 +268,9 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.HEMP.get());
 				tabData.accept(AlternateDimensionModItems.BARLEY.get());
 				tabData.accept(AlternateDimensionModItems.BARLEY_BREAD.get());
+				tabData.accept(AlternateDimensionModItems.TAUPETAL.get());
+				tabData.accept(AlternateDimensionModItems.MUGRASS_STALK.get());
+				tabData.accept(AlternateDimensionModItems.PLANT_FIBERS.get());
 				tabData.accept(AlternateDimensionModItems.RED_GUMMY_BEAR_ITEM.get());
 				tabData.accept(AlternateDimensionModItems.BLUE_GUMMY_BEAR_ITEM.get());
 				tabData.accept(AlternateDimensionModItems.ORANGE_GUMMY_BEAR.get());
@@ -329,9 +333,6 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.PHOSPHORUS.get());
 				tabData.accept(AlternateDimensionModItems.PHOSPHORIUM_INGOT.get());
 				tabData.accept(AlternateDimensionModItems.HALLOWEEN_QUEST_DISC.get());
-				tabData.accept(AlternateDimensionModItems.TAUPETAL.get());
-				tabData.accept(AlternateDimensionModItems.MUGRASS_STALK.get());
-				tabData.accept(AlternateDimensionModItems.PLANT_FIBERS.get());
 			}).withTabsBefore(ALTERNATE_DIMENSION_WORLD.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ALTERNATE_DIMENSION_EQUIPMENT = REGISTRY.register("alternate_dimension_equipment",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.alternate_dimension.alternate_dimension_equipment")).icon(() -> new ItemStack(AlternateDimensionModItems.BEETLE_SWORD.get())).displayItems((parameters, tabData) -> {
@@ -387,6 +388,7 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.INFERNO_KEY.get());
 				tabData.accept(AlternateDimensionModItems.BOTTLED_SUNLIGHT.get());
 				tabData.accept(AlternateDimensionModItems.BOTTLED_MOONLIGHT.get());
+				tabData.accept(AlternateDimensionModItems.FLORAL_BLEND.get());
 				tabData.accept(AlternateDimensionModItems.CRUDE_SALVE.get());
 				tabData.accept(AlternateDimensionModItems.CRUDE_BANDAGE.get());
 				tabData.accept(AlternateDimensionModBlocks.HOME_BLOCK.get().asItem());
@@ -442,7 +444,6 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModBlocks.MANTLE_FURNACE.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.VERIDIUM_FURNACE.get().asItem());
 				tabData.accept(AlternateDimensionModBlocks.BLOCK_SHAPER_CASING.get().asItem());
-				tabData.accept(AlternateDimensionModItems.FLORAL_BLEND.get());
 			}).withTabsBefore(ALTERNATE_DIMENSION_EQUIPMENT.getId()).build());
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ALTERNATE_DIMENSION_DECOR = REGISTRY.register("alternate_dimension_decor",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.alternate_dimension.alternate_dimension_decor")).icon(() -> new ItemStack(AlternateDimensionModBlocks.ASTRAL_BRICKS.get())).displayItems((parameters, tabData) -> {
@@ -652,6 +653,9 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.HALLOWED_ONE_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.ARMINIONITE_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.AXIOMORPH_SPAWN_EGG.get());
+				tabData.accept(AlternateDimensionModItems.EQUATIONITE_SPAWN_EGG.get());
+				tabData.accept(AlternateDimensionModItems.MIMIC_SPAWN_EGG.get());
+				tabData.accept(AlternateDimensionModItems.BEHOLDER_SPAWN_EGG.get());
 				tabData.accept(AlternateDimensionModItems.BASIC_GOODIE_BAG.get());
 				tabData.accept(AlternateDimensionModItems.ENCHANTED_GOODIE_BAG.get());
 				tabData.accept(AlternateDimensionModItems.METALLIC_GOODIE_BAG.get());
@@ -662,7 +666,5 @@ public class AlternateDimensionModTabs {
 				tabData.accept(AlternateDimensionModItems.FROSTY_GOODIE_BAG.get());
 				tabData.accept(AlternateDimensionModItems.UMBRAL_GOODIE_BAG.get());
 				tabData.accept(AlternateDimensionModItems.ANGELIC_GOODIE_BAG.get());
-				tabData.accept(AlternateDimensionModItems.MIMIC_SPAWN_EGG.get());
-				tabData.accept(AlternateDimensionModItems.BEHOLDER_SPAWN_EGG.get());
 			}).withTabsBefore(ALTERNATE_DIMENSION_DECOR.getId()).build());
 }

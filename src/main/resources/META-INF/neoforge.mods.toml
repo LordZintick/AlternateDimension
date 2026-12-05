@@ -16,39 +16,45 @@ description="Adventure through a fantastical new world filled with new items to 
 # End of user code block mod configuration
 
 [[mixins]]
-    config = "alternate_dimension.mixins.json"
+config = "alternate_dimension.mixins.json"
 
 # Start of user code block custom mixins
 # End of user code block custom mixins
 
 [[dependencies.alternate_dimension]]
-    modId="neoforge"
-    type="required"
-    versionRange="[26.1.2.95,)"
-    ordering="AFTER"
-    side="BOTH"
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.95,)"
+ordering="AFTER"
+side="BOTH"
 
 [[dependencies.alternate_dimension]]
-    modId="minecraft"
-    type="required"
-    versionRange="[26.1.2]"
-    ordering="AFTER"
-    side="BOTH"
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="AFTER"
+side="BOTH"
 
 
 [[dependencies.alternate_dimension]]
-    modId="curios_api"
-    type="optional"
-    versionRange="[0,)"
-    ordering="NONE"
-    side="BOTH"
+modId="curios_api"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
 [[dependencies.alternate_dimension]]
-    modId="jei"
-    type="optional"
-    versionRange="[0,)"
-    ordering="NONE"
-    side="BOTH"
+modId="jei"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
 
 
 # Start of user code block dependencies configuration
+[[dependencies.alternate_dimension]]
+modId = "infiniverse"
+type = "required"
+versionRange = "[26.1.0.0,26.2)"
+ordering = "AFTER"
+side = "BOTH"
 # End of user code block dependencies configuration

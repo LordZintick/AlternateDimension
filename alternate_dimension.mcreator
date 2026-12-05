@@ -14662,7 +14662,6 @@
       "metadata": {
         "files": [
           "src/main/java/com/lordkittycat/alternate_dimension/block/TheDirtBlockBlock.java",
-          "src/main/resources/data/alternate_dimension/loot_table/blocks/the_dirt_block.json",
           "src/main/resources/assets/alternate_dimension/models/item/the_dirt_block.json",
           "src/main/resources/assets/alternate_dimension/models/block/the_dirt_block.json",
           "src/main/resources/assets/alternate_dimension/items/the_dirt_block.json",
@@ -27061,6 +27060,70 @@
         ]
       },
       "path": "~/GeneralFeatures/Misc"
+    },
+    {
+      "name": "TheDirtBlockDrops",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "the_dirt_block_drops",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/procedures/TheDirtBlockDropsProcedure.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/UniqueTreasures"
+    },
+    {
+      "name": "Equationite",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "equationite",
+      "metadata": {
+        "files": [
+          "src/main/java/com/lordkittycat/alternate_dimension/entity/EquationiteEntity.java",
+          "src/main/resources/assets/alternate_dimension/models/item/equationite_spawn_egg.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/client/renderer/EquationiteRenderer.java",
+          "src/main/resources/data/alternate_dimension/neoforge/biome_modifier/equationite_biome_modifier.json",
+          "src/main/resources/assets/alternate_dimension/items/equationite_spawn_egg.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/entity/EquationiteEntityProjectile.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Math"
+    },
+    {
+      "name": "Omicron",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "omicron",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/alternate_dimension/models/item/omicron.json",
+          "src/main/resources/assets/alternate_dimension/items/omicron.json",
+          "src/main/java/com/lordkittycat/alternate_dimension/item/OmicronItem.java"
+        ]
+      },
+      "path": "~/GeneralFeatures/Math"
     }
   ],
   "variable_elements": [
@@ -28238,8 +28301,8 @@
       "~CheeseSword@CUSTOM:CheeseSword"
     ],
     "BLOCKS:minecraft:mineable/shovel": [
-      "~RichFarmland@CUSTOM:RichFarmland",
       "~TheDirtBlock@CUSTOM:TheDirtBlock",
+      "~RichFarmland@CUSTOM:RichFarmland",
       "~EnchantedGrassBlock@CUSTOM:EnchantedGrassBlock",
       "~FrostedGrassBlock@CUSTOM:FrostedGrassBlock",
       "~CandiedGrassBlock@CUSTOM:CandiedGrassBlock",
@@ -28567,6 +28630,8 @@
       "BushLeaves",
       "HempSeeds",
       "BarleySeeds",
+      "TauSeeds",
+      "MugrassSeeds",
       "Strawberry",
       "Raspberry",
       "Blueberry",
@@ -28695,13 +28760,7 @@
       "UnbreakableVeridiumBricks",
       "UnbreakablePyricBricks",
       "UnbreakableShaleBricks",
-      "Gravestone",
-      "StrawberryBush",
-      "RaspberryBush",
-      "BlueberryBush",
-      "BlackberryBush",
-      "TauSeeds",
-      "MugrassSeeds"
+      "Gravestone"
     ],
     "CUSTOM:AlternateDimensionMaterials": [
       "RawAluminum",
@@ -28767,6 +28826,7 @@
       "Plus",
       "Minus",
       "Variable",
+      "Omicron",
       "Salt",
       "BigBottle",
       "LightningBottle",
@@ -28788,6 +28848,9 @@
       "Hemp",
       "Barley",
       "BarleyBread",
+      "Taupetal",
+      "MugrassStalk",
+      "PlantFibers",
       "RedGummyBearItem",
       "BlueGummyBearItem",
       "OrangeGummyBear",
@@ -28849,10 +28912,7 @@
       "Sulfur",
       "Phosphorus",
       "PhosphoriumIngot",
-      "HalloweenQuestDisc",
-      "Taupetal",
-      "MugrassStalk",
-      "PlantFibers"
+      "HalloweenQuestDisc"
     ],
     "CUSTOM:AlternateDimensionEquipment": [
       "MathWorkbook",
@@ -28903,6 +28963,7 @@
       "InfernoKey",
       "BottledSunlight",
       "BottledMoonlight",
+      "FloralBlend",
       "CrudeSalve",
       "CrudeBandage",
       "HomeBlock",
@@ -28957,8 +29018,7 @@
       "ShaleFurnace",
       "MantleFurnace",
       "VeridiumFurnace",
-      "BlockShaperCasing",
-      "FloralBlend"
+      "BlockShaperCasing"
     ],
     "CUSTOM:AlternateDimensionDecor": [
       "AluminumChain",
@@ -29166,6 +29226,9 @@
       "HallowedOne",
       "Arminionite",
       "Axiomorph",
+      "Equationite",
+      "Mimic",
+      "Beholder",
       "BasicGoodieBag",
       "EnchantedGoodieBag",
       "MetallicGoodieBag",
@@ -29175,9 +29238,7 @@
       "VerdantGoodieBag",
       "FrostyGoodieBag",
       "UmbralGoodieBag",
-      "AngelicGoodieBag",
-      "Mimic",
-      "Beholder"
+      "AngelicGoodieBag"
     ]
   },
   "language_map": {
@@ -30543,7 +30604,17 @@
       "material.alternate_dimension.plant_fibers": "Plant Fibers",
       "material.alternate_dimension.taupetal": "Taupetal",
       "item.alternate_dimension.floral_blend": "Floral Blend",
-      "item.alternate_dimension.floral_blend.description_0": "Use on plants to induce growth."
+      "item.alternate_dimension.floral_blend.description_0": "Use on plants to induce growth.",
+      "material.alternate_dimension.math_essence": "Math Essence",
+      "part.alternate_dimension.formula": "Formula",
+      "part.alternate_dimension.variable": "Variable",
+      "trait.alternate_dimension.automatic": "§8Automatic",
+      "item.alternate_dimension.equationite_spawn_egg": "Axiomorph Spawn Egg",
+      "entity.alternate_dimension.equationite": "Axiomorph",
+      "item.alternate_dimension.omicron": "Omicron",
+      "part.alternate_dimension.variable_prefix": "",
+      "part.alternate_dimension.formula_suffix": "Formula",
+      "part.alternate_dimension.variable_suffix": "of %s"
     }
   },
   "metadata": {

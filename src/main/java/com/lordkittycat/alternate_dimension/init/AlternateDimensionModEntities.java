@@ -178,6 +178,12 @@ public class AlternateDimensionModEntities {
 			EntityType.Builder.<BeholderEntity>of(BeholderEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.notInPeaceful().sized(0.6f, 1.8f));
+	public static final DeferredHolder<EntityType<?>, EntityType<EquationiteEntity>> EQUATIONITE = register("equationite",
+			EntityType.Builder.<EquationiteEntity>of(EquationiteEntity::new, MobCategory.CREATURE).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.sized(0.6f, 1.8f));
+	public static final DeferredHolder<EntityType<?>, EntityType<EquationiteEntityProjectile>> EQUATIONITE_PROJECTILE = register("projectile_equationite",
+			EntityType.Builder.<EquationiteEntityProjectile>of(EquationiteEntityProjectile::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
@@ -215,6 +221,7 @@ public class AlternateDimensionModEntities {
 		PuffEntity.init(event);
 		MimicEntity.init(event);
 		BeholderEntity.init(event);
+		EquationiteEntity.init(event);
 	}
 
 	@SubscribeEvent
@@ -247,5 +254,6 @@ public class AlternateDimensionModEntities {
 		event.put(PUFF.get(), PuffEntity.createAttributes().build());
 		event.put(MIMIC.get(), MimicEntity.createAttributes().build());
 		event.put(BEHOLDER.get(), BeholderEntity.createAttributes().build());
+		event.put(EQUATIONITE.get(), EquationiteEntity.createAttributes().build());
 	}
 }

@@ -16,6 +16,10 @@ public record SoundData(Holder<SoundEvent> sound, float volume, float pitch) {
     ).apply(instance, SoundData::new));
 
     public void play(ServerLevel level, BlockPos pos, SoundSource source) {
-        level.playSound(null, pos, sound.value(), source, volume, pitch);
+        play(level, pos, source, 0, 0);
+    }
+
+    public void play(ServerLevel level, BlockPos pos, SoundSource source, float volumeOffset, float pitchOffset) {
+        level.playSound(null, pos, sound.value(), source, volume + volumeOffset, pitch + pitchOffset);
     }
 }
