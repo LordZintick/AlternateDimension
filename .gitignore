@@ -1,9 +1,0 @@
-# Project exclude paths
-/.gradle/
-/build/
-/build/classes/java/main/
-/.mcreator/workspaceBackups/
-/.mcreator/generatorGradleCache
-/.mcreator/modElementThumbnails/
-/run/
-/.mcreator/localHistory/
