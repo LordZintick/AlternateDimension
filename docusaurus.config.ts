@@ -17,7 +17,7 @@ const config: Config = {
     {
       vaultSource: {
         type: 'local',
-        path: '/home/lordzintick/Documents/AltdimDocsVault',
+        path: './vault',
       },
       docsPath: 'docs',
       assetsPath: 'static/img/vault',
