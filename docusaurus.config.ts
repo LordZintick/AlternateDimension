@@ -33,10 +33,12 @@ const config: Config = {
   ],
 
   url: 'https://lordzintick.github.io',
-  baseUrl: '/AlternateDimensionDocs',
+  baseUrl: '/AlternateDimensionDocs/',
 
   organizationName: 'LordZintick',
   projectName: 'AlternateDimensionDocs',
+  deploymentBranch: 'gh-pages',
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
 
