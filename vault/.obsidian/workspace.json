@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "d95f23cde8e76bbd",
+        "id": "67aac8bde04bac36",
         "type": "tabs",
         "children": [
           {
-            "id": "80d3a8fda35ef800",
+            "id": "5c2d3af4fc184aed",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Player Wiki/Home.md",
+                "file": "Player Wiki/Index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
-            }
-          },
-          {
-            "id": "d48b9bbb8a975130",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Developer Docs/Home.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Home"
-            }
-          },
-          {
-            "id": "1dfa51cbe17a8f0e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/lordzintick/Documents/altdim-docs/README.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
+              "title": "Index"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -214,10 +185,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "1dfa51cbe17a8f0e",
+  "active": "5c2d3af4fc184aed",
   "lastOpenFiles": [
-    "Developer Docs/Home.md",
+    "Developer Docs/Index.md",
+    "Player Wiki/Index.md",
+    "Player Wiki/Blocks/Furnaces.md",
+    "file:/home/lordzintick/Documents/altdim-docs/docs/Player Wiki/Blocks/Veridium.md",
+    "Player Wiki/Blocks/Rhyolite Furnace.md",
+    "Player Wiki/Blocks/Rhyolite.md",
+    "Player Wiki/Blocks/Hearth.md",
+    "Player Wiki/Blocks/Machines/Machines.md",
+    "Player Wiki/Eleroth/Wasteland.md",
+    "file:/home/lordzintick/Documents/altdim-docs/docs/Player Wiki/Items/Materials/Iotium.md",
+    "file:/home/lordzintick/Documents/altdim-docs/docs/Player Wiki/Items/Materials/Essence (Eleroth).md",
+    "Player Wiki/World Parts.md",
+    "Player Wiki/Starting Out.md",
+    "Player Wiki/Rift Generator.md",
     "Player Wiki/Home.md",
+    "file:/home/lordzintick/Documents/altdim-docs/README.md",
     "Developer Docs",
     "Player Wiki",
     "Welcome.md"

@@ -33,3 +33,25 @@ img {
   image-rendering: pixelated;
   image-rendering: crisp-edges;
 }
+
+.unresolved-wikilink {
+  color: yellowgreen;
+  border-bottom: 1px dashed currentColor;
+  cursor: help;
+  opacity: 0.85;
+}
+
+.obsidian-tag {
+  background-color: #472e94;
+  color: #8462eb;
+  background-color: rgba(71, 46, 148, 0.5);
+  color: #8462eb;
+  padding: 5px 5px;                  
+  border-radius: 12px;                 
+  display: inline-block;
+}
+
+.page-title {
+  font-weight: bold;
+  border: 1px solid #777777;
+}

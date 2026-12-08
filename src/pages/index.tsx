@@ -11,10 +11,10 @@ export default function Home(): React.JSX.Element {
         <h1>Alternate Dimension Docs</h1>
         <p>Developer documentation and player wiki for Alternate Dimension, powered by Docusaurus.</p>
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', justifyContent: 'center' }}>
-          <Link className="button button--primary button--lg" to="/docs/Player Wiki/Home">
+          <Link className="button button--primary button--lg" to="/docs/Player Wiki/">
             Open Player Home
           </Link>
-          <Link className="button button--primary button--lg" to="/docs/Developer Documentation/Home">
+          <Link className="button button--primary button--lg" to="/docs/Developer Documentation/">
             Open Dev Home
           </Link>
         </div>

@@ -1,6 +1,9 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import remarkObsidianWikilinks from './remark-obsidian-wikilinks';
+import remarkObsidianTags from './remark-obsidian-tags';
+import remarkPageName from './remark-page-name';
 
 const config: Config = {
   title: 'Alternate Dimension Docs',
@@ -23,7 +26,7 @@ const config: Config = {
       assetsPath: 'static/img/vault',
       exclude: ['**/.obsidian/**', '**/.git/**', '**/Templates/**'],
       transformations: {
-        convertWikilinks: true,
+        convertWikilinks: false,
         convertCallouts: true,
         preserveFrontmatter: true,
       },
@@ -52,7 +55,12 @@ const config: Config = {
       'classic',
       {
         docs: {
-          sidebarPath: './sidebars.ts'
+          sidebarPath: './sidebars.ts',
+          beforeDefaultRemarkPlugins: [
+            [remarkObsidianWikilinks, { docsDir: 'docs' }],
+            [remarkObsidianTags, {}],
+            [remarkPageName, {}]
+          ],
         },
         blog: {
           showReadingTime: true,
