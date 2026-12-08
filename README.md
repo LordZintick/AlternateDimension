@@ -1,1 +1,1 @@
-This is the repository for the wiki/documentation for Alternate Dimension. Visit the GitHub Pages site for this repository to view the live site.
+This is the branch for the source code of the documentation/wiki site, for development. Go to the GitHub Pages site for this repository, or view the ```docs``` branch for the live site.
