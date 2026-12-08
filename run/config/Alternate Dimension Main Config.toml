@@ -1,4 +1,0 @@
-#The hints shown by the hint book
-hints = ["""
-The refinery requires two blocks to function:
- the base and the controller."""]
