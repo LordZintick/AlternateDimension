@@ -6,4 +6,4 @@ Blue Mushrooms are the most common, and generate all over the [[Mushroom Forest]
 
 Green, Yellow, and Purple Mushrooms are a bit rarer, but can be [[Fungal Processor|processed]] into rarer resources, namely [[Venom Gland|Venom Glands]], [[Light Cores]], and [[Darksteel]] Ingots.
 
-[[Orange Mushrooms]] are the rarest type of mushroom, but can be used as a gear material with a very powerful trait, <span style="color: red;">Flamethrower</span>, and can be used for some late-[[Eleroth]] items.
+[[Orange Mushrooms]] are the rarest type of mushroom, but can be used as a gear material with a very powerful trait, **Flamethrower**, and can be used for some late-[[Eleroth]] items.

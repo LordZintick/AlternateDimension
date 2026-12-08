@@ -14,7 +14,7 @@ export default function Home(): React.JSX.Element {
           <Link className="button button--primary button--lg" to="/docs/Player Wiki/">
             Open Player Home
           </Link>
-          <Link className="button button--primary button--lg" to="/docs/Developer Documentation/">
+          <Link className="button button--primary button--lg" to="/docs/Developer Docs/">
             Open Dev Home
           </Link>
         </div>
