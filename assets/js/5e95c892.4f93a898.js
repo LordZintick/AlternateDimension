@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkaltdim_docs=self.webpackChunkaltdim_docs||[]).push([["1668"],{6569(e,s,r){r.r(s),r.d(s,{default:()=>n});var a=r(4848);r(6540);var c=r(4164),d=r(4308),t=r(8287),u=r(2831),l=r(1085);function n(e){return(0,a.jsx)(d.e3,{className:(0,c.A)(t.G.wrapper.docsPages),children:(0,a.jsx)(l.A,{children:(0,u.v)(e.route.routes)})})}}}]);

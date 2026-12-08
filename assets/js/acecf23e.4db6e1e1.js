@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkaltdim_docs=self.webpackChunkaltdim_docs||[]).push([["3220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/AlternateDimension/blog","blogTitle":"Blog","authorsListPath":"/AlternateDimension/blog/authors"}')}}]);

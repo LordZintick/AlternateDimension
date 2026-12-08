@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkaltdim_docs=self.webpackChunkaltdim_docs||[]).push([["6009"],{2442(e){e.exports=JSON.parse('{"metadata":{"permalink":"/AlternateDimension/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
