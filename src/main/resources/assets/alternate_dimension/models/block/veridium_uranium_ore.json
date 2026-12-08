@@ -1,7 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "alternate_dimension:block/veridium_uranium_ore",
-    "particle": "alternate_dimension:block/veridium_uranium_ore"
-  }
-}

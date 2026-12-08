@@ -1,7 +1,0 @@
-{
-  "parent": "block/wall_inventory",
-  "textures": {
-    "wall": "alternate_dimension:block/pyre_mantle",
-    "particle": "alternate_dimension:block/pyre_mantle"
-  }
-}

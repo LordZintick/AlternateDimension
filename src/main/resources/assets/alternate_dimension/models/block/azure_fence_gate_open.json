@@ -1,7 +1,0 @@
-{
-  "parent": "block/template_fence_gate_open",
-  "textures": {
-    "texture": "alternate_dimension:block/azure_planks",
-    "particle": "alternate_dimension:block/azure_planks"
-  }
-}

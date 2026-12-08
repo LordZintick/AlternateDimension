@@ -1,9 +1,0 @@
-{
-  "parent": "block/slab_top",
-  "textures": {
-    "particle": "alternate_dimension:block/pyric_bricks",
-    "bottom": "alternate_dimension:block/pyric_bricks",
-    "top": "alternate_dimension:block/pyric_bricks",
-    "side": "alternate_dimension:block/pyric_bricks"
-  }
-}

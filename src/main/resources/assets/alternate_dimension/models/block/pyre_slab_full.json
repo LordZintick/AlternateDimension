@@ -1,9 +1,0 @@
-{
-  "parent": "block/cube_bottom_top",
-  "textures": {
-    "particle": "alternate_dimension:block/pyre_mantle",
-    "bottom": "alternate_dimension:block/pyre_mantle",
-    "top": "alternate_dimension:block/pyre_mantle",
-    "side": "alternate_dimension:block/pyre_mantle"
-  }
-}

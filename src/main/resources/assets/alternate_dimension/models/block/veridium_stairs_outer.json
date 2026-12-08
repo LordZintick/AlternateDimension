@@ -1,9 +1,0 @@
-{
-  "parent": "block/outer_stairs",
-  "textures": {
-    "particle": "alternate_dimension:block/veridium",
-    "bottom": "alternate_dimension:block/veridium",
-    "top": "alternate_dimension:block/veridium",
-    "side": "alternate_dimension:block/veridium"
-  }
-}

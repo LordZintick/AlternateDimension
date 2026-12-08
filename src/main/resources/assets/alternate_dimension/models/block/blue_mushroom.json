@@ -1,7 +1,0 @@
-{
-  "parent": "block/cross",
-  "textures": {
-    "cross": "alternate_dimension:block/blue_mushroom",
-    "particle": "alternate_dimension:block/blue_mushroom"
-  }
-}

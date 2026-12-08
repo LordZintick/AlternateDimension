@@ -1,7 +1,0 @@
-{
-  "parent": "block/cross",
-  "textures": {
-    "cross": "alternate_dimension:block/tau_flower_0",
-    "particle": "alternate_dimension:block/tau_flower_0"
-  }
-}

@@ -1,7 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "alternate_dimension:block/heart_of_nature",
-    "particle": "alternate_dimension:block/heart_of_nature"
-  }
-}

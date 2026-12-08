@@ -1,9 +1,0 @@
-{
-  "feature": "alternate_dimension:veridium_cluster",
-  "placement": [
-    {
-      "type": "minecraft:count_on_every_layer",
-      "count": 4
-    }
-  ]
-}

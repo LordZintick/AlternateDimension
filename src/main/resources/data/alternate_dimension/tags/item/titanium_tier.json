@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    {
-      "id": "#alternate_dimension:mythril_tier",
-      "required": false
-    }
-  ]
-}

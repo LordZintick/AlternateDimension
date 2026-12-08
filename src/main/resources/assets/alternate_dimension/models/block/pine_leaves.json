@@ -1,7 +1,0 @@
-{
-  "parent": "block/leaves",
-  "textures": {
-    "all": "alternate_dimension:block/pine_leaves",
-    "particle": "alternate_dimension:block/pine_leaves"
-  }
-}

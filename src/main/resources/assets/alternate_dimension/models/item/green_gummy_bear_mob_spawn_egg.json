@@ -1,6 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "alternate_dimension:item/green_gummy_bear_mob_spawn_egg_generated"
-  }
-}

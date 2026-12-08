@@ -1,9 +1,0 @@
-{
-  "parent": "block/slab",
-  "textures": {
-    "particle": "alternate_dimension:block/veridium_cobble",
-    "bottom": "alternate_dimension:block/veridium_cobble",
-    "top": "alternate_dimension:block/veridium_cobble",
-    "side": "alternate_dimension:block/veridium_cobble"
-  }
-}

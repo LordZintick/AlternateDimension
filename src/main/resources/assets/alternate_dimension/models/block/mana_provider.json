@@ -1,8 +1,0 @@
-{
-  "parent": "alternate_dimension:custom/mana_provider",
-  "textures": {
-    "all": "alternate_dimension:block/mana_provider_texture",
-    "particle": "alternate_dimension:block/mana_provider_texture",
-    "0": "alternate_dimension:block/mana_provider_texture"
-  }
-}

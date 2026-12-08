@@ -1,7 +1,0 @@
-{
-  "parent": "block/cross",
-  "textures": {
-    "cross": "alternate_dimension:block/raspberry_bush",
-    "particle": "alternate_dimension:block/raspberry_bush"
-  }
-}

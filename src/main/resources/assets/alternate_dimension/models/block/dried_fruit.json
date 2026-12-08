@@ -1,7 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "alternate_dimension:block/dried_fruit",
-    "particle": "alternate_dimension:block/dried_fruit"
-  }
-}

@@ -1,7 +1,0 @@
-{
-  "parent": "block/template_wall_side",
-  "textures": {
-    "wall": "alternate_dimension:block/pyric_cobble",
-    "particle": "alternate_dimension:block/pyric_cobble"
-  }
-}
