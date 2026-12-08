@@ -1,6 +1,6 @@
 #mob #animal #material #eleroth
 
-A Puff is a small mob that spawns uncommonly in most forest biomes of [[Eleroth]]. Aside from being a cute pet that can be bribed and bred with [[Seeds (Eleroth)|Seeds]], the Puff is also a valuable source of **Puff Fluff**.
+A Puff is a small mob that can be added to [[Subworlds]] with a recipe requiring [[Cloth]] and [[Essence (Eleroth)|Life Essence]]. Aside from being a cute pet that can be bribed and bred with [[Seeds (Eleroth)|Seeds]], the Puff is also a valuable source of **Puff Fluff**.
 
 **Puff Fluff** can be harvested from a Puff using any item with a Sword [[Tool Heads|tool head]], albeit with a 10-second cooldown between "snips." When Puff Fluff is harvested, the item will also be damaged by 16 durability.
 
