@@ -8,4 +8,4 @@ Axiomorphs are a type of Math monster that spawn in [[Eleroth]] and [[Math Dunge
 
 The Axiomorph has a variant, the [[Equationite]], with a powerful ranged attack.
 
-Axiomorphs drop 2-4 [[Essence (Eleroth)|Math Essence]] and some experience upon death.
+Axiomorphs drop 2-4 [[Essence|Math Essence]] and some experience upon death.

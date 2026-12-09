@@ -4,6 +4,6 @@ Mushrooms refer to a category of plant, item, and block that generate in the [[M
 
 Blue Mushrooms are the most common, and generate all over the [[Mushroom Forest]]. They can be [[Fungal Processor|processed]] into [[Shroomium]] Chunks.
 
-Green, Yellow, and Purple Mushrooms are a bit rarer, but can be [[Fungal Processor|processed]] into rarer resources, namely [[Venom Gland|Venom Glands]], [[Light Cores]], and [[Darksteel]] Ingots.
+Green, Yellow, and Purple Mushrooms are a bit rarer, but can be [[Fungal Processor|processed]] into rarer resources, namely [[Venom Gland|Venom Glands]], [[Light Core|Light Cores]], and [[Darksteel]] Ingots.
 
 [[Orange Mushrooms]] are the rarest type of mushroom, but can be used as a gear material with a very powerful trait, **Flamethrower**, and can be used for some late-[[Eleroth]] items.

@@ -6,4 +6,4 @@ Summators are a powerful math [[Minibosses|Miniboss]] that employ a variety of d
 - If players are near to them, Summators will summon 2-5 [[Kappal|Kappals]] to aid them in battle. These need to be exterminated quickly, as they will soon summon more to overwhelm you.
 - Upon contact, Summators deal high-knockback damage to players, causing them to enter their ranged attack distance all over again.
 
-Make sure you are prepared before engaging in battle with a Summator! However, upon defeat, Summators will drop, alongside some experience and 5-10 [[Essence (Eleroth)|Math Essence]], 1 [[Picore]], a powerful math crafting ingredient.
+Make sure you are prepared before engaging in battle with a Summator! However, upon defeat, Summators will drop, alongside some experience and 5-10 [[Essence|Math Essence]], 1 [[Picore]], a powerful math crafting ingredient.

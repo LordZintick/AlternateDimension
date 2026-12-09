@@ -11,7 +11,7 @@ Wood refers to a plentiful material found across most worlds, with many differen
 	- [[Scorched Wood]]
 	- [[Greenwood]]
 	- [[Pine Wood]]
-	- [[Redwood Wood]]
+	- [[Redwood]]
 	- [[Solar Wood]]
 	- [[Willow Wood]]
 	- [[Azure Wood]]

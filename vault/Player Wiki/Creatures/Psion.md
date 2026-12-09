@@ -38,7 +38,7 @@ The Psion is the final boss of the [[Math Dungeon]] and a powerful math adversar
 
 After the Psion is finally killed, a loot chest will appear at its death location containing loot from the boss. This loot consists of:
 
-- Much [[Essence (Eleroth)|Math Essence]]
+- Much [[Essence|Math Essence]]
 - Many assorted math seeds, including [[Deltawood Tree]], [[Rhoot]]. [[Thetaberry Bush]], and [[Zetavine]]
 - 1-4 [[Picore|Picores]]
 - If all players answered the math problem correctly, the chest will also contain 8-12 [[Iotium|Raw Iotium]].

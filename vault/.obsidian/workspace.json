@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Player Wiki/Creatures/Equationite.md",
+                "file": "Player Wiki/Starting Out.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Equationite"
+              "title": "Starting Out"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "light cores",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -187,6 +187,11 @@
   },
   "active": "5c2d3af4fc184aed",
   "lastOpenFiles": [
+    "Player Wiki/World Features/Mushrooms.md",
+    "Player Wiki/Starting Out.md",
+    "Player Wiki/Items/Materials/Essence.md",
+    "Player Wiki/World Features/Plants/Redwood.md",
+    "Player Wiki/Creatures/Equationite.md",
     "Player Wiki/Creatures/Elf.md",
     "Player Wiki/Blocks/Machines/Rift Generator.md",
     "Player Wiki/Blocks/Machines/Machines.md",
@@ -208,11 +213,6 @@
     "Player Wiki/Blocks/Graph Paper.md",
     "Player Wiki/Mechanics/Subworlds.md",
     "Player Wiki/Items/Rift Fragment.md",
-    "file:/home/lordzintick/Documents/altdim-docs/README.md",
-    "Player Wiki/Items/Materials/Enchanted Linen.md",
-    "Player Wiki/World Features/Mushrooms.md",
-    "Player Wiki/Items/Materials/Maple Syrup.md",
-    "file:/home/lordzintick/Documents/altdim-docs/docs/Player Wiki/World Features/Mushrooms.md",
     "Developer Docs",
     "Player Wiki"
   ]

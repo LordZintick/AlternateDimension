@@ -4,6 +4,6 @@ Math Dungeons are a type of [[Dungeons|Dungeon]] that contain math-related monst
 
 Math Dungeons are filled with [[Axiomorph|Axiomorphs]], [[Equationite|Equationites]], [[Kappal|Kappals]], and [[Summator|Summators]].
 
-The loot chests of Math Dungeons have decent amounts of [[Essence (Eleroth)|Math Essence]], along with various math [[Seeds (Eleroth)|Seeds]], including [[Deltawood Tree]] saplings, [[Rhoot]] seeds, [[Thetaberry Bush]] seeds, and [[Zetavine]] seeds.
+The loot chests of Math Dungeons have decent amounts of [[Essence|Math Essence]], along with various math [[Seeds (Eleroth)|Seeds]], including [[Deltawood Tree]] saplings, [[Rhoot]] seeds, [[Thetaberry Bush]] seeds, and [[Zetavine]] seeds.
 
 The boss of Math Dungeons is the [[Psion]].

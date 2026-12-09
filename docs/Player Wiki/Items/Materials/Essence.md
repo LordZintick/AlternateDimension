@@ -1,5 +1,5 @@
 ---
-sidebar_label: Essence (Eleroth)
+sidebar_label: Essence
 ---
 
 #item #material #elemental #eleroth
