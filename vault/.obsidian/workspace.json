@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Player Wiki/Items/Materials/Aluminum.md",
+                "file": "Player Wiki/Creatures/Equationite.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Aluminum"
+              "title": "Equationite"
             }
           }
         ]
@@ -187,6 +187,15 @@
   },
   "active": "5c2d3af4fc184aed",
   "lastOpenFiles": [
+    "Player Wiki/Creatures/Elf.md",
+    "Player Wiki/Blocks/Machines/Rift Generator.md",
+    "Player Wiki/Blocks/Machines/Machines.md",
+    "Player Wiki/Blocks/Machines/Mana Synthesizer.md",
+    "Player Wiki/Items/Materials/Dimensional Shard.md",
+    "Player Wiki/Items/Subworld Link.md",
+    "Developer Docs/Index.md",
+    "Player Wiki/Index.md",
+    "Player Wiki/Items/Materials/Aluminum.md",
     "Player Wiki/Mechanics/Modular Equipment/Jetpack Thrusters.md",
     "Player Wiki/Mechanics/Modular Equipment/Gear Parts.md",
     "Player Wiki/Mechanics/Modular Equipment/Tool Heads.md",
@@ -198,21 +207,12 @@
     "Player Wiki/Blocks/Furnaces.md",
     "Player Wiki/Blocks/Graph Paper.md",
     "Player Wiki/Mechanics/Subworlds.md",
-    "Player Wiki/Items/Materials/Dimensional Shard.md",
     "Player Wiki/Items/Rift Fragment.md",
-    "Player Wiki/Blocks/Machines/Rift Generator.md",
-    "Player Wiki/Items/Subworld Link.md",
     "file:/home/lordzintick/Documents/altdim-docs/README.md",
-    "Player Wiki/Index.md",
     "Player Wiki/Items/Materials/Enchanted Linen.md",
     "Player Wiki/World Features/Mushrooms.md",
     "Player Wiki/Items/Materials/Maple Syrup.md",
     "file:/home/lordzintick/Documents/altdim-docs/docs/Player Wiki/World Features/Mushrooms.md",
-    "Developer Docs/Index.md",
-    "file:/home/lordzintick/Documents/altdim-docs/docs/Player Wiki/Blocks/Veridium.md",
-    "Player Wiki/Blocks/Rhyolite Furnace.md",
-    "Player Wiki/Blocks/Rhyolite.md",
-    "Player Wiki/Blocks/Hearth.md",
     "Developer Docs",
     "Player Wiki"
   ]

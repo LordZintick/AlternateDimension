@@ -4,9 +4,7 @@ sidebar_label: Mythic Zombie
 
 #mob #boss #monster #mythic-zombie-domain #not-implemented 
 
-The Mythic Zombie is an incredibly powerful [[Bosses|Boss]] that serves as the final boss of the [[Mythic Zombie's Domain]] world, with many undead attacks and powerful gimmicks. Its appearance resembles that of a normal zombie with glowing magenta eyes and full [[Necronite]] armor.
-
-The Mythic Zombie is found at the center of a [[Mythic Stronghold]] in the [[Mythic Zombie's Domain]].
+The Mythic Zombie is an incredibly powerful [[Bosses|Boss]] that serves as the final boss of [[Necromantic Tower|Necromantic Towers]], with many undead attacks and powerful gimmicks. Its appearance resembles that of a normal zombie with glowing magenta eyes and full [[Necronite]] armor.
 
 The Mythic Zombie has only one phase that continues throughout the entire fight:
 

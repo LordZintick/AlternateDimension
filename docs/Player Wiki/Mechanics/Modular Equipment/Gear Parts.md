@@ -25,7 +25,7 @@ Gear Parts refer to all the different types of parts that can be made into tools
 	- Boots
 - [[Vests]]
 - Armor Accessories
-	- [[Jepack Thrusters]]
+	- [[Jetpack Thrusters]]
 	- [[Backpacks]]
 - [[Rings]]
 	- Ring Bands

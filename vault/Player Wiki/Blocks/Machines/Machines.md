@@ -7,6 +7,7 @@ Machines require a number of materials to craft, mostly requiring a [[Machine Ca
 A list of all machines is provided here:
 
 - [[Photolithographic Microfabricator]]
+- [[Rift Generator]]
 - [[Compressor]]
 - [[Mana Mystifier]]
 - [[Fungal Processor]]
