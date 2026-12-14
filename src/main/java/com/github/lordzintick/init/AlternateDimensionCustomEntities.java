@@ -9,7 +9,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
-public class AlternateDimensionModEntities {
+public class AlternateDimensionCustomEntities {
     private static final DeferredRegister.Entities ENTITIES = DeferredRegister.createEntities(AlternateDimensionMod.MODID);
 
     public static final Supplier<EntityType<ItemProjectile>> ITEM_PROJ = ENTITIES.registerEntityType("item_projectile",

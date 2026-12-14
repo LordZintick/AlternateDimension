@@ -11,15 +11,20 @@ import net.minecraft.util.context.ContextKey;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.renderstate.RegisterRenderStateModifiersEvent;
 
 import java.util.EnumMap;
 import java.util.Map;
 
+@EventBusSubscriber(modid = AlternateDimensionMod.MODID, value = Dist.CLIENT)
 public class ModularArmorRenderData {
     public static final ContextKey<Map<EquipmentSlot, GearPartsComponent>> KEY =
             new ContextKey<>(Identifier.fromNamespaceAndPath(AlternateDimensionMod.MODID, "modular_armor_parts"));
 
+    @SubscribeEvent
     public static void onRegisterRenderStateModifiers(RegisterRenderStateModifiersEvent event) {
         event.registerEntityModifier(
                 new TypeToken<LivingEntityRenderer<LivingEntity, LivingEntityRenderState, ?>>() {},

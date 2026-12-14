@@ -6,11 +6,12 @@ import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.EitherCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.core.Holder;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.biome.MobSpawnSettings;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 
-public record WorldFeature(Either<Holder<PlacedFeature>, WeightedMobSpawnData> feature) {
-    public static final Codec<WorldFeature> CODEC = RecordCodecBuilder.create(instance -> instance.group(
-            Codec.either(PlacedFeature.CODEC, WeightedMobSpawnData.CODEC).fieldOf("feature").forGetter(WorldFeature::feature)
-    ).apply(instance, WorldFeature::new));
+import java.util.Optional;
+
+public record WorldFeature(String name, WorldTransformer<?, ?, ?> transformer) {
 }

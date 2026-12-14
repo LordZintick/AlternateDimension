@@ -3,7 +3,7 @@
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "recipeRetstackSize": 9,
+    "recipeRetstackSize": 1,
     "group": "",
     "unlockingItems": [
       "CUSTOM:CompressedCobblestone"
@@ -24,7 +24,7 @@
       "",
       ""
     ],
-    "recipeReturnStack": "Blocks.COBBLESTONE",
+    "recipeReturnStack": "CUSTOM:Cobbolite",
     "name": "compressed_cobblestone_decompacting",
     "namespace": "mod"
   }

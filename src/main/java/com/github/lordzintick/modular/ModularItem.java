@@ -2,6 +2,7 @@ package com.github.lordzintick.modular;
 
 import com.github.lordzintick.init.AlternateDimensionModComponents;
 import com.github.lordzintick.item.PermanentCurioEffectsComponent;
+import com.github.lordzintick.item.ToolTierComponent;
 import com.github.lordzintick.item.backpack.BackpackInventoryComponent;
 import com.github.lordzintick.item.backpack.BackpackTooltipComponent;
 import com.github.lordzintick.item.jetpack.JetpackComponent;
@@ -300,7 +301,7 @@ public class ModularItem extends Item implements ICurioItem {
             Consumer<Component> tooltip,
             TooltipFlag flag
     ) {
-        GearPartsComponent partsComp = stack.get(AlternateDimensionModComponents.GEAR_PARTS.get());
+        GearPartsComponent partsComp = stack.get(AlternateDimensionModComponents.GEAR_PARTS);
         if (partsComp == null || partsComp.parts().isEmpty()) return;
 
         var sortedParts = partsComp.materialsByZIndex();
@@ -309,12 +310,22 @@ public class ModularItem extends Item implements ICurioItem {
             var entry = sortedParts.getFirst();
             GearPartType part = entry.getKey().value();
             GearMaterial mat = entry.getValue().value();
+            ToolTierComponent tier = stack.get(AlternateDimensionModComponents.TOOL_TIER);
 
-            tooltip.accept(Component.translatable("tooltip.alternate_dimension.part_stats",
-                    part.baseDurability(),
-                    String.format("%.1fx", part.powerFactor()),
-                    String.format("%.1fx", mat.durabilityMultiplier())
-            ).withStyle(ChatFormatting.GRAY));
+            if (tier == null) {
+                tooltip.accept(Component.translatable("tooltip.alternate_dimension.part_stats",
+                        part.baseDurability(),
+                        String.format("%.1fx", part.powerFactor()),
+                        String.format("%.1fx", mat.durabilityMultiplier())
+                ).withStyle(ChatFormatting.GRAY));
+            } else {
+                tooltip.accept(Component.translatable("tooltip.alternate_dimension.part_stats_with_tier",
+                        part.baseDurability(),
+                        String.format("%.1fx", part.powerFactor()),
+                        String.format("%.1fx", mat.durabilityMultiplier()),
+                        Component.literal(tier.tier() + " (").append(Component.translatable(tier.getName())).append(")")
+                ).withStyle(ChatFormatting.GRAY));
+            }
 
             if (partsComp.getTotalDurability() < partsComp.getTotalMaxDurability()) {
                 showDurability(partsComp, tooltip);

@@ -1,7 +1,7 @@
 version:4790
 ao:false
 biomeBlendRadius:2
-chunkSectionFadeInTime:0.0
+chunkSectionFadeInTime:0.5
 cutoutLeaves:true
 enableVsync:false
 entityDistanceScaling:1.0
@@ -169,9 +169,9 @@ key_key.debug.networkCharts:key.keyboard.3
 key_key.debug.lightmapTexture:key.keyboard.4
 key_key.push_to_talk:key.keyboard.unknown
 key_key.whisper:key.keyboard.unknown
-key_key.mute_microphone:key.keyboard.m
+key_key.mute_microphone:key.keyboard.unknown
 key_key.disable_voice_chat:key.keyboard.n
-key_key.hide_icons:key.keyboard.h
+key_key.hide_icons:key.keyboard.unknown
 key_key.voice_chat:key.keyboard.v
 key_key.voice_chat_settings:key.keyboard.unknown
 key_key.voice_chat_group:key.keyboard.unknown
@@ -252,9 +252,9 @@ key_gui.xaero_map_zoom_in:key.keyboard.unknown
 key_gui.xaero_map_zoom_out:key.keyboard.unknown
 key_gui.xaero_quick_confirm:key.keyboard.right.shift
 key_gui.xaero_toggle_dimension:key.keyboard.unknown
+key_key.alternate_dimension.open_backpack:key.keyboard.b
 key_key.alternate_dimension.jetpack_engine:key.keyboard.g
 key_key.alternate_dimension.jetpack_hover:key.keyboard.h
-key_key.alternate_dimension.open_backpack:key.keyboard.b
 soundCategory_master:1.0
 soundCategory_music:1.0
 soundCategory_record:1.0

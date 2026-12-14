@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "rift_generator",
+    "unlockingItems": [
+      "CUSTOM:DimensionalShard"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:DarksteelIngot",
+      "CUSTOM:Jade",
+      "CUSTOM:DarksteelIngot",
+      "CUSTOM:DarksteelIngot",
+      "CUSTOM:MachineCasing",
+      "CUSTOM:DarksteelIngot",
+      "CUSTOM:DimensionalShard",
+      "CUSTOM:DimensionalShard",
+      "CUSTOM:DimensionalShard"
+    ],
+    "recipeReturnStack": "CUSTOM:RiftGenerator",
+    "name": "rift_generator_recipe",
+    "namespace": "mod"
+  }
+}

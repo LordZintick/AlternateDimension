@@ -66,6 +66,9 @@ public class AlternateDimensionModComponents {
     public static final Supplier<DataComponentType<RangedItemComponent>> RANGED_ITEM = DATA_COMPONENTS.registerComponentType("ranged_item", builder ->
             builder.persistent(RangedItemComponent.CODEC).networkSynchronized(RangedItemComponent.STREAM_CODEC));
 
+    public static final Supplier<DataComponentType<ToolTierComponent>> TOOL_TIER = DATA_COMPONENTS.registerComponentType("tool_tier", builder ->
+            builder.persistent(ToolTierComponent.CODEC).networkSynchronized(ToolTierComponent.STREAM_CODEC));
+
     public static void register(IEventBus eventBus) {
         DATA_COMPONENTS.register(eventBus);
     }

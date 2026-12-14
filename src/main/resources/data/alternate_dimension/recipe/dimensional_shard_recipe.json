@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "dimensional_shard",
+  "category": "misc",
+  "ingredients": [
+    "alternate_dimension:kyanite_crystal",
+    "alternate_dimension:magic_dust_block",
+    "alternate_dimension:void_essence",
+    "alternate_dimension:enchanted_linen"
+  ],
+  "result": {
+    "id": "alternate_dimension:dimensional_shard",
+    "count": 1
+  }
+}

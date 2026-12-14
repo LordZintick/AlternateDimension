@@ -3,10 +3,10 @@
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "recipeRetstackSize": 1,
+    "recipeRetstackSize": 9,
     "group": "",
     "unlockingItems": [
-      "Blocks.COBBLESTONE"
+      "CUSTOM:Cobbolite"
     ],
     "cookingBookCategory": "MISC",
     "xpReward": 0.0,
@@ -14,15 +14,15 @@
     "craftingBookCategory": "BUILDING",
     "recipeShapeless": false,
     "recipeSlots": [
-      "Blocks.COBBLESTONE",
-      "Blocks.COBBLESTONE",
-      "Blocks.COBBLESTONE",
-      "Blocks.COBBLESTONE",
-      "Blocks.COBBLESTONE",
-      "Blocks.COBBLESTONE",
-      "Blocks.COBBLESTONE",
-      "Blocks.COBBLESTONE",
-      "Blocks.COBBLESTONE"
+      "CUSTOM:Cobbolite",
+      "CUSTOM:Cobbolite",
+      "CUSTOM:Cobbolite",
+      "CUSTOM:Cobbolite",
+      "CUSTOM:Cobbolite",
+      "CUSTOM:Cobbolite",
+      "CUSTOM:Cobbolite",
+      "CUSTOM:Cobbolite",
+      "CUSTOM:Cobbolite"
     ],
     "recipeReturnStack": "CUSTOM:CompressedCobblestone",
     "name": "compressed_cobblestone_compacting",

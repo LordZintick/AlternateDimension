@@ -37,6 +37,7 @@ public class AlternateDimensionModMenus {
 	public static final DeferredHolder<MenuType<?>, MenuType<ExtractorGUIMenu>> EXTRACTOR_GUI = REGISTRY.register("extractor_gui", () -> IMenuTypeExtension.create(ExtractorGUIMenu::new));
 	public static final DeferredHolder<MenuType<?>, MenuType<CollectorGUIMenu>> COLLECTOR_GUI = REGISTRY.register("collector_gui", () -> IMenuTypeExtension.create(CollectorGUIMenu::new));
 	public static final DeferredHolder<MenuType<?>, MenuType<ComboPouchGUIMenu>> COMBO_POUCH_GUI = REGISTRY.register("combo_pouch_gui", () -> IMenuTypeExtension.create(ComboPouchGUIMenu::new));
+	public static final DeferredHolder<MenuType<?>, MenuType<RiftGeneratorGUIMenu>> RIFT_GENERATOR_GUI = REGISTRY.register("rift_generator_gui", () -> IMenuTypeExtension.create(RiftGeneratorGUIMenu::new));
 
 	public interface MenuAccessor {
 		Map<String, Object> getMenuState();

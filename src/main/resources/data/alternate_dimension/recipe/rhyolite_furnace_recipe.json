@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "rhyolite_furnace",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a",
+    "aaa"
+  ],
+  "key": {
+    "a": "alternate_dimension:cobbolite"
+  },
+  "result": {
+    "id": "alternate_dimension:rhyolite_furnace",
+    "count": 1
+  }
+}

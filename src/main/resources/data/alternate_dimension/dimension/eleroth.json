@@ -256,9 +256,9 @@
       "legacy_random_source": false,
       "disable_mob_generation": false,
       "aquifers_enabled": true,
-      "ore_veins_enabled": true,
+      "ore_veins_enabled": false,
       "default_block": {
-        "Name": "alternate_dimension:rich_dirt"
+        "Name": "alternate_dimension:rhyolite"
       },
       "default_fluid": {
         "Name": "minecraft:water",

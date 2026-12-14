@@ -1,9 +1,8 @@
 /*
- *    MCreator note: This file will be REGENERATED on each build.
- */
+*    MCreator note: This file will be REGENERATED on each build.
+*/
 package com.lordkittycat.alternate_dimension.init;
 
-import com.github.lordzintick.world.block.SubworldPortalBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent;
@@ -22,6 +21,8 @@ import java.util.function.Function;
 
 import com.lordkittycat.alternate_dimension.block.*;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
+
+import com.github.lordzintick.world.SubworldPortalBlock;
 
 @EventBusSubscriber
 public class AlternateDimensionModBlocks {
@@ -431,6 +432,10 @@ public class AlternateDimensionModBlocks {
 	public static final DeferredBlock<Block> FUNGAL_PROCESSOR;
 	public static final DeferredBlock<Block> TAU_FLOWER;
 	public static final DeferredBlock<Block> MUGRASS;
+	public static final DeferredBlock<Block> RIFT_GENERATOR;
+	public static final DeferredBlock<Block> RHYOLITE;
+	public static final DeferredBlock<Block> COBBOLITE;
+	public static final DeferredBlock<Block> RHYOLITE_FURNACE;
 	static {
 		TITANIUM_BLOCK = register("titanium_block", TitaniumBlockBlock::new);
 		SCORCHED_EARTH = register("scorched_earth", ScorchedEarthBlock::new);
@@ -837,10 +842,14 @@ public class AlternateDimensionModBlocks {
 		FUNGAL_PROCESSOR = register("fungal_processor", FungalProcessorBlock::new);
 		TAU_FLOWER = register("tau_flower", TauFlowerBlock::new);
 		MUGRASS = register("mugrass", MugrassBlock::new);
+		RIFT_GENERATOR = register("rift_generator", RiftGeneratorBlock::new);
+		RHYOLITE = register("rhyolite", RhyoliteBlock::new);
+		COBBOLITE = register("cobbolite", CobboliteBlock::new);
+		RHYOLITE_FURNACE = register("rhyolite_furnace", RhyoliteFurnaceBlock::new);
 	}
-
 	// Start of user code block custom blocks
 	public static final DeferredBlock<Block> SUBWORLD_PORTAL = register("subworld_portal", SubworldPortalBlock::new);
+
 	// End of user code block custom blocks
 	private static <B extends Block> DeferredBlock<B> register(String name, Function<BlockBehaviour.Properties, ? extends B> supplier) {
 		return REGISTRY.registerBlock(name, supplier);

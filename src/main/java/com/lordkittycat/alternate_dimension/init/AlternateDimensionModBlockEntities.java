@@ -1,9 +1,8 @@
 /*
- *    MCreator note: This file will be REGENERATED on each build.
- */
+*    MCreator note: This file will be REGENERATED on each build.
+*/
 package com.lordkittycat.alternate_dimension.init;
 
-import com.github.lordzintick.world.block.SubworldPortalBlock;
 import net.neoforged.neoforge.transfer.item.WorldlyContainerWrapper;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -20,7 +19,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import com.lordkittycat.alternate_dimension.block.entity.*;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
 
-import java.util.function.Supplier;
+import com.github.lordzintick.world.SubworldPortalBlockEntity;
 
 @EventBusSubscriber
 public class AlternateDimensionModBlockEntities {
@@ -51,9 +50,11 @@ public class AlternateDimensionModBlockEntities {
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ShroomyBoxBlockEntity>> SHROOMY_BOX = register("shroomy_box", AlternateDimensionModBlocks.SHROOMY_BOX, ShroomyBoxBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ExtractorBlockEntity>> EXTRACTOR = register("extractor", AlternateDimensionModBlocks.EXTRACTOR, ExtractorBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FungalProcessorBlockEntity>> FUNGAL_PROCESSOR = register("fungal_processor", AlternateDimensionModBlocks.FUNGAL_PROCESSOR, FungalProcessorBlockEntity::new);
-
+	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<RiftGeneratorBlockEntity>> RIFT_GENERATOR = register("rift_generator", AlternateDimensionModBlocks.RIFT_GENERATOR, RiftGeneratorBlockEntity::new);
+	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<RhyoliteFurnaceBlockEntity>> RHYOLITE_FURNACE = register("rhyolite_furnace", AlternateDimensionModBlocks.RHYOLITE_FURNACE, RhyoliteFurnaceBlockEntity::new);
 	// Start of user code block custom block entities
-	public static final Supplier<BlockEntityType<SubworldPortalBlock.SubworldPortalBlockEntity>> SUBWORLD_PORTAL = register("subworld_portal", AlternateDimensionModBlocks.SUBWORLD_PORTAL, SubworldPortalBlock.SubworldPortalBlockEntity::new);
+	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SubworldPortalBlockEntity>> SUBWORLD_PORTAL = register("subworld_portal", AlternateDimensionModBlocks.SUBWORLD_PORTAL, SubworldPortalBlockEntity::new);
+
 	// End of user code block custom block entities
 	private static <T extends BlockEntity> DeferredHolder<BlockEntityType<?>, BlockEntityType<T>> register(String registryname, DeferredHolder<Block, Block> block, BlockEntityType.BlockEntitySupplier<T> supplier) {
 		return REGISTRY.register(registryname, () -> new BlockEntityType(supplier, block.get()));
@@ -92,5 +93,7 @@ public class AlternateDimensionModBlockEntities {
 		event.registerBlockEntity(Capabilities.Item.BLOCK, SHROOMY_BOX.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, EXTRACTOR.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, FUNGAL_PROCESSOR.get(), WorldlyContainerWrapper::new);
+		event.registerBlockEntity(Capabilities.Item.BLOCK, RIFT_GENERATOR.get(), WorldlyContainerWrapper::new);
+		event.registerBlockEntity(Capabilities.Item.BLOCK, RHYOLITE_FURNACE.get(), WorldlyContainerWrapper::new);
 	}
 }

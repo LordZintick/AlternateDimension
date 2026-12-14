@@ -7,10 +7,10 @@
     "aaa"
   ],
   "key": {
-    "a": "minecraft:cobblestone"
+    "a": "alternate_dimension:cobbolite"
   },
   "result": {
     "id": "alternate_dimension:compressed_cobblestone",
-    "count": 1
+    "count": 9
   }
 }

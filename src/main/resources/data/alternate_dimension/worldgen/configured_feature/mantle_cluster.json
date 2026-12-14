@@ -2,7 +2,7 @@
   "type": "minecraft:netherrack_replace_blobs",
   "config": {
     "target": {
-      "Name": "alternate_dimension:rich_dirt"
+      "Name": "alternate_dimension:rhyolite"
     },
     "state": {
       "Name": "alternate_dimension:pyre_mantle"

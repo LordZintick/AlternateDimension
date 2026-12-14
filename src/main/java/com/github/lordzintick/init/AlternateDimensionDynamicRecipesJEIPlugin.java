@@ -5,6 +5,9 @@ import com.github.lordzintick.modular.parts.GearMaterial;
 import com.github.lordzintick.modular.parts.GearPartType;
 import com.github.lordzintick.modular.parts.GearPartsComponent;
 import com.github.lordzintick.modular.repair_kit.RepairKitDataComponent;
+import com.github.lordzintick.util.CraftingPattern;
+import com.github.lordzintick.world.WorldModifier;
+import com.github.lordzintick.world.WorldModifierPreset;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
 import com.lordkittycat.alternate_dimension.init.AlternateDimensionModItems;
 import com.lordkittycat.alternate_dimension.init.AlternateDimensionModJeiPlugin;
@@ -187,6 +190,27 @@ public class AlternateDimensionDynamicRecipesJEIPlugin implements IModPlugin {
                 }
             });
         }
+
+        AlternateDimensionModRegistries.WORLD_MODIFIER_PRESETS.listElements()
+                .forEach(ref -> {
+                    Identifier presetKey = ref.key().identifier();
+                    WorldModifierPreset preset = ref.value();
+                    CraftingPattern pattern = preset.pattern().get();
+
+                    Map<Character, Ingredient> charKey = new LinkedHashMap<>();
+                    pattern.key().forEach((key, value) -> charKey.put(key.charAt(0), value));
+
+                    ShapedRecipePattern recipePattern = ShapedRecipePattern.of(charKey, pattern.pattern());
+                    ShapedRecipe recipe = new ShapedRecipe(
+                            new Recipe.CommonInfo(true),
+                            new CraftingRecipe.CraftingBookInfo(CraftingBookCategory.MISC, "rift_fragment"),
+                            recipePattern, ItemStackTemplate.fromNonEmptyStack(preset.getFragment()));
+
+                    ResourceKey<Recipe<?>> key = ResourceKey.create(Registries.RECIPE,
+                            Identifier.fromNamespaceAndPath(AlternateDimensionMod.MODID, "jei_rift_fragment_" + presetKey.getPath()));
+
+                    jeiCraftingRecipes.add(new RecipeHolder<>(key, recipe));
+                });
 
         registration.addRecipes(RecipeTypes.CRAFTING, jeiCraftingRecipes);
 

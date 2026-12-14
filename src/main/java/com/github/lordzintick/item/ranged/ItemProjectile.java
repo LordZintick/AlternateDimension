@@ -1,6 +1,6 @@
 package com.github.lordzintick.item.ranged;
 
-import com.github.lordzintick.init.AlternateDimensionModEntities;
+import com.github.lordzintick.init.AlternateDimensionCustomEntities;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
@@ -25,7 +25,7 @@ public class ItemProjectile extends ThrowableItemProjectile {
     }
 
     public ItemProjectile(LivingEntity owner, Level level, ItemStack itemStack) {
-        super(AlternateDimensionModEntities.ITEM_PROJ.get(), owner, level, itemStack);
+        super(AlternateDimensionCustomEntities.ITEM_PROJ.get(), owner, level, itemStack);
     }
 
     @Override

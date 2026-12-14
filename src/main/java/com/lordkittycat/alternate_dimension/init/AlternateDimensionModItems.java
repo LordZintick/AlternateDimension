@@ -657,6 +657,13 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> FLORAL_BLEND;
 	public static final DeferredItem<Item> EQUATIONITE_SPAWN_EGG;
 	public static final DeferredItem<Item> OMICRON;
+	public static final DeferredItem<Item> RIFT_FRAGMENT;
+	public static final DeferredItem<Item> RIFT_GENERATOR;
+	public static final DeferredItem<Item> SUBWORLD_LINK;
+	public static final DeferredItem<Item> DIMENSIONAL_SHARD;
+	public static final DeferredItem<Item> RHYOLITE;
+	public static final DeferredItem<Item> COBBOLITE;
+	public static final DeferredItem<Item> RHYOLITE_FURNACE;
 	static {
 		TITANIUM_INGOT = register("titanium_ingot", TitaniumIngotItem::new);
 		TITANIUM_BLOCK = block(AlternateDimensionModBlocks.TITANIUM_BLOCK);
@@ -1284,6 +1291,13 @@ public class AlternateDimensionModItems {
 		FLORAL_BLEND = register("floral_blend", FloralBlendItem::new);
 		EQUATIONITE_SPAWN_EGG = register("equationite_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(AlternateDimensionModEntities.EQUATIONITE.get())));
 		OMICRON = register("omicron", OmicronItem::new);
+		RIFT_FRAGMENT = register("rift_fragment", RiftFragmentItem::new);
+		RIFT_GENERATOR = block(AlternateDimensionModBlocks.RIFT_GENERATOR);
+		SUBWORLD_LINK = register("subworld_link", SubworldLinkItem::new);
+		DIMENSIONAL_SHARD = register("dimensional_shard", DimensionalShardItem::new);
+		RHYOLITE = block(AlternateDimensionModBlocks.RHYOLITE);
+		COBBOLITE = block(AlternateDimensionModBlocks.COBBOLITE);
+		RHYOLITE_FURNACE = block(AlternateDimensionModBlocks.RHYOLITE_FURNACE);
 	}
 	// Start of user code block custom items
 	public static final DeferredItem<ModularItem> MODULAR_ITEM = register("modular_item", ModularItem::new);

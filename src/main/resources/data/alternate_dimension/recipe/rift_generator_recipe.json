@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "rift_generator",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "ddd"
+  ],
+  "key": {
+    "a": "alternate_dimension:darksteel_ingot",
+    "b": "alternate_dimension:jade",
+    "c": "alternate_dimension:machine_casing",
+    "d": "alternate_dimension:dimensional_shard"
+  },
+  "result": {
+    "id": "alternate_dimension:rift_generator",
+    "count": 1
+  }
+}

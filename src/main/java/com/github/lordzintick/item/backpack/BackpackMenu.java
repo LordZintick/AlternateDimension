@@ -1,10 +1,9 @@
 package com.github.lordzintick.item.backpack;
 
 import com.github.lordzintick.init.AlternateDimensionModComponents;
-import com.github.lordzintick.init.AlternateDimensionModMenus;
+import com.github.lordzintick.init.AlternateDimensionCustomMenus;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.network.chat.Component;
 import net.minecraft.util.Mth;
 import net.minecraft.world.Container;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -25,7 +24,7 @@ public class BackpackMenu extends AbstractContainerMenu {
     }
 
     public BackpackMenu(int containerId, Inventory playerInv, int slotCount) {
-        super(AlternateDimensionModMenus.BACKPACK.get(), containerId);
+        super(AlternateDimensionCustomMenus.BACKPACK.get(), containerId);
         this.slotCount = slotCount;
         this.rows = Mth.clamp(Mth.ceil(slotCount / 9.0), 1, 6);
 
