@@ -7,7 +7,6 @@ import com.github.lordzintick.modular.blueprint.BlueprintPartRecipe;
 import com.github.lordzintick.modular.repair_kit.RepairKitEmptyRecipe;
 import com.github.lordzintick.modular.repair_kit.RepairKitFillRecipe;
 import com.github.lordzintick.modular.repair_kit.RepairKitToolRepairRecipe;
-import com.github.lordzintick.world.RiftFragmentCreationRecipe;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.crafting.RecipeSerializer;
@@ -59,12 +58,6 @@ public class AlternateDimensionModRecipeSerializers {
             RECIPE_SERIALIZERS.register("jetpack_refuel", () -> new RecipeSerializer<>(
                     JetpackRefuelRecipe.MAP_CODEC,
                     JetpackRefuelRecipe.STREAM_CODEC
-            ));
-
-    public static final Supplier<RecipeSerializer<RiftFragmentCreationRecipe>> RIFT_FRAGMENT_CREATION =
-            RECIPE_SERIALIZERS.register("rift_fragment_creation", () -> new RecipeSerializer<>(
-                    RiftFragmentCreationRecipe.MAP_CODEC,
-                    RiftFragmentCreationRecipe.STREAM_CODEC
             ));
 
     public static void register(IEventBus bus) {

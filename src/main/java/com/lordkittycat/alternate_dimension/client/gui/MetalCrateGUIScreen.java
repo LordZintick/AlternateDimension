@@ -23,8 +23,8 @@ public class MetalCrateGUIScreen extends AbstractContainerScreen<MetalCrateGUIMe
 	private boolean menuStateUpdateActive = false;
 	private static final Identifier BACKGROUND = Identifier.parse("alternate_dimension:textures/screens/metal_crate_gui.png");
 
-	public MetalCrateGUIScreen(MetalCrateGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 200, 230);
+	public MetalCrateGUIScreen(MetalCrateGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 200, 230);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

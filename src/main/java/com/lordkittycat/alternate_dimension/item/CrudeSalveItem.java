@@ -46,8 +46,9 @@ public class CrudeSalveItem extends Item {
 
 	@Override
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
+		ItemStack usedItemstack = itemstack.copy();
 		ItemStack retval = super.finishUsingItem(itemstack, world, entity);
-		ApplyCrudeSalveEffectsProcedure.execute(world, entity.getX(), entity.getY(), entity.getZ(), entity, itemstack);
+		ApplyCrudeSalveEffectsProcedure.execute(world, entity.getX(), entity.getY(), entity.getZ(), entity, usedItemstack);
 		return retval;
 	}
 

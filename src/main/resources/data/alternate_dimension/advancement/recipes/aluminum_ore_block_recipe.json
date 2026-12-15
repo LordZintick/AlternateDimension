@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:aluminum_ore_block_recipe"
+        "recipes": "alternate_dimension:aluminum_ore_block_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

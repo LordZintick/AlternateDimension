@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -45,7 +45,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 121,
+          "x": 133,
           "y": 66,
           "locked": false
         }
@@ -68,7 +68,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 121,
+          "x": 133,
           "y": 84,
           "locked": false
         }
@@ -91,7 +91,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 139,
+          "x": 151,
           "y": 66,
           "locked": false
         }
@@ -114,7 +114,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 139,
+          "x": 151,
           "y": 84,
           "locked": false
         }
@@ -137,7 +137,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 157,
+          "x": 169,
           "y": 66,
           "locked": false
         }
@@ -160,7 +160,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 157,
+          "x": 169,
           "y": 84,
           "locked": false
         }
@@ -183,7 +183,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 175,
+          "x": 187,
           "y": 66,
           "locked": false
         }
@@ -206,7 +206,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 175,
+          "x": 187,
           "y": 84,
           "locked": false
         }
@@ -229,7 +229,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 193,
+          "x": 205,
           "y": 66,
           "locked": false
         }
@@ -252,7 +252,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 193,
+          "x": 205,
           "y": 84,
           "locked": false
         }
@@ -275,7 +275,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 211,
+          "x": 223,
           "y": 66,
           "locked": false
         }
@@ -298,45 +298,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 211,
-          "y": 84,
-          "locked": false
-        }
-      },
-      {
-        "type": "inputslot",
-        "data": {
-          "inputLimit": {
-            "value": "CUSTOM:OmegaEssence"
-          },
-          "disablePlacement": {
-            "fixedValue": false
-          },
-          "id": 12,
-          "disablePickup": {
-            "fixedValue": false
-          },
-          "dropItemsWhenNotBound": true,
-          "x": 289,
-          "y": 66,
-          "locked": false
-        }
-      },
-      {
-        "type": "inputslot",
-        "data": {
-          "inputLimit": {
-            "value": "CUSTOM:OmegaEssence"
-          },
-          "disablePlacement": {
-            "fixedValue": false
-          },
-          "id": 13,
-          "disablePickup": {
-            "fixedValue": false
-          },
-          "dropItemsWhenNotBound": true,
-          "x": 289,
+          "x": 223,
           "y": 84,
           "locked": false
         }
@@ -359,7 +321,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 229,
+          "x": 241,
           "y": 66,
           "locked": false
         }
@@ -382,7 +344,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 229,
+          "x": 241,
           "y": 84,
           "locked": false
         }
@@ -405,7 +367,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 247,
+          "x": 259,
           "y": 66,
           "locked": false
         }
@@ -428,7 +390,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 247,
+          "x": 259,
           "y": 84,
           "locked": false
         }
@@ -451,7 +413,7 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 265,
+          "x": 277,
           "y": 66,
           "locked": false
         }
@@ -474,17 +436,17 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 265,
+          "x": 277,
           "y": 84,
           "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 34,
-      "sy": 34,
-      "ox": 1,
-      "oy": 1,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

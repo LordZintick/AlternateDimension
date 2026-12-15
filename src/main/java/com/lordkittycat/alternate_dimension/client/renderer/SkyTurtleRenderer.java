@@ -35,7 +35,7 @@ public class SkyTurtleRenderer extends MobRenderer<SkyTurtleEntity, LivingEntity
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		SkyTurtleEntity entity = (SkyTurtleEntity) state.getRenderData(ENTITY_KEY);
+		SkyTurtleEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "cloud_turtle")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

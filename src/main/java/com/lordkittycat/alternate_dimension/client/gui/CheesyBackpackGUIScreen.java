@@ -22,8 +22,8 @@ public class CheesyBackpackGUIScreen extends AbstractContainerScreen<CheesyBackp
 	private boolean menuStateUpdateActive = false;
 	private static final Identifier BACKGROUND = Identifier.parse("alternate_dimension:textures/screens/cheesy_backpack_gui.png");
 
-	public CheesyBackpackGUIScreen(CheesyBackpackGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 176, 150);
+	public CheesyBackpackGUIScreen(CheesyBackpackGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 176, 150);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

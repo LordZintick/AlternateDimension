@@ -6,7 +6,6 @@ import com.github.lordzintick.modular.parts.GearPartsComponent;
 import com.lordkittycat.alternate_dimension.init.AlternateDimensionModItems;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
-import net.minecraft.advancements.criterion.ItemPredicate;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.EquipmentSlotGroup;

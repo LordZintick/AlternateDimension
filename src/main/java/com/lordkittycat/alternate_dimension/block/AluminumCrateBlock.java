@@ -24,9 +24,10 @@ import net.minecraft.core.BlockPos;
 import io.netty.buffer.Unpooled;
 
 import com.lordkittycat.alternate_dimension.world.inventory.MetalCrateGUIMenu;
+import com.lordkittycat.alternate_dimension.init.AlternateDimensionModMenus;
 import com.lordkittycat.alternate_dimension.block.entity.AluminumCrateBlockEntity;
 
-public class AluminumCrateBlock extends Block implements EntityBlock {
+public class AluminumCrateBlock extends Block implements EntityBlock, AlternateDimensionModMenus.BoundBlock {
 	public AluminumCrateBlock(BlockBehaviour.Properties properties) {
 		super(properties.sound(SoundType.METAL).strength(3f, 4f).requiresCorrectToolForDrops());
 	}
@@ -54,6 +55,11 @@ public class AluminumCrateBlock extends Block implements EntityBlock {
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return MetalCrateGUIMenu.class;
 	}
 
 	@Override

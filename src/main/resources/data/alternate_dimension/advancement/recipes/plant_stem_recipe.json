@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:plant_stem_recipe"
+        "recipes": "alternate_dimension:plant_stem_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

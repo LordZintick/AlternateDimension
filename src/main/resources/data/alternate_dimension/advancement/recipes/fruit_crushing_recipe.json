@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:fruit_crushing_recipe"
+        "recipes": "alternate_dimension:fruit_crushing_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

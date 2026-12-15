@@ -42,7 +42,7 @@ public class ArminioniteRenderer extends MobRenderer<ArminioniteEntity, LivingEn
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		ArminioniteEntity entity = (ArminioniteEntity) state.getRenderData(ENTITY_KEY);
+		ArminioniteEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "arminionite")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

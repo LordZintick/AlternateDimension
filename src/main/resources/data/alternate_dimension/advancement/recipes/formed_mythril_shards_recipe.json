@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:formed_mythril_shards_recipe"
+        "recipes": "alternate_dimension:formed_mythril_shards_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

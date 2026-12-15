@@ -83,8 +83,8 @@ public class ModularAssemblyRecipe extends CustomRecipe {
 
         boolean resultHasBackpack = assembly.combinedParts().keySet().stream()
                 .anyMatch(holder -> {
-                    Optional<BackpackInventoryComponent> patch = holder.value().components().getPatch(AlternateDimensionModComponents.BACKPACK_INVENTORY.get());
-                    return patch != null && patch.isPresent();
+                    BackpackInventoryComponent patch = holder.value().components().getPatch(AlternateDimensionModComponents.BACKPACK_INVENTORY.get());
+                    return patch != null;
                 });
 
         BackpackInventoryComponent existingBackpack = assembly.existingTool() != null

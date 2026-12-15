@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:salt_block_from_salt"
+        "recipes": "alternate_dimension:salt_block_from_salt"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

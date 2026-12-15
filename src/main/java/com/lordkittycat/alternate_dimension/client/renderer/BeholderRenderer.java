@@ -40,7 +40,7 @@ public class BeholderRenderer extends MobRenderer<BeholderEntity, LivingEntityRe
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		BeholderEntity entity = (BeholderEntity) state.getRenderData(ENTITY_KEY);
+		BeholderEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "beholder")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:greenwood_door_recipe"
+        "recipes": "alternate_dimension:greenwood_door_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

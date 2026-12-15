@@ -36,11 +36,6 @@ public class VeridiumFurnaceBlock extends CustomFurnaceBlock {
 	}
 
 	@Override
-	protected MapCodec<? extends BaseEntityBlock> codec() {
-		return simpleCodec(VeridiumFurnaceBlock::new);
-	}
-
-	@Override
 	public int getSmeltSpeed() {
 		return 1;
 	}

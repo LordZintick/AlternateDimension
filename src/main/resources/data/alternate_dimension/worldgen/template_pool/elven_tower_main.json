@@ -1,5 +1,4 @@
 {
-  "name": "alternate_dimension:elven_tower_main",
   "fallback": "alternate_dimension:elven_tower_top",
   "elements": [
     {

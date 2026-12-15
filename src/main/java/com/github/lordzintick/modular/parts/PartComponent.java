@@ -5,8 +5,8 @@ import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderSet;
-import net.minecraft.core.RegistryCodecs;
 import net.minecraft.core.component.DataComponentPatch;
+import net.minecraft.core.registries.codec.RegistryCodecs;
 
 import java.util.List;
 import java.util.Optional;
@@ -20,7 +20,7 @@ public record PartComponent(
 ) {
     public static final Codec<PartComponent> CODEC = RecordCodecBuilder.create(instance -> instance.group(
             Codec.STRING.fieldOf("name").forGetter(PartComponent::name),
-            RegistryCodecs.homogeneousList(AlternateDimensionModRegistries.PART_TYPE_KEY).optionalFieldOf("part_types").forGetter(PartComponent::partTypes),
+            RegistryCodecs.holderSet(AlternateDimensionModRegistries.PART_TYPE_KEY).optionalFieldOf("part_types").forGetter(PartComponent::partTypes),
             Codec.STRING.listOf().optionalFieldOf("trait_descriptions", List.of()).forGetter(PartComponent::traitDescriptions),
             DataComponentPatch.CODEC.fieldOf("components").forGetter(PartComponent::dataComponentPatch)
     ).apply(instance, PartComponent::new));

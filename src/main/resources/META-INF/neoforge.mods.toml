@@ -4,10 +4,10 @@ license="Creative Commons Attribution Share Alike 4.0"
 
 [[mods]]
 modId="alternate_dimension"
-version="2.1.4"
+version="2.1.6"
 displayName="AlternateDimension"
 displayURL="https://modrinth.com/project/alternate-dimension"
-logoFile="logo.png"
+bannerFile="alternate_dimension:textures/alternate_dimension_square.png"
 credits="Music consists of Prelude in F# Minor by Kristol, Exploration Theme and Snow Theme by Cleyton Kauffman, and The Arplands by me, textures and models are either custom-made or modified vanilla textures and models."
 authors="LordZintick"
 description="Adventure through a fantastical new world filled with new items to find, structures and biomes to explore, enemies to fight, tools to craft, challenges to conquer, and bosses to defeat!"
@@ -15,8 +15,6 @@ description="Adventure through a fantastical new world filled with new items to 
 # Start of user code block mod configuration
 # End of user code block mod configuration
 
-[[mixins]]
-config = "alternate_dimension.mixins.json"
 
 # Start of user code block custom mixins
 # End of user code block custom mixins
@@ -24,14 +22,14 @@ config = "alternate_dimension.mixins.json"
 [[dependencies.alternate_dimension]]
 modId="neoforge"
 type="required"
-versionRange="[26.1.2.95,)"
+versionRange="[26.3.0.99,)"
 ordering="AFTER"
 side="BOTH"
 
 [[dependencies.alternate_dimension]]
 modId="minecraft"
 type="required"
-versionRange="[26.1.2]"
+versionRange="[26.3]"
 ordering="AFTER"
 side="BOTH"
 
@@ -51,10 +49,4 @@ side="BOTH"
 
 
 # Start of user code block dependencies configuration
-[[dependencies.alternate_dimension]]
-modId = "infiniverse"
-type = "required"
-versionRange = "[26.1.0.0,26.2)"
-ordering = "AFTER"
-side = "BOTH"
 # End of user code block dependencies configuration

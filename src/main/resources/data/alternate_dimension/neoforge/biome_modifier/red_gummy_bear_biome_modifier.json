@@ -4,7 +4,10 @@
   "spawners": {
     "type": "alternate_dimension:red_gummy_bear",
     "weight": 10,
-    "minCount": 1,
-    "maxCount": 2
+    "count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    }
   }
 }

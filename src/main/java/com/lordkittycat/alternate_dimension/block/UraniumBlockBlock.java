@@ -12,7 +12,7 @@ import com.lordkittycat.alternate_dimension.procedures.BurnEntityProcedure;
 
 public class UraniumBlockBlock extends Block {
 	public UraniumBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.METAL).strength(4f, 10f).lightLevel(blockstate -> 10).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true));
+		super(properties.sound(SoundType.METAL).strength(4f, 10f).lightLevel(blockstate -> 10).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true));
 	}
 
 	@Override

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:candied_glass_recipe"
+        "recipes": "alternate_dimension:candied_glass_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

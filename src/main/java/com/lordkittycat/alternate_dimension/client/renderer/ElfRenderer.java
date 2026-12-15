@@ -35,7 +35,7 @@ public class ElfRenderer extends MobRenderer<ElfEntity, LivingEntityRenderState,
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		ElfEntity entity = (ElfEntity) state.getRenderData(ENTITY_KEY);
+		ElfEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "elf")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

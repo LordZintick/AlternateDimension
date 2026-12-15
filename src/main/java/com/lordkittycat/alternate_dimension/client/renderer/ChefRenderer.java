@@ -33,7 +33,7 @@ public class ChefRenderer extends MobRenderer<ChefEntity, LivingEntityRenderStat
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		ChefEntity entity = (ChefEntity) state.getRenderData(ENTITY_KEY);
+		ChefEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "chef_texture")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

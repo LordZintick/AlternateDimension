@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:raw_uranium_smelting"
+        "recipes": "alternate_dimension:raw_uranium_smelting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

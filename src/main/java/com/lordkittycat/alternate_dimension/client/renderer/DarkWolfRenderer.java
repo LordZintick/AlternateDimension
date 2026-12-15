@@ -31,12 +31,12 @@ public class DarkWolfRenderer extends MobRenderer<DarkWolfEntity, LivingEntityRe
 		this.addLayer(new RenderLayer<>(this) {
 			final Identifier LAYER_TEXTURE = Identifier.parse("alternate_dimension:textures/entities/dark_wolf_texture.png");
 			final RenderType RENDER_TYPE = RenderTypes.eyes(LAYER_TEXTURE);
+			final EntityModel LAYER_MODEL = new Modelwolf(Minecraft.getInstance().getEntityModels().bakeLayer(Modelwolf.LAYER_LOCATION));
 
 			@Override
 			public void submit(PoseStack poseStack, SubmitNodeCollector submitNodeCollector, int light, LivingEntityRenderState state, float headYaw, float headPitch) {
-				EntityModel model = new Modelwolf(Minecraft.getInstance().getEntityModels().bakeLayer(Modelwolf.LAYER_LOCATION));
-				model.setupAnim(state);
-				submitNodeCollector.submitModel(model, state, poseStack, RENDER_TYPE, light, OverlayTexture.NO_OVERLAY, state.outlineColor, null);
+				LAYER_MODEL.setupAnim(state);
+				submitNodeCollector.submitModel(LAYER_MODEL, state, poseStack, RENDER_TYPE, light, OverlayTexture.NO_OVERLAY, state.outlineColor);
 			}
 		});
 	}
@@ -53,7 +53,7 @@ public class DarkWolfRenderer extends MobRenderer<DarkWolfEntity, LivingEntityRe
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		DarkWolfEntity entity = (DarkWolfEntity) state.getRenderData(ENTITY_KEY);
+		DarkWolfEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "dark_wolf_glowing_texture")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

@@ -1,5 +1,5 @@
 {
-  "name_key": "material.alternate_dimension.green_mushroom",
+  "name_key": "item.alternate_dimension.green_mushroom",
   "color": 39219,
   "durability_multiplier": 0.7,
   "power_factor": 1.1,
@@ -7,7 +7,7 @@
   "name_affix": {
     "position": "prefix",
     "priority": 30,
-    "translation_key": "material.alternate_dimension.green_mushroom",
+    "translation_key": "item.alternate_dimension.green_mushroom",
     "tint_with_material": true
   },
   "overlays": [

@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_attached_hanging_sign_rot_0",
+  "textures": {
+    "all": "alternate_dimension:block/signs/hanging/scorched_hanging_sign",
+    "particle": "alternate_dimension:block/scorched_planks"
+  }
+}

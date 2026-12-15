@@ -16,7 +16,11 @@ import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.RecipeMap;
 import net.minecraft.core.registries.BuiltInRegistries;
 
-import com.lordkittycat.alternate_dimension.jei_recipes.*;
+import com.lordkittycat.alternate_dimension.jei_recipes.PhotolithographicMicrofabricatorRecipeTypeRecipe;
+import com.lordkittycat.alternate_dimension.jei_recipes.ManaMystifierRecipeTypeRecipe;
+import com.lordkittycat.alternate_dimension.jei_recipes.FuserRecipeTypeRecipe;
+import com.lordkittycat.alternate_dimension.jei_recipes.FungalProcessorRecipeTypeRecipe;
+import com.lordkittycat.alternate_dimension.jei_recipes.CompressorRecipeTypeRecipe;
 
 @EventBusSubscriber
 public class AlternateDimensionModRecipeTypes {
@@ -30,8 +34,6 @@ public class AlternateDimensionModRecipeTypes {
 		event.enqueueWork(() -> {
 			RECIPE_TYPES.register(bus);
 			SERIALIZERS.register(bus);
-			RECIPE_TYPES.register("elemental_infuser_recipe_type", () -> ElementalInfuserRecipeTypeRecipe.Type.INSTANCE);
-			SERIALIZERS.register("elemental_infuser_recipe_type", () -> ElementalInfuserRecipeTypeRecipe.SERIALIZER);
 			RECIPE_TYPES.register("fuser_recipe_type", () -> FuserRecipeTypeRecipe.Type.INSTANCE);
 			SERIALIZERS.register("fuser_recipe_type", () -> FuserRecipeTypeRecipe.SERIALIZER);
 			RECIPE_TYPES.register("photolithographic_microfabricator_recipe_type", () -> PhotolithographicMicrofabricatorRecipeTypeRecipe.Type.INSTANCE);
@@ -47,7 +49,6 @@ public class AlternateDimensionModRecipeTypes {
 
 	@SubscribeEvent
 	public static void syncRecipes(OnDatapackSyncEvent event) {
-		event.sendRecipes(ElementalInfuserRecipeTypeRecipe.Type.INSTANCE);
 		event.sendRecipes(FuserRecipeTypeRecipe.Type.INSTANCE);
 		event.sendRecipes(PhotolithographicMicrofabricatorRecipeTypeRecipe.Type.INSTANCE);
 		event.sendRecipes(CompressorRecipeTypeRecipe.Type.INSTANCE);

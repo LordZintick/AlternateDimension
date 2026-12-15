@@ -39,7 +39,7 @@ public class GingerbreadWarriorRenderer extends MobRenderer<GingerbreadWarriorEn
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		GingerbreadWarriorEntity entity = (GingerbreadWarriorEntity) state.getRenderData(ENTITY_KEY);
+		GingerbreadWarriorEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "gingerbread_warrior_texture_new")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

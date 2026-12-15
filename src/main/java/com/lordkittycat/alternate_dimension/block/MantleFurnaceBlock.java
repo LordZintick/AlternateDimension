@@ -37,11 +37,6 @@ public class MantleFurnaceBlock extends CustomFurnaceBlock {
 	}
 
 	@Override
-	protected MapCodec<? extends BaseEntityBlock> codec() {
-		return simpleCodec(MantleFurnaceBlock::new);
-	}
-
-	@Override
 	public int getSmeltSpeed() {
 		return 1;
 	}

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:candyfloss_chest_boat_recipe"
+        "recipes": "alternate_dimension:candyfloss_chest_boat_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

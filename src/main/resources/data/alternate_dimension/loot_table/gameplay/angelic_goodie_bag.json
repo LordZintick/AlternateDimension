@@ -8,10 +8,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:hallowed_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 4,
                 "max": 9
               }
@@ -22,6 +23,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 2,
         "max": 5
       },
@@ -30,10 +32,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:storm_essence",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 5
               }
@@ -44,9 +47,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:bottled_sunlight",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -55,10 +58,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:light_essence",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }

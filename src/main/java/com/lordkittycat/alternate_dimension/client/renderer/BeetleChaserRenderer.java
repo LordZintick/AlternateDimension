@@ -36,7 +36,7 @@ public class BeetleChaserRenderer extends MobRenderer<BeetleChaserEntity, Living
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		BeetleChaserEntity entity = (BeetleChaserEntity) state.getRenderData(ENTITY_KEY);
+		BeetleChaserEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "beetle")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

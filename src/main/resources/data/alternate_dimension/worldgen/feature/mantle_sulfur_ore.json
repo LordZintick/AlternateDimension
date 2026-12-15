@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "size": 8,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "tag_match",
+        "tag": "alternate_dimension:ore_mantle_replaceables"
+      },
+      "state": "alternate_dimension:mantle_sulfur_ore"
+    }
+  ]
+}

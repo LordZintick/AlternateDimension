@@ -2,7 +2,6 @@ package com.github.lordzintick.init;
 
 import com.github.lordzintick.item.backpack.OpenBackpackPayload;
 import com.github.lordzintick.item.jetpack.JetpackTogglePayload;
-import com.github.lordzintick.world.RiftGeneratorActionPayload;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -17,6 +16,5 @@ public class RegistrationEvents {
 
         registrar.playToServer(JetpackTogglePayload.TYPE, JetpackTogglePayload.STREAM_CODEC, JetpackTogglePayload::handleServer);
         registrar.playToServer(OpenBackpackPayload.TYPE, OpenBackpackPayload.STREAM_CODEC, OpenBackpackPayload::handleServer);
-        registrar.playToServer(RiftGeneratorActionPayload.TYPE, RiftGeneratorActionPayload.STREAM_CODEC, RiftGeneratorActionPayload::handleServer);
     }
 }

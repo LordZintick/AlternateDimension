@@ -33,7 +33,7 @@ public class WaiterRenderer extends MobRenderer<WaiterEntity, LivingEntityRender
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		WaiterEntity entity = (WaiterEntity) state.getRenderData(ENTITY_KEY);
+		WaiterEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "waiter")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

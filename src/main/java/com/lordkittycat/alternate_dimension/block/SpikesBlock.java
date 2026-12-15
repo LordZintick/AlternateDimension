@@ -22,7 +22,7 @@ public class SpikesBlock extends Block {
 	private static final VoxelShape SHAPE = box(0, 0, 0, 16, 5, 16);
 
 	public SpikesBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOD).strength(3f, 0f).noCollision().pushReaction(PushReaction.PUSH_ONLY).isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.WOOD).strength(3f, 0f).noCollision().pushReaction(PushReaction.PUSH).isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override

@@ -29,13 +29,14 @@
       }
     },
     {
-      "type": "minecraft:random_offset",
-      "xz_spread": 0,
-      "y_spread": {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": {
         "type": "uniform",
         "min_inclusive": -7,
         "max_inclusive": 7
-      }
+      },
+      "z": 0
     },
     {
       "type": "minecraft:biome"

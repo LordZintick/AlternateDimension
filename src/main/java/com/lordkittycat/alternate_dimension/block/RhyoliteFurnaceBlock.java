@@ -33,11 +33,6 @@ public class RhyoliteFurnaceBlock extends CustomFurnaceBlock {
 	}
 
 	@Override
-	protected MapCodec<? extends BaseEntityBlock> codec() {
-		return simpleCodec(RhyoliteFurnaceBlock::new);
-	}
-
-	@Override
 	public int getSmeltSpeed() {
 		return 1;
 	}

@@ -7,9 +7,9 @@
         {
           "type": "minecraft:empty",
           "weight": 8,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -18,9 +18,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:mystic_sapling",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -29,9 +29,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:hallowed_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]

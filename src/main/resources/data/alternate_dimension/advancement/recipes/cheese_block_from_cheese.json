@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:cheese_block_from_cheese"
+        "recipes": "alternate_dimension:cheese_block_from_cheese"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

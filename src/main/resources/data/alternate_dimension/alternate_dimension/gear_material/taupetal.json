@@ -1,5 +1,5 @@
 {
-  "name_key": "material.alternate_dimension.taupetal",
+  "name_key": "item.alternate_dimension.taupetal",
   "color": 5614543,
   "durability_multiplier": 1.2,
   "power_factor": 1.0,
@@ -7,7 +7,7 @@
   "name_affix": {
     "position": "prefix",
     "priority": 30,
-    "translation_key": "material.alternate_dimension.taupetal",
+    "translation_key": "item.alternate_dimension.taupetal",
     "tint_with_material": true
   },
   "components": [

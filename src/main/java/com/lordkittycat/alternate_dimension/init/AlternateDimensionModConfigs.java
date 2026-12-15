@@ -19,7 +19,7 @@ public class AlternateDimensionModConfigs {
 		public static void register(FMLConstructModEvent event) {
 			event.enqueueWork(() -> {
 				ModContainer container = ModList.get().getModContainerById("alternate_dimension").get();
-				container.registerConfig(ModConfig.Type.COMMON, MainConfigConfiguration.SPEC, "Alternate Dimension Main Config.toml");
+				container.registerConfig(ModConfig.Type.LOCAL, MainConfigConfiguration.SPEC, "Alternate Dimension Main Config.toml");
 			});
 		}
 	}

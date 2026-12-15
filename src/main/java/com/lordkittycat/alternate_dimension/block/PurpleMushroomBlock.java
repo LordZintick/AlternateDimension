@@ -16,23 +16,13 @@ import net.minecraft.core.BlockPos;
 
 public class PurpleMushroomBlock extends FlowerBlock {
 	public PurpleMushroomBlock(BlockBehaviour.Properties properties) {
-		super(MobEffects.GLOWING, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.FUNGUS).instabreak().postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true).lightLevel(state -> 10).noCollision()
-				.offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY));
-	}
-
-	@Override
-	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 100;
+		super(MobEffects.GLOWING, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.FUNGUS).instabreak().postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true).lightLevel(state -> 10).noCollision()
+				.offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.POPPED));
 	}
 
 	@Override
 	public PathType getBlockPathType(BlockState state, BlockGetter world, BlockPos pos, Mob entity) {
 		return PathType.OPEN;
-	}
-
-	@Override
-	public int getFireSpreadSpeed(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 60;
 	}
 
 	private boolean canPlantTypeSurvive(BlockState state, LevelReader world, BlockPos pos) {

@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_sign_rot_1",
+  "textures": {
+    "all": "alternate_dimension:block/signs/brimwood_sign",
+    "particle": "alternate_dimension:block/brimwood_planks"
+  }
+}

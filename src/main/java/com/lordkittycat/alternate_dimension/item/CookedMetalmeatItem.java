@@ -26,6 +26,7 @@ public class CookedMetalmeatItem extends Item {
 
 	@Override
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
+		ItemStack usedItemstack = itemstack.copy();
 		ItemStack retval = super.finishUsingItem(itemstack, world, entity);
 		ApplyResistanceProcedure.execute(entity);
 		return retval;

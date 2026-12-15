@@ -15,7 +15,7 @@ import com.lordkittycat.alternate_dimension.procedures.SetHomePointProcedure;
 
 public class HomeBlockBlock extends Block {
 	public HomeBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOD).strength(3f, 36000000f).lightLevel(blockstate -> 15).postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true));
+		super(properties.sound(SoundType.WOOD).strength(3f, 36000000f).lightLevel(blockstate -> 15).postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true));
 	}
 
 	@Override

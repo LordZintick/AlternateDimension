@@ -1,28 +1,24 @@
 /*
-*    MCreator note: This file will be REGENERATED on each build.
-*/
+ *    MCreator note: This file will be REGENERATED on each build.
+ */
 package com.lordkittycat.alternate_dimension.init;
 
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent;
 import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
-import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.entity.BlockEntityTypes;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.client.renderer.Sheets;
 
 import java.util.function.Function;
 
 import com.lordkittycat.alternate_dimension.block.*;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
-
-import com.github.lordzintick.world.SubworldPortalBlock;
 
 @EventBusSubscriber
 public class AlternateDimensionModBlocks {
@@ -276,7 +272,6 @@ public class AlternateDimensionModBlocks {
 	public static final DeferredBlock<Block> RICH_FARMLAND;
 	public static final DeferredBlock<Block> BARLEY_PLANT;
 	public static final DeferredBlock<Block> UMBERFLOWER;
-	public static final DeferredBlock<Block> ELEMENTAL_INSCRIBER;
 	public static final DeferredBlock<Block> SCORCHED_BOX;
 	public static final DeferredBlock<Block> PINE_BOX;
 	public static final DeferredBlock<Block> REDWOOD_BOX;
@@ -421,7 +416,6 @@ public class AlternateDimensionModBlocks {
 	public static final DeferredBlock<Block> SHROOMY_BOX;
 	public static final DeferredBlock<Block> EXTRACTOR;
 	public static final DeferredBlock<Block> MUSHROOM_SOIL;
-	public static final DeferredBlock<Block> LIQUID_MYCELIUM;
 	public static final DeferredBlock<Block> PURPLE_MUSHROOM_BLOCK;
 	public static final DeferredBlock<Block> GREEN_MUSHROOM_BLOCK;
 	public static final DeferredBlock<Block> YELLOW_MUSHROOM_BLOCK;
@@ -432,7 +426,6 @@ public class AlternateDimensionModBlocks {
 	public static final DeferredBlock<Block> FUNGAL_PROCESSOR;
 	public static final DeferredBlock<Block> TAU_FLOWER;
 	public static final DeferredBlock<Block> MUGRASS;
-	public static final DeferredBlock<Block> RIFT_GENERATOR;
 	public static final DeferredBlock<Block> RHYOLITE;
 	public static final DeferredBlock<Block> COBBOLITE;
 	public static final DeferredBlock<Block> RHYOLITE_FURNACE;
@@ -686,7 +679,6 @@ public class AlternateDimensionModBlocks {
 		RICH_FARMLAND = register("rich_farmland", RichFarmlandBlock::new);
 		BARLEY_PLANT = register("barley_plant", BarleyPlantBlock::new);
 		UMBERFLOWER = register("umberflower", UmberflowerBlock::new);
-		ELEMENTAL_INSCRIBER = register("elemental_inscriber", ElementalInscriberBlock::new);
 		SCORCHED_BOX = register("scorched_box", ScorchedBoxBlock::new);
 		PINE_BOX = register("pine_box", PineBoxBlock::new);
 		REDWOOD_BOX = register("redwood_box", RedwoodBoxBlock::new);
@@ -831,7 +823,6 @@ public class AlternateDimensionModBlocks {
 		SHROOMY_BOX = register("shroomy_box", ShroomyBoxBlock::new);
 		EXTRACTOR = register("extractor", ExtractorBlock::new);
 		MUSHROOM_SOIL = register("mushroom_soil", MushroomSoilBlock::new);
-		LIQUID_MYCELIUM = register("liquid_mycelium", LiquidMyceliumBlock::new);
 		PURPLE_MUSHROOM_BLOCK = register("purple_mushroom_block", PurpleMushroomBlockBlock::new);
 		GREEN_MUSHROOM_BLOCK = register("green_mushroom_block", GreenMushroomBlockBlock::new);
 		YELLOW_MUSHROOM_BLOCK = register("yellow_mushroom_block", YellowMushroomBlockBlock::new);
@@ -842,14 +833,12 @@ public class AlternateDimensionModBlocks {
 		FUNGAL_PROCESSOR = register("fungal_processor", FungalProcessorBlock::new);
 		TAU_FLOWER = register("tau_flower", TauFlowerBlock::new);
 		MUGRASS = register("mugrass", MugrassBlock::new);
-		RIFT_GENERATOR = register("rift_generator", RiftGeneratorBlock::new);
 		RHYOLITE = register("rhyolite", RhyoliteBlock::new);
 		COBBOLITE = register("cobbolite", CobboliteBlock::new);
 		RHYOLITE_FURNACE = register("rhyolite_furnace", RhyoliteFurnaceBlock::new);
 	}
-	// Start of user code block custom blocks
-	public static final DeferredBlock<Block> SUBWORLD_PORTAL = register("subworld_portal", SubworldPortalBlock::new);
 
+	// Start of user code block custom blocks
 	// End of user code block custom blocks
 	private static <B extends Block> DeferredBlock<B> register(String name, Function<BlockBehaviour.Properties, ? extends B> supplier) {
 		return REGISTRY.registerBlock(name, supplier);
@@ -865,49 +854,27 @@ public class AlternateDimensionModBlocks {
 			RedwoodLeavesBlock.blockColorLoad(event);
 			TallWildBushBlock.blockColorLoad(event);
 		}
-
-		@SubscribeEvent
-		public static void clientSetup(FMLClientSetupEvent event) {
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.AZURE_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.AZURE_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.SCORCHED_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.SCORCHED_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.REDWOOD_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.REDWOOD_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.PINE_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.PINE_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.GREENWOOD_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.GREENWOOD_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.CANDYFLOSS_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.CANDYFLOSS_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.WILLOW_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.WILLOW_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.BRIMWOOD_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.BRIMWOOD_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.SOLAR_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(AlternateDimensionModWoodTypes.SOLAR_HANGING_SIGN_WOOD_TYPE);
-		}
 	}
 
 	@SubscribeEvent
 	public static void registerSigns(BlockEntityTypeAddBlocksEvent event) {
-		event.modify(BlockEntityType.SIGN, AZURE_SIGN.get(), AZURE_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, AZURE_HANGING_SIGN.get(), AZURE_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, SCORCHED_SIGN.get(), SCORCHED_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, SCORCHED_HANGING_SIGN.get(), SCORCHED_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, REDWOOD_SIGN.get(), REDWOOD_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, REDWOOD_HANGING_SIGN.get(), REDWOOD_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, PINE_SIGN.get(), PINE_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, PINE_HANGING_SIGN.get(), PINE_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, GREENWOOD_SIGN.get(), GREENWOOD_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, GREENWOOD_HANGING_SIGN.get(), GREENWOOD_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, CANDYFLOSS_SIGN.get(), CANDYFLOSS_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, CANDYFLOSS_HANGING_SIGN.get(), CANDYFLOSS_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, WILLOW_SIGN.get(), WILLOW_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, WILLOW_HANGING_SIGN.get(), WILLOW_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, BRIMWOOD_SIGN.get(), BRIMWOOD_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, BRIMWOOD_HANGING_SIGN.get(), BRIMWOOD_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, SOLAR_SIGN.get(), SOLAR_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, SOLAR_HANGING_SIGN.get(), SOLAR_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, AZURE_SIGN.get(), AZURE_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, AZURE_HANGING_SIGN.get(), AZURE_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, SCORCHED_SIGN.get(), SCORCHED_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, SCORCHED_HANGING_SIGN.get(), SCORCHED_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, REDWOOD_SIGN.get(), REDWOOD_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, REDWOOD_HANGING_SIGN.get(), REDWOOD_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, PINE_SIGN.get(), PINE_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, PINE_HANGING_SIGN.get(), PINE_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, GREENWOOD_SIGN.get(), GREENWOOD_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, GREENWOOD_HANGING_SIGN.get(), GREENWOOD_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, CANDYFLOSS_SIGN.get(), CANDYFLOSS_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, CANDYFLOSS_HANGING_SIGN.get(), CANDYFLOSS_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, WILLOW_SIGN.get(), WILLOW_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, WILLOW_HANGING_SIGN.get(), WILLOW_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, BRIMWOOD_SIGN.get(), BRIMWOOD_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, BRIMWOOD_HANGING_SIGN.get(), BRIMWOOD_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, SOLAR_SIGN.get(), SOLAR_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, SOLAR_HANGING_SIGN.get(), SOLAR_WALL_HANGING_SIGN.get());
 	}
 }

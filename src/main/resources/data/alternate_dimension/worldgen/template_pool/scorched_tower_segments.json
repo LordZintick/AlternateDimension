@@ -1,5 +1,4 @@
 {
-  "name": "alternate_dimension:scorched_tower_segments",
   "fallback": "alternate_dimension:scorched_tower_top",
   "elements": [
     {

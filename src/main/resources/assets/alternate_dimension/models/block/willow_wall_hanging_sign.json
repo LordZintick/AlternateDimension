@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_hanging_sign",
+  "textures": {
+    "all": "alternate_dimension:block/signs/hanging/willow_hanging_sign",
+    "particle": "alternate_dimension:block/willow_planks"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:disk",
+  "radius": 8,
+  "half_height": 1,
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": "minecraft:air"
+  },
+  "state_provider": {
+    "type": "minecraft:rule_based",
+    "fallback": {
+      "id": "alternate_dimension:cloud_block"
+    },
+    "rules": [
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air"
+        },
+        "then": {
+          "id": "alternate_dimension:cloud_block"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:not",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+          }
+        },
+        "then": {
+          "id": "minecraft:snow_block"
+        }
+      }
+    ]
+  }
+}

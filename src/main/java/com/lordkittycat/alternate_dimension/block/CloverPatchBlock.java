@@ -30,7 +30,7 @@ public class CloverPatchBlock extends Block {
 	private static final VoxelShape SHAPE = box(0, 0, 0, 16, 2, 16);
 
 	public CloverPatchBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.GRASS).instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.GRASS).instabreak().noOcclusion().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override

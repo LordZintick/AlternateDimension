@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:cookie_block_decompress"
+        "recipes": "alternate_dimension:cookie_block_decompress"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

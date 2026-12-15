@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:huge_red_mushroom",
+  "cap_provider": {
+    "id": "alternate_dimension:purple_mushroom_block"
+  },
+  "stem_provider": {
+    "id": "minecraft:mushroom_stem"
+  },
+  "can_place_on": {
+    "type": "minecraft:matching_block_tag",
+    "tag": "minecraft:huge_red_mushroom_can_place_on"
+  }
+}

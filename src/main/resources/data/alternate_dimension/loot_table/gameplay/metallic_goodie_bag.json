@@ -3,6 +3,7 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -11,10 +12,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:aluminum_nugget",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 9
               }
@@ -25,10 +27,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:titanium_nugget",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 5
               }
@@ -39,10 +42,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:mythril_shards",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -53,6 +57,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -61,9 +66,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:uranium_ingot",
           "weight": 4,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -72,9 +77,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:evilstone_gem",
           "weight": 4,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -83,9 +88,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:titanium_ingot",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -94,9 +99,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:aluminum_ingot",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -105,9 +110,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:phosphorium_ingot",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -116,9 +121,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:holystone_gem",
           "weight": 4,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -127,9 +132,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:pyrolite_chunk",
           "weight": 4,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -138,6 +143,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -146,9 +152,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:sapphire",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -157,9 +163,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:topaz",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -168,9 +174,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:ruby",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -179,9 +185,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:raw_quartz",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -190,9 +196,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:onyx",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -201,9 +207,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:kyanite_crystal",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -212,9 +218,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:jade",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -223,9 +229,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:tourmaline",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -234,6 +240,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -242,10 +249,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:phosphorus",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 5
               }
@@ -256,10 +264,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:sulfur",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 5
               }
@@ -270,10 +279,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:mana_crystal",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 5
               }

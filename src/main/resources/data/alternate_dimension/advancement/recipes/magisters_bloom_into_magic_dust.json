@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:magisters_bloom_into_magic_dust"
+        "recipes": "alternate_dimension:magisters_bloom_into_magic_dust"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

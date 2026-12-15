@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:evilstone_block_compacting"
+        "recipes": "alternate_dimension:evilstone_block_compacting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

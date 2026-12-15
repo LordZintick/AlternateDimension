@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:plasmolium_blasting"
+        "recipes": "alternate_dimension:plasmolium_blasting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

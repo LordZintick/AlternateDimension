@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.Block;
 
 public class EvilstoneBlockBlock extends Block {
 	public EvilstoneBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.METAL).strength(4f, 10f).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true));
+		super(properties.sound(SoundType.METAL).strength(4f, 10f).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true));
 	}
 }

@@ -37,11 +37,6 @@ public class ShaleFurnaceBlock extends CustomFurnaceBlock {
 	}
 
 	@Override
-	protected MapCodec<? extends BaseEntityBlock> codec() {
-		return simpleCodec(ShaleFurnaceBlock::new);
-	}
-
-	@Override
 	public int getSmeltSpeed() {
 		return 1;
 	}

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:math_essence_from_umberflower"
+        "recipes": "alternate_dimension:math_essence_from_umberflower"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

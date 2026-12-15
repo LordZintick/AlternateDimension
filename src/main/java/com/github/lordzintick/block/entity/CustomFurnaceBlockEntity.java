@@ -6,6 +6,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.NonNullList;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.server.level.ServerLevel;
@@ -17,36 +18,39 @@ import net.minecraft.world.entity.ExperienceOrb;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemInstance;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.component.CookingFuel;
 import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
-import net.minecraft.world.level.block.entity.FuelValues;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.storage.TagValueOutput;
 import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
+import net.minecraft.world.level.storage.loot.LootContext;
+import net.minecraft.world.level.storage.loot.LootParams;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ResolvableInt;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.common.CommonHooks;
+import net.neoforged.neoforge.common.loot.NeoForgeLootContextParams;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.Objects;
+import java.util.Optional;
 
 public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyContainer {
     private final RecipeManager.CachedCheck<SingleRecipeInput, SmeltingRecipe> quickCheck =
             RecipeManager.createCheck(RecipeType.SMELTING);
 
-    // 3 slots: 0 = Input, 1 = Fuel, 2 = Output
     private final NonNullList<ItemStack> items = NonNullList.withSize(3, ItemStack.EMPTY);
 
-    // Vanilla furnace tracking values
     public int litTime;
     int litDuration;
     int cookingProgress;
-    int cookingTotalTime = 200; // Default 10 seconds cooking time
+    int cookingTotalTime = 200;
 
-    // Connects internal data properties directly to the Vanilla Menu sync array
     public final ContainerData dataAccess = new ContainerData() {
         @Override
         public int get(int index) {
@@ -79,7 +83,6 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
         super(bet, pos, state);
     }
 
-    // --- Container Methods ---
     @Override
     public int getContainerSize() { return 3; }
 
@@ -118,12 +121,11 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
         return Container.stillValidBlockEntity(this, player);
     }
 
-    // --- Hopper & Automation Support (WorldlyContainer) ---
     @Override
     public int[] getSlotsForFace(Direction side) {
-        if (side == Direction.DOWN) return new int[]{2}; // Extract from bottom
-        if (side == Direction.UP) return new int[]{0};   // Insert to top
-        return new int[]{1};                             // Fuel from sides
+        if (side == Direction.DOWN) return new int[]{2};
+        if (side == Direction.UP) return new int[]{0};
+        return new int[]{1};
     }
 
     @Override
@@ -134,7 +136,7 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
     @Override
     public boolean canPlaceItem(int slot, ItemStack stack) {
         if (slot == 2) return false;
-        if (slot == 1 && level != null) return stack.getBurnTime(null, level.fuelValues()) > 0;
+        if (slot == 1 && level != null) return getBurnTime((ServerLevel) level, stack) > 0;
         return true;
     }
 
@@ -180,22 +182,18 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
         boolean wasLit = furnace.litTime > 0;
         boolean changed = false;
 
-        // 1. Tick down remaining burn time if the furnace is currently on fire
         if (furnace.litTime > 0) {
             furnace.litTime--;
         }
 
-        ItemStack inputStack = furnace.getItem(0); // Slot 0 = Input
-        ItemStack fuelStack = furnace.getItem(1);  // Slot 1 = Fuel
+        ItemStack inputStack = furnace.getItem(0);
+        ItemStack fuelStack = furnace.getItem(1);
 
-        // 2. Check if we have an item to cook and if it matches a valid smelting recipe
         boolean hasInput = !inputStack.isEmpty();
         boolean hasFuel = !fuelStack.isEmpty();
 
-        // Wrap our current input stack into a SingleRecipeInput container format for the 1.21.1 recipe engine
         SingleRecipeInput recipeInput = new SingleRecipeInput(inputStack);
 
-        // Query the recipe system for a valid result
         var optionalRecipe = hasInput ? furnace.quickCheck.getRecipeFor(recipeInput, level) : java.util.Optional.<RecipeHolder<SmeltingRecipe>>empty();
 
         if (furnace.litTime > 0 || (hasFuel && optionalRecipe.isPresent())) {
@@ -203,18 +201,15 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
                 SmeltingRecipe recipe = optionalRecipe.get().value();
                 ItemStack recipeResult = recipe.assemble(recipeInput);
 
-                // Check if the recipe output can safely merge into our output slot (Slot 2)
                 if (canSmelt(recipeResult, furnace.getItem(2), furnace.getMaxStackSize())) {
 
-                    // If furnace is not lit but has fuel, consume fuel to ignite it
                     if (furnace.litTime <= 0) {
-                        furnace.litTime = fuelStack.getBurnTime(null, level.fuelValues());
+                        furnace.litTime = furnace.getBurnTime(level, fuelStack);
                         furnace.litDuration = furnace.litTime;
 
                         if (furnace.litTime > 0) {
                             changed = true;
                             if (hasFuel) {
-                                // Safely shrink the fuel item or turn lava buckets into empty buckets
                                 Item item = fuelStack.getItem();
                                 fuelStack.shrink(1);
                                 if (fuelStack.isEmpty()) {
@@ -224,12 +219,10 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
                         }
                     }
 
-                    // If it's now successfully burning, progress the cook progress bar
                     if (furnace.litTime > 0 && state.getBlock() instanceof CustomFurnaceBlock furnaceBlock) {
                         furnace.cookingTotalTime = recipe.cookingTime();
                         furnace.cookingProgress = (int) Math.floor(Math.min(furnace.cookingProgress + furnaceBlock.getSmeltSpeed(), furnace.cookingTotalTime));
 
-                        // If cooking finishes, output the item
                         if (furnace.cookingProgress >= furnace.cookingTotalTime) {
                             furnace.cookingProgress = 0;
                             smeltItem(furnace, inputStack, furnace.getItem(2), recipeResult);
@@ -238,17 +231,15 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
                         }
                     }
                 } else {
-                    furnace.cookingProgress = 0; // Reset progress if output slot is completely blocked/full
+                    furnace.cookingProgress = 0;
                 }
             } else {
-                furnace.cookingProgress = 0; // Reset progress if input was suddenly removed
+                furnace.cookingProgress = 0;
             }
         } else if (furnace.litTime <= 0 && furnace.cookingProgress > 0) {
-            // Slowly decay cooking progress if out of fuel (just like vanilla behavior)
             furnace.cookingProgress = Mth.clamp(furnace.cookingProgress - 2, 0, furnace.cookingTotalTime);
         }
 
-        // 3. Update the visual blockstate if the furnace changes from active to inactive
         boolean isLit = furnace.litTime > 0;
         if (wasLit != isLit) {
             changed = true;
@@ -261,7 +252,14 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
         }
     }
 
-    // Helper: Verifies if the output slot can accommodate the crafted item
+    private int getBurnTime(ServerLevel level, ItemStack stack) {
+        return ResolvableInt.getFromItem(stack, DataComponents.COOKING_FUEL, CookingFuel::burnTime, getLootContext(level, stack), 0);
+    }
+
+    private LootContext getLootContext(ServerLevel level, ItemStack queriedStack) {
+        return (new LootContext.Builder((new LootParams.Builder(level)).withParameter(LootContextParams.BLOCK_STATE, this.getBlockState()).withParameter(LootContextParams.BLOCK_ENTITY, this).withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(this.getBlockPos())).withParameter(LootContextParams.CONTAINER, this).withOptionalParameter(NeoForgeLootContextParams.QUERIED_STACK, queriedStack.isEmpty() ? null : queriedStack).create(LootContextParamSets.CONTAINER_PROCESS))).create(Optional.empty());
+    }
+
     private static boolean canSmelt(ItemStack recipeOutput, ItemStack outputSlot, int maxStackSize) {
         if (recipeOutput.isEmpty()) return false;
         if (outputSlot.isEmpty()) return true;
@@ -270,7 +268,6 @@ public class CustomFurnaceBlockEntity extends BlockEntity implements WorldlyCont
         return resultingCount <= maxStackSize && resultingCount <= outputSlot.getMaxStackSize();
     }
 
-    // Helper: Deducts from input slot and places/merges the item into the output slot
     private static void smeltItem(CustomFurnaceBlockEntity furnace, ItemStack inputSlot, ItemStack outputSlot, ItemStack recipeOutput) {
         if (outputSlot.isEmpty()) {
             furnace.setItem(2, recipeOutput.copy());

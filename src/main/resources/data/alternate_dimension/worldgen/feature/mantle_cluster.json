@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:netherrack_replace_blobs",
+  "target": "alternate_dimension:rhyolite",
+  "state": "alternate_dimension:pyre_mantle",
+  "radius": 12
+}

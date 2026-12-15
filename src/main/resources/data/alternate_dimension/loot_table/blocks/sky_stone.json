@@ -8,9 +8,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:sky_stone",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -23,9 +23,9 @@
         {
           "type": "minecraft:empty",
           "weight": 9,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -34,9 +34,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:stardust",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]

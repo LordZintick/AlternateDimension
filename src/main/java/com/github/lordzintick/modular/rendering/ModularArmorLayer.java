@@ -77,8 +77,7 @@ public class ModularArmorLayer<S extends HumanoidRenderState, M extends Humanoid
                         OverlayTexture.NO_OVERLAY,
                         argbColor,
                         null,
-                        state.outlineColor,
-                        null
+                        state.outlineColor
                 );
 
                 poseStack.popPose();

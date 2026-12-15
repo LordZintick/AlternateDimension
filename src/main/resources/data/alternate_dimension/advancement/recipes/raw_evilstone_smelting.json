@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:raw_evilstone_smelting"
+        "recipes": "alternate_dimension:raw_evilstone_smelting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

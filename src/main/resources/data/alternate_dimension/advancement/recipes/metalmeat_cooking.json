@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:metalmeat_cooking"
+        "recipes": "alternate_dimension:metalmeat_cooking"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

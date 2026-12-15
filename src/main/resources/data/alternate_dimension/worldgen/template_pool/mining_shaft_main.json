@@ -1,5 +1,4 @@
 {
-  "name": "alternate_dimension:mining_shaft_main",
   "fallback": "alternate_dimension:mining_shaft_end",
   "elements": [
     {

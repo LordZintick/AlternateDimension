@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_sign_rot_3",
+  "textures": {
+    "all": "alternate_dimension:block/signs/candyfloss_sign",
+    "particle": "alternate_dimension:block/candyfloss_planks"
+  }
+}

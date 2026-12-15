@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "feature",
   "definition": {
     "skipPlacement": false,
@@ -7,6 +7,6 @@
     "restrictionBiomes": [
       "#mod:is_familiar_realm"
     ],
-    "featurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"feature_container\" deletable=\"false\" x=\"40\" y=\"40\"><value name=\"feature\"><block type=\"feature_simple_block\"><field name=\"schedule_tick\">FALSE</field><value name=\"block\"><block type=\"blockstate_selector\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"block\">CUSTOM:TheDirtBlock</field></block></value></block></value><next><block type=\"placement_fixed\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"1\"></mutation><field name=\"x0\">0</field><field name=\"y0\">128</field><field name=\"z0\">0</field></block></next></block></xml>"
+    "featurexml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><xml xmlns=\"https://developers.google.com/blockly/xml\"><block deletable=\"false\" type=\"feature_container\" x=\"40\" y=\"40\"><value name=\"feature\"><block type=\"feature_simple_block\"><field name=\"schedule_tick\">FALSE</field><value name=\"block\"><block type=\"blockstate_selector\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"/><field name=\"block\">CUSTOM:TheDirtBlock</field></block></value></block></value><next><block type=\"placement_fixed\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"1\"/><field name=\"x0\">0</field><field name=\"y0\">128</field><field name=\"z0\">0</field></block></next></block></xml>"
   }
 }

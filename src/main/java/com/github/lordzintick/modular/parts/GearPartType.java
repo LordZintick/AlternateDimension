@@ -8,6 +8,7 @@ import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.core.*;
 import net.minecraft.core.component.DataComponentPatch;
+import net.minecraft.core.registries.codec.RegistryCodecs;
 import net.minecraft.resources.Identifier;
 
 import java.util.List;
@@ -42,11 +43,11 @@ public record GearPartType(
             Codec.FLOAT.optionalFieldOf("power_factor", 1.0f).forGetter(GearPartType::powerFactor),
             NameAffix.CODEC.optionalFieldOf("name_affix").forGetter(GearPartType::nameAffix),
             Codec.STRING.listOf().optionalFieldOf("trait_descriptions", List.of()).forGetter(GearPartType::traitDescriptions),
-            RegistryCodecs.homogeneousList(AlternateDimensionModRegistries.MATERIAL_KEY)
+            RegistryCodecs.holderSet(AlternateDimensionModRegistries.MATERIAL_KEY)
                     .optionalFieldOf("materials_allowed", HolderSet.empty()).forGetter(GearPartType::materialsAllowed),
-            RegistryCodecs.homogeneousList(AlternateDimensionModRegistries.PART_TYPE_KEY)
+            RegistryCodecs.holderSet(AlternateDimensionModRegistries.PART_TYPE_KEY)
                     .optionalFieldOf("requires_any", HolderSet.empty()).forGetter(GearPartType::requiresAny),
-            RegistryCodecs.homogeneousList(AlternateDimensionModRegistries.PART_TYPE_KEY)
+            RegistryCodecs.holderSet(AlternateDimensionModRegistries.PART_TYPE_KEY)
                     .optionalFieldOf("incompatible_with", HolderSet.empty()).forGetter(GearPartType::incompatibleWith),
             BlueprintPattern.CODEC.optionalFieldOf("pattern").forGetter(GearPartType::pattern),
             DataComponentPatch.CODEC.optionalFieldOf("components", DataComponentPatch.EMPTY).forGetter(GearPartType::components),

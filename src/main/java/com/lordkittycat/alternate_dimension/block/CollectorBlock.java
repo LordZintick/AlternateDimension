@@ -27,9 +27,10 @@ import io.netty.buffer.Unpooled;
 
 import com.lordkittycat.alternate_dimension.world.inventory.CollectorGUIMenu;
 import com.lordkittycat.alternate_dimension.procedures.UpdateCollectorProcedure;
+import com.lordkittycat.alternate_dimension.init.AlternateDimensionModMenus;
 import com.lordkittycat.alternate_dimension.block.entity.CollectorBlockEntity;
 
-public class CollectorBlock extends Block implements EntityBlock {
+public class CollectorBlock extends Block implements EntityBlock, AlternateDimensionModMenus.BoundBlock {
 	public static final EnumProperty<Direction> FACING = DirectionalBlock.FACING;
 
 	public CollectorBlock(BlockBehaviour.Properties properties) {
@@ -95,6 +96,11 @@ public class CollectorBlock extends Block implements EntityBlock {
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return CollectorGUIMenu.class;
 	}
 
 	@Override

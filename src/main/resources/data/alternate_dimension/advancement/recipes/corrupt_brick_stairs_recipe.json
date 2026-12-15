@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:corrupt_brick_stairs_recipe"
+        "recipes": "alternate_dimension:corrupt_brick_stairs_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

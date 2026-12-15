@@ -42,7 +42,7 @@ public class ManaProviderBlock extends Block implements SimpleWaterloggedBlock, 
 	private final Function<BlockState, VoxelShape> shapes = this.makeShapes();
 
 	public ManaProviderBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.METAL).strength(1f, 0f).lightLevel(blockstate -> 1).requiresCorrectToolForDrops().noCollision().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.METAL).strength(1f, 0f).lightLevel(blockstate -> 1).requiresCorrectToolForDrops().noCollision().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(WATERLOGGED, false));
 	}
 

@@ -40,7 +40,7 @@ public class EquationiteRenderer extends MobRenderer<EquationiteEntity, LivingEn
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		EquationiteEntity entity = (EquationiteEntity) state.getRenderData(ENTITY_KEY);
+		EquationiteEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "equationite")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

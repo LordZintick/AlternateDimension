@@ -40,7 +40,7 @@ public class SporeSpreaderRenderer extends MobRenderer<SporeSpreaderEntity, Livi
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		SporeSpreaderEntity entity = (SporeSpreaderEntity) state.getRenderData(ENTITY_KEY);
+		SporeSpreaderEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "spore_spreader_texture")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

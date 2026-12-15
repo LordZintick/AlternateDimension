@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:floral_blend_recipe"
+        "recipes": "alternate_dimension:floral_blend_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

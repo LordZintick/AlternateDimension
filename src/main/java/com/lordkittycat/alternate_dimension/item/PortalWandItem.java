@@ -58,6 +58,7 @@ public class PortalWandItem extends Item {
 
 	@Override
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
+		ItemStack usedItemstack = itemstack.copy();
 		ItemStack retval = super.finishUsingItem(itemstack, world, entity);
 		FinishPortalWandEffectsProcedure.execute(world, entity.getX(), entity.getY(), entity.getZ(), entity);
 		return retval;

@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_hanging_sign_rot_0",
+  "textures": {
+    "all": "alternate_dimension:block/signs/hanging/solar_hanging_sign",
+    "particle": "alternate_dimension:block/solar_planks"
+  }
+}

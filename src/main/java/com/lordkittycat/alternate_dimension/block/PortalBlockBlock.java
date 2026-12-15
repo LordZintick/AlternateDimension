@@ -21,7 +21,7 @@ import com.lordkittycat.alternate_dimension.block.entity.PortalBlockBlockEntity;
 
 public class PortalBlockBlock extends Block implements EntityBlock {
 	public PortalBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.GLASS).strength(-1, 3600000).lightLevel(blockstate -> 15).postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true));
+		super(properties.sound(SoundType.GLASS).strength(-1, 3600000).lightLevel(blockstate -> 15).postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true));
 	}
 
 	@Override

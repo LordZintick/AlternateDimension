@@ -1,9 +1,10 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "tab",
   "definition": {
     "name": "Alternate Dimension Mobs",
-    "icon": "CUSTOM:CorruptedElf.spawn_egg",
-    "showSearch": false
+    "icon": "CUSTOM:Mimic.spawn_egg",
+    "showSearch": false,
+    "hideTitle": false
   }
 }

@@ -196,12 +196,9 @@ public class ComponentMerger {
             float combinedPower,
             boolean allowTierDenialRules
     ) {
-        for (var entry : patch.entrySet()) {
-            DataComponentType<?> type = entry.getKey();
-            Optional<?> valueOpt = entry.getValue();
-            if (valueOpt.isEmpty()) continue;
-
-            Object value = valueOpt.get();
+        for (var type : patch.keySet()) {
+            Object value = patch.getPatch(type);
+            if (value == null) return;
 
             if (type == DataComponents.TOOL && value instanceof Tool tool) {
                 for (Tool.Rule rule : tool.rules()) {

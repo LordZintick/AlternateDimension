@@ -8,8 +8,6 @@ import com.github.lordzintick.item.ranged.RangedItemComponent;
 import com.github.lordzintick.modular.blueprint.BlueprintDataComponent;
 import com.github.lordzintick.modular.parts.GearPartsComponent;
 import com.github.lordzintick.modular.repair_kit.RepairKitDataComponent;
-import com.github.lordzintick.world.WorldLinkComponent;
-import com.github.lordzintick.world.WorldModifier;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
 import com.mojang.serialization.Codec;
 import net.minecraft.core.component.DataComponentType;
@@ -43,12 +41,6 @@ public class AlternateDimensionModComponents {
 
     public static final Supplier<DataComponentType<BackpackInventoryComponent>> BACKPACK_INVENTORY = DATA_COMPONENTS.registerComponentType("backpack", builder ->
             builder.persistent(BackpackInventoryComponent.CODEC).networkSynchronized(BackpackInventoryComponent.STREAM_CODEC));
-
-    public static final Supplier<DataComponentType<WorldModifier>> WORLD_MODIFIER = DATA_COMPONENTS.registerComponentType("world_modifier", builder ->
-            builder.persistent(WorldModifier.CODEC).networkSynchronized(WorldModifier.STREAM_CODEC));
-
-    public static final Supplier<DataComponentType<WorldLinkComponent>> WORLD_LINK = DATA_COMPONENTS.registerComponentType("world_link", builder ->
-            builder.persistent(WorldLinkComponent.CODEC).networkSynchronized(WorldLinkComponent.STREAM_CODEC));
 
 
     public static final Supplier<DataComponentType<PhotosyntheticComponent>> PHOTOSYNTHETIC = DATA_COMPONENTS.registerComponentType("photosynthetic", builder ->

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:meteorite_dust_from_block"
+        "recipes": "alternate_dimension:meteorite_dust_from_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

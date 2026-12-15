@@ -33,7 +33,7 @@ public class MeteoroidRenderer extends MobRenderer<MeteoroidEntity, LivingEntity
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		MeteoroidEntity entity = (MeteoroidEntity) state.getRenderData(ENTITY_KEY);
+		MeteoroidEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "meteoroid_texture")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

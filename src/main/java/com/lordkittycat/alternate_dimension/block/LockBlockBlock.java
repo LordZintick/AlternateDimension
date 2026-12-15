@@ -19,7 +19,7 @@ import com.lordkittycat.alternate_dimension.procedures.UnlockWithNormalKeyProced
 
 public class LockBlockBlock extends Block {
 	public LockBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.METAL).strength(-1, 3600000).pushReaction(PushReaction.BLOCK));
+		super(properties.sound(SoundType.METAL).strength(-1, 3600000).pushReaction(PushReaction.IMMOVEABLE));
 	}
 
 	@Override

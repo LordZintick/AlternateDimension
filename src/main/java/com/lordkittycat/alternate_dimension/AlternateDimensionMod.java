@@ -48,7 +48,10 @@ import com.lordkittycat.alternate_dimension.network.AlternateDimensionModVariabl
 import com.lordkittycat.alternate_dimension.init.*;
 
 import com.github.lordzintick.item.CuriosCompat;
-import com.github.lordzintick.init.*;
+import com.github.lordzintick.init.AlternateDimensionModRecipeSerializers;
+import com.github.lordzintick.init.AlternateDimensionModComponents;
+import com.github.lordzintick.init.AlternateDimensionCustomMenus;
+import com.github.lordzintick.init.AlternateDimensionCustomEntities;
 
 @Mod("alternate_dimension")
 public class AlternateDimensionMod {
@@ -69,16 +72,11 @@ public class AlternateDimensionMod {
 		AlternateDimensionModVariables.ATTACHMENT_TYPES.register(modEventBus);
 		AlternateDimensionModMobEffects.REGISTRY.register(modEventBus);
 		AlternateDimensionModMenus.REGISTRY.register(modEventBus);
-		AlternateDimensionModFluids.REGISTRY.register(modEventBus);
-		AlternateDimensionModFluidTypes.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		AlternateDimensionModComponents.register(modEventBus);
 		AlternateDimensionCustomMenus.register(modEventBus);
 		AlternateDimensionCustomEntities.register(modEventBus);
-		AlternateDimensionModChunkGenerators.register(modEventBus);
 		AlternateDimensionModRecipeSerializers.register(modEventBus);
-		AlternateDimensionModWorldFeatures.register(modEventBus);
-		AlternateDimensionModWorldModifierPresets.register(modEventBus);
 		CuriosCompat.init(modEventBus);
 		// End of user code block mod init
 	}

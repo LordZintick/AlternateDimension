@@ -3,6 +3,7 @@ package com.github.lordzintick.item.ranged;
 import com.github.lordzintick.init.AlternateDimensionCustomEntities;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.damagesource.DamageSources;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
@@ -53,7 +54,8 @@ public class ItemProjectile extends ThrowableItemProjectile {
                         livingTarget.knockback(
                                 this.knockback * 0.5,
                                 -this.getDeltaMovement().x / horizontalSpeed,
-                                -this.getDeltaMovement().z / horizontalSpeed
+                                -this.getDeltaMovement().z / horizontalSpeed,
+                                serverLevel.damageSources().mobProjectile(target, owner == null ? null : (LivingEntity) owner), 0
                         );
                     }
                 }

@@ -28,7 +28,7 @@ import com.lordkittycat.alternate_dimension.procedures.CheckForCandyBlockProcedu
 
 public class CandyCanePatchBlock extends Block {
 	public CandyCanePatchBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.GRASS).instabreak().noCollision().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false).offsetType(Block.OffsetType.XZ));
+		super(properties.sound(SoundType.GRASS).instabreak().noCollision().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false).offsetType(Block.OffsetType.XZ));
 	}
 
 	@Override

@@ -19,7 +19,6 @@ import com.lordkittycat.alternate_dimension.jei_recipes.*;
 
 @JeiPlugin
 public class AlternateDimensionModJeiPlugin implements IModPlugin {
-	public static IRecipeType<ElementalInfuserRecipeTypeRecipe> ElementalInfuserRecipeType_Type = IRecipeType.create(ElementalInfuserRecipeTypeRecipeCategory.UID, ElementalInfuserRecipeTypeRecipe.class);
 	public static IRecipeType<FuserRecipeTypeRecipe> FuserRecipeType_Type = IRecipeType.create(FuserRecipeTypeRecipeCategory.UID, FuserRecipeTypeRecipe.class);
 	public static IRecipeType<PhotolithographicMicrofabricatorRecipeTypeRecipe> PhotolithographicMicrofabricatorRecipeType_Type = IRecipeType.create(PhotolithographicMicrofabricatorRecipeTypeRecipeCategory.UID,
 			PhotolithographicMicrofabricatorRecipeTypeRecipe.class);
@@ -34,7 +33,6 @@ public class AlternateDimensionModJeiPlugin implements IModPlugin {
 
 	@Override
 	public void registerCategories(IRecipeCategoryRegistration registration) {
-		registration.addRecipeCategories(new ElementalInfuserRecipeTypeRecipeCategory(registration.getJeiHelpers().getGuiHelper()));
 		registration.addRecipeCategories(new FuserRecipeTypeRecipeCategory(registration.getJeiHelpers().getGuiHelper()));
 		registration.addRecipeCategories(new PhotolithographicMicrofabricatorRecipeTypeRecipeCategory(registration.getJeiHelpers().getGuiHelper()));
 		registration.addRecipeCategories(new CompressorRecipeTypeRecipeCategory(registration.getJeiHelpers().getGuiHelper()));
@@ -44,8 +42,6 @@ public class AlternateDimensionModJeiPlugin implements IModPlugin {
 
 	@Override
 	public void registerRecipes(IRecipeRegistration registration) {
-		List<ElementalInfuserRecipeTypeRecipe> ElementalInfuserRecipeTypeRecipes = AlternateDimensionModRecipeTypes.recipes.byType(ElementalInfuserRecipeTypeRecipe.Type.INSTANCE).stream().map(RecipeHolder::value).collect(Collectors.toList());
-		registration.addRecipes(ElementalInfuserRecipeType_Type, ElementalInfuserRecipeTypeRecipes);
 		List<FuserRecipeTypeRecipe> FuserRecipeTypeRecipes = AlternateDimensionModRecipeTypes.recipes.byType(FuserRecipeTypeRecipe.Type.INSTANCE).stream().map(RecipeHolder::value).collect(Collectors.toList());
 		registration.addRecipes(FuserRecipeType_Type, FuserRecipeTypeRecipes);
 		List<PhotolithographicMicrofabricatorRecipeTypeRecipe> PhotolithographicMicrofabricatorRecipeTypeRecipes = AlternateDimensionModRecipeTypes.recipes.byType(PhotolithographicMicrofabricatorRecipeTypeRecipe.Type.INSTANCE).stream()
@@ -61,7 +57,6 @@ public class AlternateDimensionModJeiPlugin implements IModPlugin {
 
 	@Override
 	public void registerRecipeCatalysts(IRecipeCatalystRegistration registration) {
-		registration.addCraftingStations(ElementalInfuserRecipeType_Type, VanillaTypes.ITEM_STACK, List.of(new ItemStack(AlternateDimensionModBlocks.ELEMENTAL_INSCRIBER.get().asItem())));
 		registration.addCraftingStations(FuserRecipeType_Type, VanillaTypes.ITEM_STACK, List.of(new ItemStack(AlternateDimensionModBlocks.FUSER.get().asItem())));
 		registration.addCraftingStations(PhotolithographicMicrofabricatorRecipeType_Type, VanillaTypes.ITEM_STACK, List.of(new ItemStack(AlternateDimensionModBlocks.PHOTOLITHOGRAPHIC_MICROFABRICATOR.get().asItem())));
 		registration.addCraftingStations(CompressorRecipeType_Type, VanillaTypes.ITEM_STACK, List.of(new ItemStack(AlternateDimensionModBlocks.COMPRESSOR.get().asItem())));

@@ -4,8 +4,7 @@
   "workspacePanelSortAscending": true,
   "projectBrowserState": {
     "expandedPaths": [
-      "[, AlternateDimension]",
-      "[, AlternateDimension, Source (Gradle)]"
+      "[, AlternateDimension]"
     ]
   },
   "leftDockState": {
@@ -18,8 +17,9 @@
     "dockSizes": {}
   },
   "bottomDockState": {
+    "expandedDock": "console",
     "dockSizes": {
-      "console": 226,
+      "console": 233,
       "code_viewer": 300,
       "debugger": 300
     }

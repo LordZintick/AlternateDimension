@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:nuggets_to_aluminum"
+        "recipes": "alternate_dimension:nuggets_to_aluminum"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

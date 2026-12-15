@@ -40,7 +40,7 @@ public class MimicRenderer extends MobRenderer<MimicEntity, LivingEntityRenderSt
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		MimicEntity entity = (MimicEntity) state.getRenderData(ENTITY_KEY);
+		MimicEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "mimic")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

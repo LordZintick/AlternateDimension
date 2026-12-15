@@ -8,10 +8,10 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponentType;
+import net.minecraft.core.registries.codec.RegistryFixedCodec;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
-import net.minecraft.resources.RegistryFixedCodec;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
@@ -81,8 +81,8 @@ public record GearPartsComponent(Map<Holder<GearPartType>, GearPart> parts) {
     public void damagePartWithComponent(ItemStack stack, int amount, DataComponentType<?> type) {
         List<Holder<GearPartType>> partTypes = parts.keySet().stream().toList();
         Optional<Holder<GearPartType>> target = partTypes.stream()
-                .filter(h -> h.value().components().entrySet().stream()
-                        .anyMatch(e -> e.getKey() == type))
+                .filter(h -> h.value().components().keySet().stream()
+                        .anyMatch(d -> d == type))
                 .findFirst();
 
         target.ifPresent(partType -> {

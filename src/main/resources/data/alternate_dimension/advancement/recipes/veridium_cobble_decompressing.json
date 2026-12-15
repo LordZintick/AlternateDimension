@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:veridium_cobble_decompressing"
+        "recipes": "alternate_dimension:veridium_cobble_decompressing"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

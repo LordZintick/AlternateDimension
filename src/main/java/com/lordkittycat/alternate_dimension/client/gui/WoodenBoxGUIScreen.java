@@ -23,8 +23,8 @@ public class WoodenBoxGUIScreen extends AbstractContainerScreen<WoodenBoxGUIMenu
 	private boolean menuStateUpdateActive = false;
 	private static final Identifier BACKGROUND = Identifier.parse("alternate_dimension:textures/screens/wooden_box_gui.png");
 
-	public WoodenBoxGUIScreen(WoodenBoxGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 176, 165);
+	public WoodenBoxGUIScreen(WoodenBoxGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 176, 165);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

@@ -14,6 +14,7 @@ import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.WaterAvoidingRandomStrollGoal;
 import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.MeleeAttackGoal;
+import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.ai.goal.FloatGoal;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
@@ -33,7 +34,9 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.BlockPos;
 
-import com.github.lordzintick.entity.ai.SpawnBeetlesAbility;
+import java.util.EnumSet;
+
+import com.lordkittycat.alternate_dimension.procedures.SpawnBeetlesProcedure;
 
 public class BeetleQueenEntity extends Monster {
 	public static final EntityDataAccessor<String> TEXTURE = SynchedEntityData.defineId(BeetleQueenEntity.class, EntityDataSerializers.STRING);
@@ -73,12 +76,69 @@ public class BeetleQueenEntity extends Monster {
 				return this.isTimeToAttack() && this.mob.distanceToSqr(entity) < (this.mob.getBbWidth() * this.mob.getBbWidth() + entity.getBbWidth()) && this.mob.getSensing().hasLineOfSight(entity);
 			}
 		});
-		this.goalSelector.addGoal(1, new SpawnBeetlesAbility(this));
-		this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Player.class, false, false));
-		this.goalSelector.addGoal(3, new WaterAvoidingRandomStrollGoal(this, 0.8));
-		this.targetSelector.addGoal(4, new HurtByTargetGoal(this).setAlertOthers());
-		this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
-		this.goalSelector.addGoal(6, new FloatGoal(this));
+		this.goalSelector.addGoal(2, new Goal() {
+			{
+				this.setFlags(EnumSet.of(Goal.Flag.MOVE, Goal.Flag.LOOK));
+			}
+			private int cooldown = 0;
+
+			@Override
+			public boolean canUse() {
+				LivingEntity livingentity = BeetleQueenEntity.this.getTarget();
+				if (livingentity != null && livingentity.isAlive()) {
+					return true;
+				} else {
+					return false;
+				}
+			}
+
+			@Override
+			public boolean canContinueToUse() {
+				return BeetleQueenEntity.this.getTarget() != null && BeetleQueenEntity.this.getTarget().isAlive();
+			}
+
+			@Override
+			public void start() {
+				this.cooldown = 0;
+			}
+
+			@Override
+			public void stop() {
+				BeetleQueenEntity.this.getNavigation().stop();
+			}
+
+			@Override
+			public boolean requiresUpdateEveryTick() {
+				return true;
+			}
+
+			@Override
+			public void tick() {
+				LivingEntity entity = BeetleQueenEntity.this.getTarget();
+				boolean inRange = BeetleQueenEntity.this.distanceToSqr(entity) <= 256 && BeetleQueenEntity.this.getSensing().hasLineOfSight(entity);
+				BeetleQueenEntity.this.getLookControl().setLookAt(entity, 30, 30);
+				if (inRange) {
+					BeetleQueenEntity.this.getNavigation().stop();
+				} else {
+					BeetleQueenEntity.this.getNavigation().moveTo(entity, 1.2);
+				}
+				if (--this.cooldown <= 0 && inRange) {
+					this.cooldown = 60;
+					double x = entity.getX();
+					double y = entity.getY();
+					double z = entity.getZ();
+					Entity sourceentity = BeetleQueenEntity.this;
+					Level world = BeetleQueenEntity.this.level();
+
+					SpawnBeetlesProcedure.execute(world, x, y, z);
+				}
+			}
+		});
+		this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, Player.class, false, false));
+		this.goalSelector.addGoal(4, new WaterAvoidingRandomStrollGoal(this, 0.8));
+		this.targetSelector.addGoal(5, new HurtByTargetGoal(this).setAlertOthers());
+		this.goalSelector.addGoal(6, new RandomLookAroundGoal(this));
+		this.goalSelector.addGoal(7, new FloatGoal(this));
 	}
 
 	@Override

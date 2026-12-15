@@ -32,8 +32,6 @@ import com.lordkittycat.alternate_dimension.procedures.AlwaysProcedure;
 import com.lordkittycat.alternate_dimension.init.AlternateDimensionModEntities;
 import com.lordkittycat.alternate_dimension.client.model.animations.spore_spreaderAnimation;
 
-import com.github.lordzintick.entity.ai.SporeCloudAbility;
-
 public class SporeSpreaderEntity extends PathfinderMob {
 	public static final EntityDataAccessor<String> TEXTURE = SynchedEntityData.defineId(SporeSpreaderEntity.class, EntityDataSerializers.STRING);
 	public static final EntityDataAccessor<Integer> ANIM = SynchedEntityData.defineId(SporeSpreaderEntity.class, EntityDataSerializers.INT);
@@ -92,7 +90,6 @@ public class SporeSpreaderEntity extends PathfinderMob {
 				return this.isTimeToAttack() && this.mob.distanceToSqr(entity) < (this.mob.getBbWidth() * this.mob.getBbWidth() + entity.getBbWidth()) && this.mob.getSensing().hasLineOfSight(entity);
 			}
 		});
-		this.goalSelector.addGoal(2, new SporeCloudAbility(this));
 		this.goalSelector.addGoal(3, new RandomStrollGoal(this, 1));
 		this.targetSelector.addGoal(4, new HurtByTargetGoal(this).setAlertOthers());
 		this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
@@ -147,7 +144,8 @@ public class SporeSpreaderEntity extends PathfinderMob {
 
 	public static void init(RegisterSpawnPlacementsEvent event) {
 		event.register(AlternateDimensionModEntities.SPORE_SPREADER.get(), SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
-				(entityType, world, reason, pos, random) -> (world.getBlockState(pos.below()).is(BlockTags.ANIMALS_SPAWNABLE_ON) && world.getRawBrightness(pos, 0) > 8), RegisterSpawnPlacementsEvent.Operation.REPLACE);
+				(entityType, world, reason, pos, random) -> world.getBlockState(pos.below()).is(BlockTags.ANIMALS_SPAWNABLE_ON) && (EntitySpawnReason.ignoresLightRequirements(reason) || world.getRawBrightness(pos, 0) > 8),
+				RegisterSpawnPlacementsEvent.Operation.REPLACE);
 	}
 
 	public static AttributeSupplier.Builder createAttributes() {

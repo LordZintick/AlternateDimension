@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:string_from_hemp"
+        "recipes": "alternate_dimension:string_from_hemp"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

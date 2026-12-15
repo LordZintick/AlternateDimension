@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:metalmeat_blasting"
+        "recipes": "alternate_dimension:metalmeat_blasting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

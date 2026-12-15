@@ -24,9 +24,10 @@ import net.minecraft.core.BlockPos;
 import io.netty.buffer.Unpooled;
 
 import com.lordkittycat.alternate_dimension.world.inventory.WoodenBoxGUIMenu;
+import com.lordkittycat.alternate_dimension.init.AlternateDimensionModMenus;
 import com.lordkittycat.alternate_dimension.block.entity.ScorchedBoxBlockEntity;
 
-public class ScorchedBoxBlock extends Block implements EntityBlock {
+public class ScorchedBoxBlock extends Block implements EntityBlock, AlternateDimensionModMenus.BoundBlock {
 	public ScorchedBoxBlock(BlockBehaviour.Properties properties) {
 		super(properties.sound(SoundType.WOOD).strength(2f));
 	}
@@ -54,6 +55,11 @@ public class ScorchedBoxBlock extends Block implements EntityBlock {
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return WoodenBoxGUIMenu.class;
 	}
 
 	@Override

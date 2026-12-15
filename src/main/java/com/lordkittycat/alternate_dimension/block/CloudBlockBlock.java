@@ -15,7 +15,7 @@ import com.lordkittycat.alternate_dimension.procedures.NegateFallDamageProcedure
 
 public class CloudBlockBlock extends Block {
 	public CloudBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOL).strength(0.1f, 0f).speedFactor(1.2f).jumpFactor(1.5f).pushReaction(PushReaction.DESTROY));
+		super(properties.sound(SoundType.WOOL).strength(0.1f, 0f).speedFactor(1.2f).jumpFactor(1.5f).pushReaction(PushReaction.POPPED));
 	}
 
 	@Override

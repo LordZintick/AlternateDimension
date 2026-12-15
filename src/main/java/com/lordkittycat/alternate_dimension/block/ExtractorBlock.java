@@ -27,9 +27,10 @@ import io.netty.buffer.Unpooled;
 
 import com.lordkittycat.alternate_dimension.world.inventory.ExtractorGUIMenu;
 import com.lordkittycat.alternate_dimension.procedures.UpdateExtractorProcedure;
+import com.lordkittycat.alternate_dimension.init.AlternateDimensionModMenus;
 import com.lordkittycat.alternate_dimension.block.entity.ExtractorBlockEntity;
 
-public class ExtractorBlock extends Block implements EntityBlock {
+public class ExtractorBlock extends Block implements EntityBlock, AlternateDimensionModMenus.BoundBlock {
 	public static final EnumProperty<Direction> FACING = DirectionalBlock.FACING;
 
 	public ExtractorBlock(BlockBehaviour.Properties properties) {
@@ -95,6 +96,11 @@ public class ExtractorBlock extends Block implements EntityBlock {
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return ExtractorGUIMenu.class;
 	}
 
 	@Override

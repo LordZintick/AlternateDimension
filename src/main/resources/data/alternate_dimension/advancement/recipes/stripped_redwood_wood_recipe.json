@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:stripped_redwood_wood_recipe"
+        "recipes": "alternate_dimension:stripped_redwood_wood_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

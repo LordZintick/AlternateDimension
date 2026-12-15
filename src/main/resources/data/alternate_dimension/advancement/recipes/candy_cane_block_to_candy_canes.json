@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:candy_cane_block_to_candy_canes"
+        "recipes": "alternate_dimension:candy_cane_block_to_candy_canes"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

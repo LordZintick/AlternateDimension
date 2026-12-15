@@ -27,8 +27,8 @@ public class IncineratorGUIScreen extends AbstractContainerScreen<IncineratorGUI
 	private Button button_incinerate;
 	private static final Identifier BACKGROUND = Identifier.parse("alternate_dimension:textures/screens/incinerator_gui.png");
 
-	public IncineratorGUIScreen(IncineratorGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 176, 166);
+	public IncineratorGUIScreen(IncineratorGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 176, 166);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

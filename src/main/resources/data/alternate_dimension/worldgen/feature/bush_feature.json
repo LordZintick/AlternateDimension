@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block_pile",
+  "state_provider": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "alternate_dimension:bush_leaves",
+        "weight": 4
+      },
+      {
+        "data": "alternate_dimension:elderberry_leaves",
+        "weight": 1
+      }
+    ]
+  }
+}

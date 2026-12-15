@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:geode",
+  "blocks": {
+    "filling_provider": {
+      "id": "minecraft:cave_air"
+    },
+    "inner_layer_provider": {
+      "id": "alternate_dimension:cheese_block"
+    },
+    "alternate_inner_layer_provider": {
+      "id": "alternate_dimension:cheese_block"
+    },
+    "middle_layer_provider": {
+      "id": "minecraft:tuff"
+    },
+    "outer_layer_provider": {
+      "id": "minecraft:moss_block"
+    },
+    "inner_placements": [
+      "alternate_dimension:cheese_block"
+    ],
+    "cannot_replace": "#features_cannot_replace",
+    "invalid_blocks": "#geode_invalid_blocks"
+  },
+  "layers": {
+    "filling": 1.36,
+    "inner_layer": 1.76,
+    "middle_layer": 2.56,
+    "outer_layer": 3.36
+  },
+  "crack": {},
+  "invalid_blocks_threshold": 1,
+  "use_alternate_layer0_chance": 0.083
+}

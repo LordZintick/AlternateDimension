@@ -3,7 +3,6 @@
 */
 package com.lordkittycat.alternate_dimension.init;
 
-import net.neoforged.neoforge.transfer.fluid.BucketResourceHandler;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -17,6 +16,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.*;
 import net.minecraft.resources.Identifier;
+import net.minecraft.core.Direction;
 
 import java.util.function.Function;
 
@@ -42,9 +42,6 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> BREADSTICK;
 	public static final DeferredItem<Item> PASTA;
 	public static final DeferredItem<Item> COMPRESSED_BARK;
-	public static final DeferredItem<Item> PLUS;
-	public static final DeferredItem<Item> MATH_WORKBOOK;
-	public static final DeferredItem<Item> MINUS;
 	public static final DeferredItem<Item> CHEESE;
 	public static final DeferredItem<Item> CHEESE_SWORD;
 	public static final DeferredItem<Item> BEETLE_SHELL;
@@ -58,8 +55,6 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> CANDY_CANE_BLOCK;
 	public static final DeferredItem<Item> CANDY_CANE;
 	public static final DeferredItem<Item> WAFFLE_BLOCK;
-	public static final DeferredItem<Item> VARIABLE;
-	public static final DeferredItem<Item> FUNCTION_BLASTER;
 	public static final DeferredItem<Item> COOKIE_BLOCK;
 	public static final DeferredItem<Item> CHEESE_BLOCK;
 	public static final DeferredItem<Item> LIGHTNING_BOTTLE;
@@ -119,8 +114,6 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> HOME_BLOCK;
 	public static final DeferredItem<Item> CORRUPTED_ELF_SPAWN_EGG;
 	public static final DeferredItem<Item> BACKPACK;
-	public static final DeferredItem<Item> TERM;
-	public static final DeferredItem<Item> SIGMA_NOTATOR;
 	public static final DeferredItem<Item> EVILSTONE_BLOCK;
 	public static final DeferredItem<Item> MAGIC_DUST_BLOCK;
 	public static final DeferredItem<Item> EVILSTONE_PLATE;
@@ -293,7 +286,6 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> ICE_ESSENCE;
 	public static final DeferredItem<Item> VOID_ESSENCE;
 	public static final DeferredItem<Item> HALLOWED_ESSENCE;
-	public static final DeferredItem<Item> OMEGA_ESSENCE;
 	public static final DeferredItem<Item> ALUMINUM_GEAR;
 	public static final DeferredItem<Item> ALUMINUM_PLATE;
 	public static final DeferredItem<Item> VERIDIUM_TITANIUM_ORE;
@@ -422,10 +414,6 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> MYTHRIL_GEARBOX;
 	public static final DeferredItem<Item> TITANIUM_NUGGET;
 	public static final DeferredItem<Item> UMBERFLOWER;
-	public static final DeferredItem<Item> ELEMENTIUM_FRAGMENT;
-	public static final DeferredItem<Item> ELEMENTIUM_INGOT;
-	public static final DeferredItem<Item> ELEMENTAL_INSCRIBER;
-	public static final DeferredItem<Item> STARCALLER_SCEPTER;
 	public static final DeferredItem<Item> NIGHT_VISION_ARMOR_HELMET;
 	public static final DeferredItem<Item> BOTTLED_SUNLIGHT;
 	public static final DeferredItem<Item> BOTTLED_MOONLIGHT;
@@ -625,7 +613,6 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> COOKED_METALMEAT;
 	public static final DeferredItem<Item> DARKSTEEL_INGOT;
 	public static final DeferredItem<Item> MUSHROOM_SOIL;
-	public static final DeferredItem<Item> LIQUID_MYCELIUM_BUCKET;
 	public static final DeferredItem<Item> PURPLE_MUSHROOM_BLOCK;
 	public static final DeferredItem<Item> GREEN_MUSHROOM_BLOCK;
 	public static final DeferredItem<Item> YELLOW_MUSHROOM_BLOCK;
@@ -657,10 +644,6 @@ public class AlternateDimensionModItems {
 	public static final DeferredItem<Item> FLORAL_BLEND;
 	public static final DeferredItem<Item> EQUATIONITE_SPAWN_EGG;
 	public static final DeferredItem<Item> OMICRON;
-	public static final DeferredItem<Item> RIFT_FRAGMENT;
-	public static final DeferredItem<Item> RIFT_GENERATOR;
-	public static final DeferredItem<Item> SUBWORLD_LINK;
-	public static final DeferredItem<Item> DIMENSIONAL_SHARD;
 	public static final DeferredItem<Item> RHYOLITE;
 	public static final DeferredItem<Item> COBBOLITE;
 	public static final DeferredItem<Item> RHYOLITE_FURNACE;
@@ -676,9 +659,6 @@ public class AlternateDimensionModItems {
 		BREADSTICK = register("breadstick", BreadstickItem::new);
 		PASTA = register("pasta", PastaItem::new);
 		COMPRESSED_BARK = block(AlternateDimensionModBlocks.COMPRESSED_BARK);
-		PLUS = register("plus", PlusItem::new);
-		MATH_WORKBOOK = register("math_workbook", MathWorkbookItem::new);
-		MINUS = register("minus", MinusItem::new);
 		CHEESE = register("cheese", CheeseItem::new);
 		CHEESE_SWORD = register("cheese_sword", CheeseSwordItem::new);
 		BEETLE_SHELL = register("beetle_shell", BeetleShellItem::new);
@@ -692,8 +672,6 @@ public class AlternateDimensionModItems {
 		CANDY_CANE_BLOCK = block(AlternateDimensionModBlocks.CANDY_CANE_BLOCK);
 		CANDY_CANE = register("candy_cane", CandyCaneItem::new);
 		WAFFLE_BLOCK = block(AlternateDimensionModBlocks.WAFFLE_BLOCK);
-		VARIABLE = register("variable", VariableItem::new);
-		FUNCTION_BLASTER = register("function_blaster", FunctionBlasterItem::new);
 		COOKIE_BLOCK = block(AlternateDimensionModBlocks.COOKIE_BLOCK);
 		CHEESE_BLOCK = block(AlternateDimensionModBlocks.CHEESE_BLOCK);
 		LIGHTNING_BOTTLE = register("lightning_bottle", LightningBottleItem::new);
@@ -753,8 +731,6 @@ public class AlternateDimensionModItems {
 		HOME_BLOCK = block(AlternateDimensionModBlocks.HOME_BLOCK);
 		CORRUPTED_ELF_SPAWN_EGG = register("corrupted_elf_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(AlternateDimensionModEntities.CORRUPTED_ELF.get())));
 		BACKPACK = register("backpack", BackpackItem::new);
-		TERM = register("term", TermItem::new);
-		SIGMA_NOTATOR = register("sigma_notator", SigmaNotatorItem::new);
 		EVILSTONE_BLOCK = block(AlternateDimensionModBlocks.EVILSTONE_BLOCK);
 		MAGIC_DUST_BLOCK = block(AlternateDimensionModBlocks.MAGIC_DUST_BLOCK);
 		EVILSTONE_PLATE = register("evilstone_plate", EvilstonePlateItem::new);
@@ -927,7 +903,6 @@ public class AlternateDimensionModItems {
 		ICE_ESSENCE = register("ice_essence", IceEssenceItem::new);
 		VOID_ESSENCE = register("void_essence", VoidEssenceItem::new);
 		HALLOWED_ESSENCE = register("hallowed_essence", HallowedEssenceItem::new);
-		OMEGA_ESSENCE = register("omega_essence", OmegaEssenceItem::new);
 		ALUMINUM_GEAR = register("aluminum_gear", AluminumGearItem::new);
 		ALUMINUM_PLATE = register("aluminum_plate", AluminumPlateItem::new);
 		VERIDIUM_TITANIUM_ORE = block(AlternateDimensionModBlocks.VERIDIUM_TITANIUM_ORE);
@@ -1056,10 +1031,6 @@ public class AlternateDimensionModItems {
 		MYTHRIL_GEARBOX = register("mythril_gearbox", MythrilGearboxItem::new);
 		TITANIUM_NUGGET = register("titanium_nugget", TitaniumNuggetItem::new);
 		UMBERFLOWER = block(AlternateDimensionModBlocks.UMBERFLOWER);
-		ELEMENTIUM_FRAGMENT = register("elementium_fragment", ElementiumFragmentItem::new);
-		ELEMENTIUM_INGOT = register("elementium_ingot", ElementiumIngotItem::new);
-		ELEMENTAL_INSCRIBER = block(AlternateDimensionModBlocks.ELEMENTAL_INSCRIBER, new Item.Properties().rarity(Rarity.UNCOMMON).fireResistant());
-		STARCALLER_SCEPTER = register("starcaller_scepter", StarcallerScepterItem::new);
 		NIGHT_VISION_ARMOR_HELMET = register("night_vision_armor_helmet", NightVisionArmorItem.Helmet::new);
 		BOTTLED_SUNLIGHT = register("bottled_sunlight", BottledSunlightItem::new);
 		BOTTLED_MOONLIGHT = register("bottled_moonlight", BottledMoonlightItem::new);
@@ -1259,7 +1230,6 @@ public class AlternateDimensionModItems {
 		COOKED_METALMEAT = register("cooked_metalmeat", CookedMetalmeatItem::new);
 		DARKSTEEL_INGOT = register("darksteel_ingot", DarksteelIngotItem::new);
 		MUSHROOM_SOIL = block(AlternateDimensionModBlocks.MUSHROOM_SOIL);
-		LIQUID_MYCELIUM_BUCKET = register("liquid_mycelium_bucket", LiquidMyceliumItem::new);
 		PURPLE_MUSHROOM_BLOCK = block(AlternateDimensionModBlocks.PURPLE_MUSHROOM_BLOCK);
 		GREEN_MUSHROOM_BLOCK = block(AlternateDimensionModBlocks.GREEN_MUSHROOM_BLOCK);
 		YELLOW_MUSHROOM_BLOCK = block(AlternateDimensionModBlocks.YELLOW_MUSHROOM_BLOCK);
@@ -1291,10 +1261,6 @@ public class AlternateDimensionModItems {
 		FLORAL_BLEND = register("floral_blend", FloralBlendItem::new);
 		EQUATIONITE_SPAWN_EGG = register("equationite_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(AlternateDimensionModEntities.EQUATIONITE.get())));
 		OMICRON = register("omicron", OmicronItem::new);
-		RIFT_FRAGMENT = register("rift_fragment", RiftFragmentItem::new);
-		RIFT_GENERATOR = block(AlternateDimensionModBlocks.RIFT_GENERATOR);
-		SUBWORLD_LINK = register("subworld_link", SubworldLinkItem::new);
-		DIMENSIONAL_SHARD = register("dimensional_shard", DimensionalShardItem::new);
 		RHYOLITE = block(AlternateDimensionModBlocks.RHYOLITE);
 		COBBOLITE = block(AlternateDimensionModBlocks.COBBOLITE);
 		RHYOLITE_FURNACE = block(AlternateDimensionModBlocks.RHYOLITE_FURNACE);
@@ -1329,7 +1295,7 @@ public class AlternateDimensionModItems {
 	}
 
 	private static DeferredItem<Item> signBlock(DeferredHolder<Block, Block> block, DeferredHolder<Block, Block> wallBlock, Item.Properties properties) {
-		return REGISTRY.registerItem(block.getId().getPath(), prop -> new SignItem(block.get(), wallBlock.get(), prop), () -> properties);
+		return REGISTRY.registerItem(block.getId().getPath(), prop -> new StandingAndWallBlockItem(block.get(), wallBlock.get(), Direction.DOWN, prop), () -> properties);
 	}
 
 	private static DeferredItem<Item> hangingSignBlock(DeferredHolder<Block, Block> block, DeferredHolder<Block, Block> wallBlock) {
@@ -1350,7 +1316,6 @@ public class AlternateDimensionModItems {
 		event.registerItem(Capabilities.Item.ITEM, (stack, access) -> new HuntersPouchInventoryCapability(access), HUNTERS_POUCH.get());
 		event.registerItem(Capabilities.Item.ITEM, (stack, access) -> new FruitPouchInventoryCapability(access), FRUIT_POUCH.get());
 		event.registerItem(Capabilities.Item.ITEM, (stack, access) -> new ComboPouchInventoryCapability(access), COMBO_POUCH.get());
-		event.registerItem(Capabilities.Fluid.ITEM, (stack, access) -> new BucketResourceHandler(access), LIQUID_MYCELIUM_BUCKET.get());
 	}
 
 	@EventBusSubscriber(Dist.CLIENT)

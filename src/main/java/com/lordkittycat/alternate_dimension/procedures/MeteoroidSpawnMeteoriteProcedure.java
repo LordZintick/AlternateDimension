@@ -19,7 +19,7 @@ public class MeteoroidSpawnMeteoriteProcedure {
 		if (world instanceof Level _level && !_level.isClientSide())
 			_level.explode(null, x, (y + 2), z, 5, Level.ExplosionInteraction.MOB);
 		if (world instanceof ServerLevel _serverworld) {
-			StructureTemplate template = _serverworld.getStructureManager().getOrCreate(Identifier.fromNamespaceAndPath("alternate_dimension", "meteorite_nocrater"));
+			StructureTemplate template = _serverworld.getStructureTemplateManager().getOrCreate(Identifier.fromNamespaceAndPath("alternate_dimension", "meteorite_nocrater"));
 			if (template != null) {
 				template.placeInWorld(_serverworld, BlockPos.containing(x - 2, y - 2, z - 2), BlockPos.containing(x - 2, y - 2, z - 2),
 						new StructurePlaceSettings().setRotation(Rotation.getRandom(_serverworld.getRandom())).setMirror(Mirror.values()[_serverworld.getRandom().nextInt(2)]).setIgnoreEntities(false), _serverworld.getRandom(), 3);

@@ -40,7 +40,7 @@ public class AxiomorphRenderer extends MobRenderer<AxiomorphEntity, LivingEntity
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		AxiomorphEntity entity = (AxiomorphEntity) state.getRenderData(ENTITY_KEY);
+		AxiomorphEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "math_zombie")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

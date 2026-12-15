@@ -33,7 +33,7 @@ public class CorruptedElfRenderer extends MobRenderer<CorruptedElfEntity, Living
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		CorruptedElfEntity entity = (CorruptedElfEntity) state.getRenderData(ENTITY_KEY);
+		CorruptedElfEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "corrupted-elf")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

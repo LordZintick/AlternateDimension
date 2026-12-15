@@ -33,7 +33,7 @@ public class HallowedOneRenderer extends MobRenderer<HallowedOneEntity, LivingEn
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		HallowedOneEntity entity = (HallowedOneEntity) state.getRenderData(ENTITY_KEY);
+		HallowedOneEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "hallowed_one")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

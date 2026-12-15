@@ -39,7 +39,7 @@ public class IceSpiritRenderer extends MobRenderer<IceSpiritEntity, LivingEntity
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		IceSpiritEntity entity = (IceSpiritEntity) state.getRenderData(ENTITY_KEY);
+		IceSpiritEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "ice_spirit_new")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

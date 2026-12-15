@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:titanium_nugget_decompacting"
+        "recipes": "alternate_dimension:titanium_nugget_decompacting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

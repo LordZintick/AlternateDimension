@@ -22,8 +22,8 @@ public class HuntersPouchGUIScreen extends AbstractContainerScreen<HuntersPouchG
 	private boolean menuStateUpdateActive = false;
 	private static final Identifier BACKGROUND = Identifier.parse("alternate_dimension:textures/screens/hunters_pouch_gui.png");
 
-	public HuntersPouchGUIScreen(HuntersPouchGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 176, 143);
+	public HuntersPouchGUIScreen(HuntersPouchGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 176, 143);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

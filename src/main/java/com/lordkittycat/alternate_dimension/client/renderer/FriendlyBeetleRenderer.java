@@ -36,7 +36,7 @@ public class FriendlyBeetleRenderer extends MobRenderer<FriendlyBeetleEntity, Li
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		FriendlyBeetleEntity entity = (FriendlyBeetleEntity) state.getRenderData(ENTITY_KEY);
+		FriendlyBeetleEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "friendly_beetle")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

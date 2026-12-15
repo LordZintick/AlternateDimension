@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:pine_trapdoor_recipe"
+        "recipes": "alternate_dimension:pine_trapdoor_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

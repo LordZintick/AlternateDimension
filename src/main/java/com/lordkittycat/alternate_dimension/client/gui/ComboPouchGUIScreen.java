@@ -22,8 +22,8 @@ public class ComboPouchGUIScreen extends AbstractContainerScreen<ComboPouchGUIMe
 	private boolean menuStateUpdateActive = false;
 	private static final Identifier BACKGROUND = Identifier.parse("alternate_dimension:textures/screens/combo_pouch_gui.png");
 
-	public ComboPouchGUIScreen(ComboPouchGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 196, 180);
+	public ComboPouchGUIScreen(ComboPouchGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 196, 180);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

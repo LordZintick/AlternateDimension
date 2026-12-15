@@ -33,7 +33,7 @@ public class GreenGummyBearMobRenderer extends MobRenderer<GreenGummyBearMobEnti
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		GreenGummyBearMobEntity entity = (GreenGummyBearMobEntity) state.getRenderData(ENTITY_KEY);
+		GreenGummyBearMobEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "gummy_bear_texture_green")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

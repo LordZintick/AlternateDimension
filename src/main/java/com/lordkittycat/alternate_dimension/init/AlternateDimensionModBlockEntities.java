@@ -1,6 +1,6 @@
 /*
-*    MCreator note: This file will be REGENERATED on each build.
-*/
+ *    MCreator note: This file will be REGENERATED on each build.
+ */
 package com.lordkittycat.alternate_dimension.init;
 
 import net.neoforged.neoforge.transfer.item.WorldlyContainerWrapper;
@@ -19,8 +19,6 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import com.lordkittycat.alternate_dimension.block.entity.*;
 import com.lordkittycat.alternate_dimension.AlternateDimensionMod;
 
-import com.github.lordzintick.world.SubworldPortalBlockEntity;
-
 @EventBusSubscriber
 public class AlternateDimensionModBlockEntities {
 	public static final DeferredRegister<BlockEntityType<?>> REGISTRY = DeferredRegister.create(BuiltInRegistries.BLOCK_ENTITY_TYPE, AlternateDimensionMod.MODID);
@@ -28,7 +26,6 @@ public class AlternateDimensionModBlockEntities {
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ShaleFurnaceBlockEntity>> SHALE_FURNACE = register("shale_furnace", AlternateDimensionModBlocks.SHALE_FURNACE, ShaleFurnaceBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<MantleFurnaceBlockEntity>> MANTLE_FURNACE = register("mantle_furnace", AlternateDimensionModBlocks.MANTLE_FURNACE, MantleFurnaceBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<VeridiumFurnaceBlockEntity>> VERIDIUM_FURNACE = register("veridium_furnace", AlternateDimensionModBlocks.VERIDIUM_FURNACE, VeridiumFurnaceBlockEntity::new);
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ElementalInscriberBlockEntity>> ELEMENTAL_INSCRIBER = register("elemental_inscriber", AlternateDimensionModBlocks.ELEMENTAL_INSCRIBER, ElementalInscriberBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ScorchedBoxBlockEntity>> SCORCHED_BOX = register("scorched_box", AlternateDimensionModBlocks.SCORCHED_BOX, ScorchedBoxBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PineBoxBlockEntity>> PINE_BOX = register("pine_box", AlternateDimensionModBlocks.PINE_BOX, PineBoxBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<RedwoodBoxBlockEntity>> REDWOOD_BOX = register("redwood_box", AlternateDimensionModBlocks.REDWOOD_BOX, RedwoodBoxBlockEntity::new);
@@ -50,11 +47,9 @@ public class AlternateDimensionModBlockEntities {
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ShroomyBoxBlockEntity>> SHROOMY_BOX = register("shroomy_box", AlternateDimensionModBlocks.SHROOMY_BOX, ShroomyBoxBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ExtractorBlockEntity>> EXTRACTOR = register("extractor", AlternateDimensionModBlocks.EXTRACTOR, ExtractorBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FungalProcessorBlockEntity>> FUNGAL_PROCESSOR = register("fungal_processor", AlternateDimensionModBlocks.FUNGAL_PROCESSOR, FungalProcessorBlockEntity::new);
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<RiftGeneratorBlockEntity>> RIFT_GENERATOR = register("rift_generator", AlternateDimensionModBlocks.RIFT_GENERATOR, RiftGeneratorBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<RhyoliteFurnaceBlockEntity>> RHYOLITE_FURNACE = register("rhyolite_furnace", AlternateDimensionModBlocks.RHYOLITE_FURNACE, RhyoliteFurnaceBlockEntity::new);
-	// Start of user code block custom block entities
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SubworldPortalBlockEntity>> SUBWORLD_PORTAL = register("subworld_portal", AlternateDimensionModBlocks.SUBWORLD_PORTAL, SubworldPortalBlockEntity::new);
 
+	// Start of user code block custom block entities
 	// End of user code block custom block entities
 	private static <T extends BlockEntity> DeferredHolder<BlockEntityType<?>, BlockEntityType<T>> register(String registryname, DeferredHolder<Block, Block> block, BlockEntityType.BlockEntitySupplier<T> supplier) {
 		return REGISTRY.register(registryname, () -> new BlockEntityType(supplier, block.get()));
@@ -66,7 +61,6 @@ public class AlternateDimensionModBlockEntities {
 		event.registerBlockEntity(Capabilities.Item.BLOCK, SHALE_FURNACE.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, MANTLE_FURNACE.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, VERIDIUM_FURNACE.get(), WorldlyContainerWrapper::new);
-		event.registerBlockEntity(Capabilities.Item.BLOCK, ELEMENTAL_INSCRIBER.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, SCORCHED_BOX.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, PINE_BOX.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, REDWOOD_BOX.get(), WorldlyContainerWrapper::new);
@@ -93,7 +87,6 @@ public class AlternateDimensionModBlockEntities {
 		event.registerBlockEntity(Capabilities.Item.BLOCK, SHROOMY_BOX.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, EXTRACTOR.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, FUNGAL_PROCESSOR.get(), WorldlyContainerWrapper::new);
-		event.registerBlockEntity(Capabilities.Item.BLOCK, RIFT_GENERATOR.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, RHYOLITE_FURNACE.get(), WorldlyContainerWrapper::new);
 	}
 }

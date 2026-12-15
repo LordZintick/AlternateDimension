@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -545,10 +545,10 @@
     "onOpen": "HandleBoxInteraction",
     "onClosed": "CloseWoodenBox",
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 13,
-      "oy": 5,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

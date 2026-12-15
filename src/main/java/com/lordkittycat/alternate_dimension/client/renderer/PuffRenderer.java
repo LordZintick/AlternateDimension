@@ -42,7 +42,7 @@ public class PuffRenderer extends MobRenderer<PuffEntity, LivingEntityRenderStat
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		PuffEntity entity = (PuffEntity) state.getRenderData(ENTITY_KEY);
+		PuffEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "puff_texture")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

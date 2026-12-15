@@ -18,7 +18,7 @@ import com.lordkittycat.alternate_dimension.block.entity.ManaTankBlockEntity;
 
 public class ManaTankBlock extends Block implements EntityBlock {
 	public ManaTankBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.GLASS).strength(3f, 5f).lightLevel(blockstate -> 6).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true));
+		super(properties.sound(SoundType.GLASS).strength(3f, 5f).lightLevel(blockstate -> 6).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true));
 	}
 
 	@Override

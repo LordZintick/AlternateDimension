@@ -12,21 +12,18 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.network.ClientPacketDistributor;
-import org.lwjgl.glfw.GLFW;
 
 @EventBusSubscriber(modid = AlternateDimensionMod.MODID, value = Dist.CLIENT)
 public class JetpackKeybinds {
     public static final KeyMapping TOGGLE_ENGINE = new KeyMapping(
             "key.alternate_dimension.jetpack_engine",
-            InputConstants.Type.KEYSYM,
-            GLFW.GLFW_KEY_G,
+            InputConstants.KEY_G,
             KeyMapping.Category.MOVEMENT
     );
 
     public static final KeyMapping TOGGLE_HOVER = new KeyMapping(
             "key.alternate_dimension.jetpack_hover",
-            InputConstants.Type.KEYSYM,
-            GLFW.GLFW_KEY_H,
+            InputConstants.KEY_H,
             KeyMapping.Category.MOVEMENT
     );
 
@@ -39,7 +36,7 @@ public class JetpackKeybinds {
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.player == null || mc.screen != null) return;
+        if (mc.player == null) return;
 
         if (!mc.player.getItemBySlot(EquipmentSlot.CHEST).has(AlternateDimensionModComponents.JETPACK)) return;
 

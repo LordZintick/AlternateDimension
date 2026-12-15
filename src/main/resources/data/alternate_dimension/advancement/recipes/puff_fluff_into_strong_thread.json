@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:puff_fluff_into_strong_thread"
+        "recipes": "alternate_dimension:puff_fluff_into_strong_thread"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

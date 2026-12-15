@@ -140,7 +140,7 @@ public class ModularItem extends Item implements ICurioItem {
     }
 
     @Override
-    public <T extends LivingEntity> int damageItem(ItemStack stack, int amount, @Nullable T entity, Consumer<Item> onBroken) {
+    public <T extends LivingEntity> int damageItem(ItemStack stack, int amount, @Nullable T entity, Consumer<ItemStack> onBroken) {
         GearPartsComponent partsComp = stack.get(AlternateDimensionModComponents.GEAR_PARTS);
         if (partsComp != null) {
             partsComp.damageBy(stack, amount, entity);

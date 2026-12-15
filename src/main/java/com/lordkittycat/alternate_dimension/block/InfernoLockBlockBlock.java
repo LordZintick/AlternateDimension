@@ -19,7 +19,7 @@ import com.lordkittycat.alternate_dimension.procedures.UnlockWithInfernoKeyProce
 
 public class InfernoLockBlockBlock extends Block {
 	public InfernoLockBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.METAL).strength(-1, 3600000).pushReaction(PushReaction.BLOCK));
+		super(properties.sound(SoundType.METAL).strength(-1, 3600000).pushReaction(PushReaction.IMMOVEABLE));
 	}
 
 	@Override

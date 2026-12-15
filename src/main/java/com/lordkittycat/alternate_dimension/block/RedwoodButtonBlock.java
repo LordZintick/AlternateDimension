@@ -8,6 +8,6 @@ import net.minecraft.world.level.block.ButtonBlock;
 
 public class RedwoodButtonBlock extends ButtonBlock {
 	public RedwoodButtonBlock(BlockBehaviour.Properties properties) {
-		super(BlockSetType.OAK, 30, properties.sound(SoundType.WOOD).strength(0.5f).noCollision().pushReaction(PushReaction.DESTROY));
+		super(BlockSetType.OAK, 30, properties.sound(SoundType.WOOD).strength(0.5f).noCollision().pushReaction(PushReaction.POPPED));
 	}
 }

@@ -15,6 +15,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.util.RandomSource;
+import net.minecraft.util.Prediction;
 import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
@@ -63,7 +64,7 @@ public class PlayerTickProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(AlternateDimensionModItems.STARTER_BLUEPRINT_BUNDLE.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 			}
 			if (world instanceof ServerLevel _origLevel) {

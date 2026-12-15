@@ -1,5 +1,5 @@
 {
-  "name_key": "material.alternate_dimension.veridium",
+  "name_key": "item.alternate_dimension.veridium",
   "color": 208384,
   "durability_multiplier": 1.1,
   "power_factor": 1.5,
@@ -7,7 +7,7 @@
   "name_affix": {
     "position": "prefix",
     "priority": 30,
-    "translation_key": "material.alternate_dimension.veridium",
+    "translation_key": "item.alternate_dimension.veridium",
     "tint_with_material": true
   }
 }

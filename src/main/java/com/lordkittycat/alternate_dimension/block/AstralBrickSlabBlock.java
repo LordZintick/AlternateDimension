@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.SlabBlock;
 
 public class AstralBrickSlabBlock extends SlabBlock {
 	public AstralBrickSlabBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.TRIAL_SPAWNER).strength(2f, 10f).lightLevel(blockstate -> 6).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true));
+		super(properties.sound(SoundType.TRIAL_SPAWNER).strength(2f, 10f).lightLevel(blockstate -> 6).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true));
 	}
 }

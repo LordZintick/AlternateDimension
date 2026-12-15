@@ -1,9 +1,10 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "tab",
   "definition": {
     "name": "Alternate Dimension Materials",
-    "icon": "CUSTOM:ElementiumIngot",
-    "showSearch": false
+    "icon": "CUSTOM:Stardust",
+    "showSearch": false,
+    "hideTitle": false
   }
 }

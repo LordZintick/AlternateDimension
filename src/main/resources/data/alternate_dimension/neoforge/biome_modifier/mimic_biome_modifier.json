@@ -4,7 +4,6 @@
   "spawners": {
     "type": "alternate_dimension:mimic",
     "weight": 20,
-    "minCount": 1,
-    "maxCount": 1
+    "count": 1
   }
 }

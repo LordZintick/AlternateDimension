@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:instavator_upgrade_recipe"
+        "recipes": "alternate_dimension:instavator_upgrade_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

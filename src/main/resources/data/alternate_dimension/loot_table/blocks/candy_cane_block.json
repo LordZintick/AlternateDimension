@@ -8,10 +8,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:candy_cane",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 4
               }

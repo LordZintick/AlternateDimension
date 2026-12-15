@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:semi_wood_blocks_to_tool_rods"
+        "recipes": "alternate_dimension:semi_wood_blocks_to_tool_rods"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

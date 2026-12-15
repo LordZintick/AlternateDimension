@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:solar_hanging_sign_recipe"
+        "recipes": "alternate_dimension:solar_hanging_sign_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

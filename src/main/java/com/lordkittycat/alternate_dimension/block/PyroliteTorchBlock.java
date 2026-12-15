@@ -38,7 +38,7 @@ public class PyroliteTorchBlock extends Block implements SimpleWaterloggedBlock 
 	private final Function<BlockState, VoxelShape> shapes = this.makeShapes();
 
 	public PyroliteTorchBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOD).instabreak().lightLevel(blockstate -> 13).noCollision().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.WOOD).instabreak().lightLevel(blockstate -> 13).noCollision().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(WATERLOGGED, false));
 	}
 

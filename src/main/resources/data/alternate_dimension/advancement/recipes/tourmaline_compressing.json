@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:tourmaline_compressing"
+        "recipes": "alternate_dimension:tourmaline_compressing"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

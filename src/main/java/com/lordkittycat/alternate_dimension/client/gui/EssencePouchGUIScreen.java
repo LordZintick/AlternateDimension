@@ -22,8 +22,8 @@ public class EssencePouchGUIScreen extends AbstractContainerScreen<EssencePouchG
 	private boolean menuStateUpdateActive = false;
 	private static final Identifier BACKGROUND = Identifier.parse("alternate_dimension:textures/screens/essence_pouch_gui.png");
 
-	public EssencePouchGUIScreen(EssencePouchGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 196, 137);
+	public EssencePouchGUIScreen(EssencePouchGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 196, 137);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

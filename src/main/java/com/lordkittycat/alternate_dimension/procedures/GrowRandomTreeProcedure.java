@@ -17,24 +17,19 @@ public class GrowRandomTreeProcedure {
 		rand = Mth.nextDouble(RandomSource.create(), 0, 5);
 		if (rand <= 1) {
 			if (world instanceof ServerLevel _level)
-				_level.holderOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Identifier.parse("alternate_dimension:lush_forest_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(),
-						BlockPos.containing(x, y, z));
+				_level.holderOrThrow(ResourceKey.create(Registries.FEATURE, Identifier.parse("alternate_dimension:lush_forest_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(), BlockPos.containing(x, y, z));
 		} else if (rand <= 2) {
 			if (world instanceof ServerLevel _level)
-				_level.holderOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Identifier.parse("alternate_dimension:azure_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(),
-						BlockPos.containing(x, y, z));
+				_level.holderOrThrow(ResourceKey.create(Registries.FEATURE, Identifier.parse("alternate_dimension:azure_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(), BlockPos.containing(x, y, z));
 		} else if (rand <= 3) {
 			if (world instanceof ServerLevel _level)
-				_level.holderOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Identifier.parse("alternate_dimension:willow_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(),
-						BlockPos.containing(x, y, z));
+				_level.holderOrThrow(ResourceKey.create(Registries.FEATURE, Identifier.parse("alternate_dimension:willow_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(), BlockPos.containing(x, y, z));
 		} else if (rand <= 4) {
 			if (world instanceof ServerLevel _level)
-				_level.holderOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Identifier.parse("alternate_dimension:fruit_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(),
-						BlockPos.containing(x, y, z));
+				_level.holderOrThrow(ResourceKey.create(Registries.FEATURE, Identifier.parse("alternate_dimension:fruit_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(), BlockPos.containing(x, y, z));
 		} else if (rand <= 5) {
 			if (world instanceof ServerLevel _level)
-				_level.holderOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Identifier.parse("alternate_dimension:solar_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(),
-						BlockPos.containing(x, y, z));
+				_level.holderOrThrow(ResourceKey.create(Registries.FEATURE, Identifier.parse("alternate_dimension:solar_tree"))).value().place(_level, _level.getChunkSource().getGenerator(), _level.getRandom(), BlockPos.containing(x, y, z));
 		}
 	}
 }

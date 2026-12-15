@@ -39,7 +39,7 @@ public class PhosphorusTorchBlock extends Block implements SimpleWaterloggedBloc
 	private final Function<BlockState, VoxelShape> shapes = this.makeShapes();
 
 	public PhosphorusTorchBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOD).instabreak().lightLevel(blockstate -> 15).noCollision().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.WOOD).instabreak().lightLevel(blockstate -> 15).noCollision().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(WALL, false).setValue(WATERLOGGED, false));
 	}
 

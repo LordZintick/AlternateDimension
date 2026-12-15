@@ -20,6 +20,7 @@ import net.minecraft.client.resources.model.ResolvedModel;
 import net.minecraft.client.resources.model.cuboid.CuboidFace;
 import net.minecraft.client.resources.model.cuboid.FaceBakery;
 import net.minecraft.client.resources.model.geometry.BakedQuad;
+import net.minecraft.client.resources.model.geometry.ItemQuads;
 import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.client.resources.model.sprite.MaterialBaker;
 import net.minecraft.core.Direction;
@@ -44,10 +45,11 @@ public class ModularItemModel implements ItemModel {
     private final Matrix4fc transformation;
     private final ModelBaker modelBaker;
     private final MaterialBaker materialBaker;
+
     private record PartRenderSpec(Identifier maskTexture, List<Identifier> overlayTextures) {}
     private final Map<List<PartRenderSpec>, CachedMesh> meshCache = new ConcurrentHashMap<>();
 
-    private record CachedMesh(List<BakedQuad> quads, Vector3fc[] extents) {}
+    private record CachedMesh(ItemQuads quads, Vector3fc[] extents) {}
 
     public ModularItemModel(
             ModelRenderProperties standardProperties,
@@ -137,7 +139,7 @@ public class ModularItemModel implements ItemModel {
         activeProps.applyToLayer(layer, displayContext);
         layer.setLocalTransform(this.transformation);
         layer.setExtents(mesh::extents);
-        layer.prepareQuadList().addAll(mesh.quads());
+        layer.setQuads(mesh.quads());
     }
 
     private CachedMesh bakeLayeredMesh(List<PartRenderSpec> specs) {
@@ -162,11 +164,11 @@ public class ModularItemModel implements ItemModel {
 
             allQuads.add(FaceBakery.bakeQuad(
                     this.modelBaker, new Vector3f(0.0f, 0.0f, zFront), new Vector3f(16.0f, 16.0f, zFront),
-                    frontFace, maskMat, Direction.SOUTH, BlockModelRotation.IDENTITY, null, true, 0
+                    frontFace, maskMat, Direction.SOUTH, BlockModelRotation.IDENTITY, null, Direction.UP, 0
             ));
             allQuads.add(FaceBakery.bakeQuad(
                     this.modelBaker, new Vector3f(0.0f, 0.0f, zBack), new Vector3f(16.0f, 16.0f, zBack),
-                    backFace, maskMat, Direction.NORTH, BlockModelRotation.IDENTITY, null, true, 0
+                    backFace, maskMat, Direction.NORTH, BlockModelRotation.IDENTITY, null, Direction.UP, 0
             ));
 
             int width = maskContents.width();
@@ -187,16 +189,16 @@ public class ModularItemModel implements ItemModel {
                     CuboidFace edgeFace = new CuboidFace(null, baseTintIndex, "", pixelUV, Quadrant.R0);
 
                     if (py == 0 || maskContents.isTransparent(0, px, py - 1)) {
-                        allQuads.add(FaceBakery.bakeQuad(this.modelBaker, new Vector3f(x0, y1, zBack), new Vector3f(x1, y1, zFront), edgeFace, maskMat, Direction.UP, BlockModelRotation.IDENTITY, null, true, 0));
+                        allQuads.add(FaceBakery.bakeQuad(this.modelBaker, new Vector3f(x0, y1, zBack), new Vector3f(x1, y1, zFront), edgeFace, maskMat, Direction.UP, BlockModelRotation.IDENTITY, null, Direction.UP, 0));
                     }
                     if (py == height - 1 || maskContents.isTransparent(0, px, py + 1)) {
-                        allQuads.add(FaceBakery.bakeQuad(this.modelBaker, new Vector3f(x0, y0, zBack), new Vector3f(x1, y0, zFront), edgeFace, maskMat, Direction.DOWN, BlockModelRotation.IDENTITY, null, true, 0));
+                        allQuads.add(FaceBakery.bakeQuad(this.modelBaker, new Vector3f(x0, y0, zBack), new Vector3f(x1, y0, zFront), edgeFace, maskMat, Direction.DOWN, BlockModelRotation.IDENTITY, null, Direction.UP, 0));
                     }
                     if (px == 0 || maskContents.isTransparent(0, px - 1, py)) {
-                        allQuads.add(FaceBakery.bakeQuad(this.modelBaker, new Vector3f(x0, y0, zBack), new Vector3f(x0, y1, zFront), edgeFace, maskMat, Direction.WEST, BlockModelRotation.IDENTITY, null, true, 0));
+                        allQuads.add(FaceBakery.bakeQuad(this.modelBaker, new Vector3f(x0, y0, zBack), new Vector3f(x0, y1, zFront), edgeFace, maskMat, Direction.WEST, BlockModelRotation.IDENTITY, null, Direction.UP, 0));
                     }
                     if (px == width - 1 || maskContents.isTransparent(0, px + 1, py)) {
-                        allQuads.add(FaceBakery.bakeQuad(this.modelBaker, new Vector3f(x1, y0, zBack), new Vector3f(x1, y1, zFront), edgeFace, maskMat, Direction.EAST, BlockModelRotation.IDENTITY, null, true, 0));
+                        allQuads.add(FaceBakery.bakeQuad(this.modelBaker, new Vector3f(x1, y0, zBack), new Vector3f(x1, y1, zFront), edgeFace, maskMat, Direction.EAST, BlockModelRotation.IDENTITY, null, Direction.UP, 0));
                     }
                 }
             }
@@ -236,11 +238,11 @@ public class ModularItemModel implements ItemModel {
 
                         allQuads.add(FaceBakery.bakeQuad(
                                 this.modelBaker, new Vector3f(x0, y0, ovZFront), new Vector3f(x1, y1, ovZFront),
-                                ovFrontFace, ovMat, Direction.SOUTH, BlockModelRotation.IDENTITY, null, true, 0
+                                ovFrontFace, ovMat, Direction.SOUTH, BlockModelRotation.IDENTITY, null, Direction.UP, 0
                         ));
                         allQuads.add(FaceBakery.bakeQuad(
                                 this.modelBaker, new Vector3f(x0, y0, ovZBack), new Vector3f(x1, y1, ovZBack),
-                                ovBackFace, ovMat, Direction.NORTH, BlockModelRotation.IDENTITY, null, true, 0
+                                ovBackFace, ovMat, Direction.NORTH, BlockModelRotation.IDENTITY, null, Direction.UP, 0
                         ));
                     }
                 }
@@ -248,7 +250,7 @@ public class ModularItemModel implements ItemModel {
         }
 
         List<BakedQuad> immutableQuads = List.copyOf(allQuads);
-        return new CachedMesh(immutableQuads, CuboidItemModelWrapper.computeExtents(immutableQuads));
+        return new CachedMesh(ItemQuads.split(immutableQuads), CuboidItemModelWrapper.computeExtents(immutableQuads));
     }
 
     public record Unbaked() implements ItemModel.Unbaked {

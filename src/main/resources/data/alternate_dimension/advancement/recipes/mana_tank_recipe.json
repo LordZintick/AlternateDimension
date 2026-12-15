@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:mana_tank_recipe"
+        "recipes": "alternate_dimension:mana_tank_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

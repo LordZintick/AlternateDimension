@@ -46,8 +46,9 @@ public class CrudeBandageItem extends Item {
 
 	@Override
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
+		ItemStack usedItemstack = itemstack.copy();
 		ItemStack retval = super.finishUsingItem(itemstack, world, entity);
-		ApplyCrudeBandageEffectsProcedure.execute(world, entity.getX(), entity.getY(), entity.getZ(), entity, itemstack);
+		ApplyCrudeBandageEffectsProcedure.execute(world, entity.getX(), entity.getY(), entity.getZ(), entity, usedItemstack);
 		return retval;
 	}
 

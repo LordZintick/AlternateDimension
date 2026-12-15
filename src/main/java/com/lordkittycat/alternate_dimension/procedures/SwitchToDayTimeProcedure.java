@@ -7,6 +7,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.clock.WorldClock;
 import net.minecraft.world.clock.ServerClockManager;
+import net.minecraft.util.Prediction;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.Identifier;
@@ -29,7 +30,7 @@ public class SwitchToDayTimeProcedure {
 			if (entity instanceof Player _player) {
 				ItemStack _setstack = new ItemStack(AlternateDimensionModItems.BIG_BOTTLE.get()).copy();
 				_setstack.setCount(1);
-				_player.getInventory().placeItemBackInInventory(_setstack);
+				_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 			}
 			if (world instanceof ServerLevel _level) {
 				ServerClockManager _clockManager = _level.getServer().clockManager();

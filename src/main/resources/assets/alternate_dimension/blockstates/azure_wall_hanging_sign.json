@@ -1,7 +1,19 @@
 {
   "variants": {
-    "": {
-      "model": "alternate_dimension:block/azure_hanging_sign"
+    "facing=north": {
+      "model": "alternate_dimension:block/azure_wall_hanging_sign",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "alternate_dimension:block/azure_wall_hanging_sign",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "alternate_dimension:block/azure_wall_hanging_sign"
+    },
+    "facing=west": {
+      "model": "alternate_dimension:block/azure_wall_hanging_sign",
+      "y": 90
     }
   }
 }

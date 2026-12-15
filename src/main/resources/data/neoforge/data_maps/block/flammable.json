@@ -1,0 +1,376 @@
+{
+  "values": {
+    "alternate_dimension:dried_fruit": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "alternate_dimension:wild_bush": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:scorched_bush": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:bush_leaves": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "alternate_dimension:azure_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:azure_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_azure_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_azure_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:azure_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:azure_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "alternate_dimension:azure_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:azure_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:azure_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:azure_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:scorched_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:scorched_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_scorched_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_scorched_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:scorched_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:scorched_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:scorched_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:scorched_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:scorched_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:redwood_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:redwood_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_redwood_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_redwood_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:redwood_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:redwood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:redwood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:redwood_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:redwood_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:corn_plant": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:blue_mushroom": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:pine_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:pine_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_pine_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_pine_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:pine_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:pine_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "alternate_dimension:pine_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:pine_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:pine_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:pine_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:redwood_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "alternate_dimension:candybloom": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:tall_wild_bush": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:umberflower": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:greenwood_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:greenwood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:greenwood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:greenwood_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:greenwood_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:candyfloss_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:candyfloss_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:candyfloss_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:candyfloss_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:candyfloss_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:magisters_bloom": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:cheeseflower": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:willow_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:willow_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_willow_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_willow_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:willow_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:willow_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "alternate_dimension:willow_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:willow_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:willow_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:willow_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:brimwood_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:brimwood_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_brimwood_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_brimwood_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:brimwood_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:brimwood_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "alternate_dimension:brimwood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:brimwood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:brimwood_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:brimwood_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:solar_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:solar_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_solar_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:stripped_solar_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:solar_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:solar_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "alternate_dimension:solar_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:solar_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:solar_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:solar_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "alternate_dimension:purple_mushroom": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:green_mushroom": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "alternate_dimension:yellow_mushroom": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    }
+  }
+}

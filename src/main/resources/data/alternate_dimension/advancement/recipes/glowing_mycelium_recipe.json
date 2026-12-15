@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:glowing_mycelium_recipe"
+        "recipes": "alternate_dimension:glowing_mycelium_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

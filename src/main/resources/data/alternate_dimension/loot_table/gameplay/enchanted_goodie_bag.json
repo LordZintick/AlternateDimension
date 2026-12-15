@@ -3,6 +3,7 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 3,
         "max": 5
       },
@@ -11,9 +12,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:life_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -22,9 +23,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:fire_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -33,9 +34,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:candy_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -44,9 +45,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:ice_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -55,9 +56,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:void_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -66,9 +67,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:hallowed_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -77,9 +78,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:storm_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -88,9 +89,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:math_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -99,9 +100,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:ore_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -110,10 +111,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:magic_dust",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }

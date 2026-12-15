@@ -21,6 +21,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.Container;
+import net.minecraft.util.Prediction;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.BlockPos;
@@ -37,7 +38,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 	public final Map<String, Object> menuState = new HashMap<>() {
 		@Override
 		public Object put(String key, Object value) {
-			if (!this.containsKey(key) && this.size() >= 21)
+			if (!this.containsKey(key) && this.size() >= 19)
 				return null;
 			return super.put(key, value);
 		}
@@ -89,12 +90,17 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 			} else {
 				boundBlockEntity = this.world.getBlockEntity(pos);
 				if (boundBlockEntity instanceof BaseContainerBlockEntity baseContainerBlockEntity) {
-					this.internal = VanillaContainerWrapper.of(baseContainerBlockEntity);
-					this.bound = true;
+					if (this.world.getBlockState(pos).getBlock() instanceof AlternateDimensionModMenus.BoundBlock boundBlock && boundBlock.getBoundMenuClass() == EssencePouchGUIMenu.class) {
+						this.internal = VanillaContainerWrapper.of(baseContainerBlockEntity);
+						this.bound = true;
+					} else if (baseContainerBlockEntity.getContainerSize() > 19) {
+						this.internal = VanillaContainerWrapper.of(baseContainerBlockEntity);
+						this.bound = true;
+					}
 				}
 			}
 		}
-		this.customSlots.put(0, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 0, 6, 15) {
+		this.customSlots.put(0, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 0, 18, 15) {
 			private final int slot = 0;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -104,7 +110,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.FIRE_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(1, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 1, 6, 33) {
+		this.customSlots.put(1, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 1, 18, 33) {
 			private final int slot = 1;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -114,7 +120,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.FIRE_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(2, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 2, 24, 15) {
+		this.customSlots.put(2, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 2, 36, 15) {
 			private final int slot = 2;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -124,7 +130,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.LIFE_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(3, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 3, 24, 33) {
+		this.customSlots.put(3, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 3, 36, 33) {
 			private final int slot = 3;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -134,7 +140,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.LIFE_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(4, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 4, 42, 15) {
+		this.customSlots.put(4, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 4, 54, 15) {
 			private final int slot = 4;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -144,7 +150,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.ICE_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(5, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 5, 42, 33) {
+		this.customSlots.put(5, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 5, 54, 33) {
 			private final int slot = 5;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -154,7 +160,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.ICE_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(6, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 6, 60, 15) {
+		this.customSlots.put(6, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 6, 72, 15) {
 			private final int slot = 6;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -164,7 +170,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.CANDY_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(7, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 7, 60, 33) {
+		this.customSlots.put(7, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 7, 72, 33) {
 			private final int slot = 7;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -174,7 +180,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.CANDY_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(8, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 8, 78, 15) {
+		this.customSlots.put(8, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 8, 90, 15) {
 			private final int slot = 8;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -184,7 +190,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.HALLOWED_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(9, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 9, 78, 33) {
+		this.customSlots.put(9, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 9, 90, 33) {
 			private final int slot = 9;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -194,7 +200,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.HALLOWED_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(10, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 10, 96, 15) {
+		this.customSlots.put(10, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 10, 108, 15) {
 			private final int slot = 10;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -204,7 +210,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.VOID_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(11, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 11, 96, 33) {
+		this.customSlots.put(11, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 11, 108, 33) {
 			private final int slot = 11;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -214,27 +220,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.VOID_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(12, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 12, 174, 15) {
-			private final int slot = 12;
-			private int x = EssencePouchGUIMenu.this.x;
-			private int y = EssencePouchGUIMenu.this.y;
-
-			@Override
-			public boolean mayPlace(ItemStack stack) {
-				return AlternateDimensionModItems.OMEGA_ESSENCE.get() == stack.getItem();
-			}
-		}));
-		this.customSlots.put(13, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 13, 174, 33) {
-			private final int slot = 13;
-			private int x = EssencePouchGUIMenu.this.x;
-			private int y = EssencePouchGUIMenu.this.y;
-
-			@Override
-			public boolean mayPlace(ItemStack stack) {
-				return AlternateDimensionModItems.OMEGA_ESSENCE.get() == stack.getItem();
-			}
-		}));
-		this.customSlots.put(14, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 14, 114, 15) {
+		this.customSlots.put(14, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 14, 126, 15) {
 			private final int slot = 14;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -244,7 +230,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.MATH_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(15, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 15, 114, 33) {
+		this.customSlots.put(15, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 15, 126, 33) {
 			private final int slot = 15;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -254,7 +240,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.MATH_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(16, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 16, 132, 15) {
+		this.customSlots.put(16, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 16, 144, 15) {
 			private final int slot = 16;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -264,7 +250,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.ORE_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(17, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 17, 132, 33) {
+		this.customSlots.put(17, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 17, 144, 33) {
 			private final int slot = 17;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -274,7 +260,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.ORE_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(18, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 18, 150, 15) {
+		this.customSlots.put(18, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 18, 162, 15) {
 			private final int slot = 18;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -284,7 +270,7 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				return AlternateDimensionModItems.STORM_ESSENCE.get() == stack.getItem();
 			}
 		}));
-		this.customSlots.put(19, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 19, 150, 33) {
+		this.customSlots.put(19, this.addSlot(new ResourceHandlerSlot(internal, this::setItemInSlot, 19, 162, 33) {
 			private final int slot = 19;
 			private int x = EssencePouchGUIMenu.this.x;
 			private int y = EssencePouchGUIMenu.this.y;
@@ -337,16 +323,16 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 		if (slot != null && slot.hasItem()) {
 			ItemStack itemstack1 = slot.getItem();
 			itemstack = itemstack1.copy();
-			if (index < 20) {
-				if (!this.moveItemStackTo(itemstack1, 20, this.slots.size(), true))
+			if (index < 18) {
+				if (!this.moveItemStackTo(itemstack1, 18, this.slots.size(), true))
 					return ItemStack.EMPTY;
 				slot.onQuickCraft(itemstack1, itemstack);
-			} else if (!this.moveItemStackTo(itemstack1, 0, 20, false)) {
-				if (index < 20 + 27) {
-					if (!this.moveItemStackTo(itemstack1, 20 + 27, this.slots.size(), true))
+			} else if (!this.moveItemStackTo(itemstack1, 0, 18, false)) {
+				if (index < 18 + 27) {
+					if (!this.moveItemStackTo(itemstack1, 18 + 27, this.slots.size(), true))
 						return ItemStack.EMPTY;
 				} else {
-					if (!this.moveItemStackTo(itemstack1, 20, 20 + 27, false))
+					if (!this.moveItemStackTo(itemstack1, 18, 18 + 27, false))
 						return ItemStack.EMPTY;
 				}
 				return ItemStack.EMPTY;
@@ -381,12 +367,12 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 					if (totalStack <= maxStackSize) {
 						itemStack.setCount(0);
 						target.setCount(totalStack);
-						slot.set(target);
+						slot.setChanged();
 						anythingChanged = true;
 					} else if (target.getCount() < maxStackSize) {
 						itemStack.shrink(maxStackSize - target.getCount());
 						target.setCount(maxStackSize);
-						slot.set(target);
+						slot.setChanged();
 						anythingChanged = true;
 					}
 				}
@@ -404,12 +390,12 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 				destSlot = startSlot;
 			}
 			while (backwards ? destSlot >= startSlot : destSlot < endSlot) {
-				Slot slotx = this.slots.get(destSlot);
-				ItemStack targetx = slotx.getItem();
-				if (targetx.isEmpty() && slotx.mayPlace(itemStack)) {
-					int maxStackSize = slotx.getMaxStackSize(itemStack);
-					slotx.setByPlayer(itemStack.split(Math.min(itemStack.getCount(), maxStackSize)));
-					slotx.setChanged();
+				Slot slot = this.slots.get(destSlot);
+				ItemStack target = slot.getItem();
+				if (target.isEmpty() && slot.mayPlace(itemStack)) {
+					int maxStackSize = slot.getMaxStackSize(itemStack);
+					slot.setByPlayer(itemStack.split(Math.min(itemStack.getCount(), maxStackSize)));
+					slot.setChanged();
 					anythingChanged = true;
 					break;
 				}
@@ -429,12 +415,12 @@ public class EssencePouchGUIMenu extends AbstractContainerMenu implements Altern
 		if (!bound && playerIn instanceof ServerPlayer serverPlayer) {
 			if (!serverPlayer.isAlive() || serverPlayer.hasDisconnected()) {
 				for (int j = 0; j < internal.size(); ++j) {
-					playerIn.drop(ItemUtil.getStack(internal, j), false);
+					playerIn.drop(ItemUtil.getStack(internal, j), false, Prediction.SERVER_ONLY);
 					setItemInSlot(j, ItemResource.EMPTY, 0);
 				}
 			} else {
 				for (int i = 0; i < internal.size(); ++i) {
-					playerIn.getInventory().placeItemBackInInventory(ItemUtil.getStack(internal, i));
+					playerIn.getInventory().placeItemBackInInventory(ItemUtil.getStack(internal, i), Prediction.SERVER_ONLY);
 					setItemInSlot(i, ItemResource.EMPTY, 0);
 				}
 			}

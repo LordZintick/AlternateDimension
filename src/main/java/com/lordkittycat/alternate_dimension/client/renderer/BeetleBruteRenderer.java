@@ -36,7 +36,7 @@ public class BeetleBruteRenderer extends MobRenderer<BeetleBruteEntity, LivingEn
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		BeetleBruteEntity entity = (BeetleBruteEntity) state.getRenderData(ENTITY_KEY);
+		BeetleBruteEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "beetle")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

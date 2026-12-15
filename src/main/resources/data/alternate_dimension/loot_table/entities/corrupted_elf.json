@@ -4,6 +4,7 @@
     {
       "rolls": 1,
       "bonus_rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 1
       },
@@ -12,10 +13,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:magic_dust",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 3
               }
@@ -26,10 +28,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:raw_evilstone",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -40,10 +43,12 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 1
       },
       "bonus_rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 1
       },
@@ -52,10 +57,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:raw_quartz",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 5
               }
@@ -66,10 +72,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:evilstone_gem",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 3
               }
@@ -80,10 +87,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:aluminum_ingot",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -99,10 +107,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:weak_thread",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 4
               }
@@ -113,9 +122,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:strong_thread",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -124,6 +133,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 1
       },
@@ -132,14 +142,15 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:phosphorium_ingot",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 0,
                 "max": 2
               }
@@ -150,10 +161,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:phosphorus",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 6
               }
@@ -169,9 +181,9 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:halloween_quest_disc",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -179,9 +191,9 @@
         {
           "type": "minecraft:empty",
           "weight": 15,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -195,10 +207,11 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:void_essence",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }

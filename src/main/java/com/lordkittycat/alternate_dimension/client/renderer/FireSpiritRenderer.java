@@ -39,7 +39,7 @@ public class FireSpiritRenderer extends MobRenderer<FireSpiritEntity, LivingEnti
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		FireSpiritEntity entity = (FireSpiritEntity) state.getRenderData(ENTITY_KEY);
+		FireSpiritEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "fire_spirit_new")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

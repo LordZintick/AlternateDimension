@@ -40,7 +40,7 @@ public class ShroomiteRenderer extends MobRenderer<ShroomiteEntity, LivingEntity
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		ShroomiteEntity entity = (ShroomiteEntity) state.getRenderData(ENTITY_KEY);
+		ShroomiteEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "shroomite_texture")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

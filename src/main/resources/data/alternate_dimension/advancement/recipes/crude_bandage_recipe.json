@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:crude_bandage_recipe"
+        "recipes": "alternate_dimension:crude_bandage_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

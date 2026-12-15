@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:disk",
+  "radius": 8,
+  "half_height": 1,
+  "target": {
+    "type": "minecraft:solid"
+  },
+  "state_provider": {
+    "id": "alternate_dimension:salt_block"
+  }
+}

@@ -7,6 +7,6 @@ import net.minecraft.world.level.block.DoorBlock;
 
 public class PureDoorBlock extends DoorBlock {
 	public PureDoorBlock(BlockBehaviour.Properties properties) {
-		super(BlockSetType.STONE, properties.strength(3f).requiresCorrectToolForDrops().noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+		super(BlockSetType.STONE, properties.strength(3f).requiresCorrectToolForDrops().noOcclusion().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 	}
 }

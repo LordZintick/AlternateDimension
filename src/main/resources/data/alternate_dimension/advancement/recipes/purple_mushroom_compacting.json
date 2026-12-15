@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:purple_mushroom_compacting"
+        "recipes": "alternate_dimension:purple_mushroom_compacting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

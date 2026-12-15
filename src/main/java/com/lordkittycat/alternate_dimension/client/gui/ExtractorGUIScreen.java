@@ -25,8 +25,8 @@ public class ExtractorGUIScreen extends AbstractContainerScreen<ExtractorGUIMenu
 	private Checkbox is_blacklist;
 	private static final Identifier BACKGROUND = Identifier.parse("alternate_dimension:textures/screens/extractor_gui.png");
 
-	public ExtractorGUIScreen(ExtractorGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 176, 166);
+	public ExtractorGUIScreen(ExtractorGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 176, 166);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

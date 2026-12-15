@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "alternate_dimension:plant_fibers_from_mugrass"
+        "recipes": "alternate_dimension:plant_fibers_from_mugrass"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

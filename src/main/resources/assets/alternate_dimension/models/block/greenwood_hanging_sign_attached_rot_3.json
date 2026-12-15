@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_attached_hanging_sign_rot_3",
+  "textures": {
+    "all": "alternate_dimension:block/signs/hanging/greenwood_hanging_sign",
+    "particle": "alternate_dimension:block/greenwood_planks"
+  }
+}

@@ -39,7 +39,7 @@ public class CandySpiritRenderer extends MobRenderer<CandySpiritEntity, LivingEn
 
 	@Override
 	public Identifier getTextureLocation(LivingEntityRenderState state) {
-		CandySpiritEntity entity = (CandySpiritEntity) state.getRenderData(ENTITY_KEY);
+		CandySpiritEntity entity = state.getRenderData(ENTITY_KEY);
 		if (entity != null && entity.getTexture() != "candy_spirit_new")
 			return Identifier.parse("alternate_dimension:textures/entities/" + entity.getTexture() + ".png");
 		return entityTexture;

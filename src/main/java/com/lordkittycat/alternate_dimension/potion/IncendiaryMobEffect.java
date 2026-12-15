@@ -9,7 +9,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffectCategory;
-import net.minecraft.world.effect.InstantenousMobEffect;
+import net.minecraft.world.effect.InstantaneousMobEffect;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -20,14 +20,14 @@ import com.lordkittycat.alternate_dimension.procedures.ApplyFireFromAmplifierPro
 import com.lordkittycat.alternate_dimension.init.AlternateDimensionModMobEffects;
 
 @EventBusSubscriber
-public class IncendiaryMobEffect extends InstantenousMobEffect {
+public class IncendiaryMobEffect extends InstantaneousMobEffect {
 	public IncendiaryMobEffect() {
 		super(MobEffectCategory.HARMFUL, -1);
 		this.withSoundOnAdded(BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.firecharge.use")));
 	}
 
 	@Override
-	public void applyInstantenousEffect(ServerLevel level, Entity source, Entity indirectSource, LivingEntity entity, int amplifier, double health) {
+	public void applyInstantaneousEffect(ServerLevel level, Entity source, Entity indirectSource, LivingEntity entity, int amplifier, double health) {
 		ApplyFireFromAmplifierProcedure.execute(entity, amplifier);
 	}
 
@@ -40,7 +40,7 @@ public class IncendiaryMobEffect extends InstantenousMobEffect {
 			}
 
 			@Override
-			public boolean renderInventoryText(MobEffectInstance instance, AbstractContainerScreen<?> screen, GuiGraphicsExtractor guiGraphics, int x, int y, int blitOffset) {
+			public boolean extractInventoryText(MobEffectInstance instance, AbstractContainerScreen<?> screen, GuiGraphicsExtractor graphics, int x, int y, int canvasWidth, int color) {
 				return false;
 			}
 

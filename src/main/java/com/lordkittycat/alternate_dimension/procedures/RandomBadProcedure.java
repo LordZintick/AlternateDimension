@@ -4,7 +4,7 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.LightningBolt;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.util.RandomSource;
@@ -18,7 +18,7 @@ public class RandomBadProcedure {
 			return;
 		if (Mth.nextInt(RandomSource.create(), 0, 100) == 0) {
 			if (world instanceof ServerLevel _level) {
-				LightningBolt entityToSpawn = EntityType.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+				LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
 				entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(x, y, z)));;
 				_level.addFreshEntity(entityToSpawn);
 			}
@@ -33,7 +33,7 @@ public class RandomBadProcedure {
 		if (Mth.nextInt(RandomSource.create(), 0, 175) == 0) {
 			for (int _i1 = 0; _i1 < Mth.nextInt(RandomSource.create(), 3, 7); _i1++) {
 				if (world instanceof ServerLevel _level) {
-					Entity entityToSpawn = EntityType.ZOMBIE.spawn(_level, BlockPos.containing(x + Mth.nextInt(RandomSource.create(), -50, 50) / 10, y + 3, z + Mth.nextInt(RandomSource.create(), -50, 50) / 10), EntitySpawnReason.MOB_SUMMONED);
+					Entity entityToSpawn = EntityTypes.ZOMBIE.spawn(_level, BlockPos.containing(x + Mth.nextInt(RandomSource.create(), -50, 50) / 10, y + 3, z + Mth.nextInt(RandomSource.create(), -50, 50) / 10), EntitySpawnReason.MOB_SUMMONED);
 					if (entityToSpawn != null) {
 						entityToSpawn.setYRot(world.getRandom().nextFloat() * 360F);
 					}

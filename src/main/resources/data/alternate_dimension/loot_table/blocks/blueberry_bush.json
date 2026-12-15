@@ -4,6 +4,7 @@
     {
       "rolls": 1,
       "bonus_rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 1
       },
@@ -12,16 +13,17 @@
           "type": "minecraft:item",
           "name": "alternate_dimension:blueberry",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 8
               }
             },
             {
-              "function": "minecraft:apply_bonus",
+              "type": "minecraft:apply_bonus",
               "enchantment": "minecraft:fortune",
               "formula": "minecraft:ore_drops"
             }

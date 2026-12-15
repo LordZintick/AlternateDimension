@@ -18,7 +18,6 @@ public class AlternateDimensionModScreens {
 		event.register(AlternateDimensionModMenus.BACKPACK_GUI.get(), BackpackGUIScreen::new);
 		event.register(AlternateDimensionModMenus.CHEESY_BACKPACK_GUI.get(), CheesyBackpackGUIScreen::new);
 		event.register(AlternateDimensionModMenus.ENCHANTED_BACKPACK_GUI.get(), EnchantedBackpackGUIScreen::new);
-		event.register(AlternateDimensionModMenus.ELEMENTAL_INSCRIBER_GUI.get(), ElementalInscriberGUIScreen::new);
 		event.register(AlternateDimensionModMenus.WOODEN_BOX_GUI.get(), WoodenBoxGUIScreen::new);
 		event.register(AlternateDimensionModMenus.METAL_CRATE_GUI.get(), MetalCrateGUIScreen::new);
 		event.register(AlternateDimensionModMenus.ESSENCE_POUCH_GUI.get(), EssencePouchGUIScreen::new);
@@ -27,7 +26,6 @@ public class AlternateDimensionModScreens {
 		event.register(AlternateDimensionModMenus.EXTRACTOR_GUI.get(), ExtractorGUIScreen::new);
 		event.register(AlternateDimensionModMenus.COLLECTOR_GUI.get(), CollectorGUIScreen::new);
 		event.register(AlternateDimensionModMenus.COMBO_POUCH_GUI.get(), ComboPouchGUIScreen::new);
-		event.register(AlternateDimensionModMenus.RIFT_GENERATOR_GUI.get(), RiftGeneratorGUIScreen::new);
 	}
 
 	public interface ScreenAccessor {

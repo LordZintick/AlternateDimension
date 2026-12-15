@@ -27,6 +27,7 @@ public class ChickenParmesanItem extends Item {
 
 	@Override
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
+		ItemStack usedItemstack = itemstack.copy();
 		ItemStack retval = super.finishUsingItem(itemstack, world, entity);
 		ApplyRegenerationProcedure.execute(entity);
 		return retval;

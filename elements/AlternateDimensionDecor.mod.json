@@ -1,9 +1,10 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "tab",
   "definition": {
     "name": "Alternate Dimension Decor",
-    "icon": "CUSTOM:AstralBricks",
-    "showSearch": false
+    "icon": "CUSTOM:AstralBrickStairs",
+    "showSearch": false,
+    "hideTitle": false
   }
 }
