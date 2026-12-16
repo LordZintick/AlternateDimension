@@ -14,7 +14,9 @@
     }
   },
   "rightDockState": {
-    "dockSizes": {}
+    "dockSizes": {
+      "wingman": 360
+    }
   },
   "bottomDockState": {
     "expandedDock": "console",

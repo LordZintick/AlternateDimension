@@ -20,32 +20,32 @@ description="Adventure through a fantastical new world filled with new items to 
 # End of user code block custom mixins
 
 [[dependencies.alternate_dimension]]
-modId="neoforge"
-type="required"
-versionRange="[26.3.0.99,)"
-ordering="AFTER"
-side="BOTH"
+    modId="neoforge"
+    type="required"
+    versionRange="[26.3.0.99,)"
+    ordering="AFTER"
+    side="BOTH"
 
 [[dependencies.alternate_dimension]]
-modId="minecraft"
-type="required"
-versionRange="[26.3]"
-ordering="AFTER"
-side="BOTH"
+    modId="minecraft"
+    type="required"
+    versionRange="[26.3]"
+    ordering="AFTER"
+    side="BOTH"
 
 
 [[dependencies.alternate_dimension]]
-modId="curios_api"
-type="optional"
-versionRange="[0,)"
-ordering="NONE"
-side="BOTH"
+    modId="curios_api"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
 [[dependencies.alternate_dimension]]
-modId="jei"
-type="optional"
-versionRange="[0,)"
-ordering="NONE"
-side="BOTH"
+    modId="jei"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
 
 
 # Start of user code block dependencies configuration
