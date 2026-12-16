@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d63c5b1c-e49b-4b76-859e-577c435bcbf8" name="Changes" comment="Alternate Dimension 2.1.6 - Minecraft 26.3!&#10;&#10;- Migrated the whole codebase to 26.3. This took many, many changes and refactors of almost every file, along with the sad removal of the dynamic world system.&#10;- Changed many translations for gear materials.&#10;- More features will be added soon, this was just a port.&#10;- Various other minor fixes and changes.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mcreator/userSettings" beforeDir="false" afterPath="$PROJECT_DIR$/.mcreator/userSettings" afterDir="false" />
-    </list>
+    <list default="true" id="d63c5b1c-e49b-4b76-859e-577c435bcbf8" name="Changes" comment="Rebuilt the project after 2.1.6" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -86,23 +83,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0180227431357474" />
-      <entry key="MS500" value="1.8696734816023555" />
-      <entry key="S2" value="5.385762733815289" />
-      <entry key="S5" value="10.8201977850316" />
-      <entry key="S10" value="17.825806351797816" />
-      <entry key="S30" value="39.23731424328733" />
-      <entry key="S60" value="55.88511195814384" />
-      <entry key="M2" value="69.20440176915886" />
-      <entry key="M5" value="79.98215193784175" />
-      <entry key="M10" value="84.26258271271637" />
-      <entry key="M15" value="85.78645610093687" />
-      <entry key="M30" value="87.36444568039131" />
-      <entry key="H1" value="88.42425284161219" />
-      <entry key="H2" value="102.30190885292902" />
-      <entry key="H4" value="195.82687230168594" />
-      <entry key="D1" value="987.9063382812654" />
-      <entry key="W1" value="4844.0188322090435" />
+      <entry key="MS100" value="1.0975638853187637" />
+      <entry key="MS500" value="2.157922460612979" />
+      <entry key="S2" value="5.416577138012007" />
+      <entry key="S5" value="11.859946106990579" />
+      <entry key="S10" value="20.222999791336576" />
+      <entry key="S30" value="43.68939221976335" />
+      <entry key="S60" value="61.94020478504048" />
+      <entry key="M2" value="76.75996841622012" />
+      <entry key="M5" value="88.85097121060339" />
+      <entry key="M10" value="93.66648635487508" />
+      <entry key="M15" value="95.38181629206238" />
+      <entry key="M30" value="97.1583757592834" />
+      <entry key="H1" value="98.3199760048105" />
+      <entry key="H2" value="112.24199469696674" />
+      <entry key="H4" value="205.77075452688806" />
+      <entry key="D1" value="997.8600591749233" />
+      <entry key="W1" value="4853.986539724666" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -111,36 +108,36 @@
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
-      <entry key="S60" value="9.103072588849157E-171" />
-      <entry key="M2" value="2.947086121579771E-85" />
-      <entry key="M5" value="1.0372349749154991E-33" />
-      <entry key="M10" value="2.2977637077659246E-16" />
-      <entry key="M15" value="1.5228594813825806E-10" />
-      <entry key="M30" value="1.1970832780068926E-4" />
-      <entry key="H1" value="0.16357356547061408" />
-      <entry key="H2" value="8.450183901426865" />
-      <entry key="H4" value="67.80700643116944" />
-      <entry key="D1" value="748.328423155802" />
-      <entry key="W1" value="4281.238798169004" />
+      <entry key="S60" value="8.512032061551983E-171" />
+      <entry key="M2" value="2.8498070054013214E-85" />
+      <entry key="M5" value="1.0234018588542623E-33" />
+      <entry key="M10" value="2.28239018025003E-16" />
+      <entry key="M15" value="1.516059273396673E-10" />
+      <entry key="M30" value="1.1944075474790095E-4" />
+      <entry key="H1" value="0.1633906527024434" />
+      <entry key="H2" value="8.445457957894615" />
+      <entry key="H4" value="67.78804253022639" />
+      <entry key="D1" value="748.2935376750861" />
+      <entry key="W1" value="4281.210285848757" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8274325766682916" />
-      <entry key="MS500" value="1.7677183489885067" />
-      <entry key="S2" value="5.321861549875573" />
-      <entry key="S5" value="10.774883192077027" />
-      <entry key="S10" value="17.787966050884208" />
-      <entry key="S30" value="39.20695548362235" />
-      <entry key="S60" value="55.863169796767394" />
-      <entry key="M2" value="69.19077457185506" />
-      <entry key="M5" value="79.97585960976559" />
-      <entry key="M10" value="84.25927266577037" />
-      <entry key="M15" value="85.78421085481749" />
-      <entry key="M30" value="87.36342276617896" />
-      <entry key="H1" value="88.58716601257306" />
-      <entry key="H2" value="110.74989227336562" />
-      <entry key="H4" value="263.6265130806387" />
-      <entry key="D1" value="1736.220412981919" />
-      <entry key="W1" value="9125.244430540219" />
+      <entry key="MS100" value="1.0523294484418897" />
+      <entry key="MS500" value="2.138843731178754" />
+      <entry key="S2" value="5.395673428432103" />
+      <entry key="S5" value="11.831671113358006" />
+      <entry key="S10" value="20.192827059300907" />
+      <entry key="S30" value="43.66097822052535" />
+      <entry key="S60" value="61.91871822743411" />
+      <entry key="M2" value="76.74629761577788" />
+      <entry key="M5" value="88.84456325668023" />
+      <entry key="M10" value="93.66309831609945" />
+      <entry key="M15" value="95.37951423144128" />
+      <entry key="M30" value="97.1573216703566" />
+      <entry key="H1" value="98.4826902606663" />
+      <entry key="H2" value="120.68524503157046" />
+      <entry key="H4" value="273.55142927776035" />
+      <entry key="D1" value="1746.1392483658121" />
+      <entry key="W1" value="9135.183625723797" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -427,7 +424,6 @@
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="CHECK_NEW_TODO" value="false" />
-    <MESSAGE value="- Added the Spore Spreader mob and Shroomy Infection effect.&#10;- Made rings dynamic rather than hardcoded and made a dynamic data component/recipe manager for them.&#10;- Fixed the spawning of many mobs and the Ability goals.&#10;- Various other minor fixes and changes." />
     <MESSAGE value="- Refactored workspace to 2026.2 and Minecraft Neoforge 26.1.2.&#10;- Added many zombie variants.&#10;- Added the Blood Moon and support for other world events.&#10;- Other various minor fixes and changes." />
     <MESSAGE value="- Added many new materials and items, including Mana Stones, Mana Crystals, and tech components like Mana Coils and Circuits, importers, exporters, and drivetrain belts.&#10;- Completely deleted the old machine system and reimplemented a new, better, more user- and automation-friendly system based around &quot;mana.&quot;&#10;- Added two new structures to partly replace the deleted Pasta Mall.&#10;- Removed the Hexagem Complex and derivatives.&#10;- Made the recipes for the high-tier math weapons harder to get, requiring Aluminum and/or Mana Stones&#10;- Added physical blocks for Lemons and Limes, and made them and the Pear growth generate on Lush Forest trees and a new Fruit tree in the Fruity Gardens&#10;- Half-implemented the Blue Moon event - no special moon texture yet, but blue fog.&#10;- Buffed the portal wand recipe.&#10;- Added four new gems with their own gem blocks&#10;- Added the Iron Giant boss.&#10;- Added the Crude Salve and Crude Bandage&#10;- Added flesh drops for all the new zombie variants&#10;- Added two new flowers: the Cheeseflower and Magister's Bloom&#10;- Added Evilstone and Holystone tools, which give damage buffs to Hallowed and Void mobs, respectively.&#10;- Added three new spider variants: the Hydra, Venomous, and Incendiary spiders, each with their own special abilities.&#10;- Added the wooden club and a simple upgrade using venom glands, another new item.&#10;- Finally implemented a graphite rod recipe.&#10;- Added a Gem ore that drops a random gem, rather than the geodes (which were deleted)&#10;- Finally added a use for corn: Popcorn!&#10;- Many, many, many other minor fixes and changes." />
     <MESSAGE value="- Fixed a significant bug with gravestones and death.&#10;- Made some minor changes to creative tab icons.&#10;- Removed the choice for vanilla - AltDim mode is now the only mode." />
@@ -452,7 +448,8 @@
     <MESSAGE value="Alternate Dimension 2.1.3a1 - Ranged Weapons and Dynamic Worlds&#10;&#10;- Added the Formula and Variable gear part types, as math ranged weapons that support the modular gear system, along with a gear archetype to allow them to be used.&#10;- Added a RangedItemComponent data component.&#10;- Fixed The Almighty Dirt Block duplication bug.&#10;- Added the Equationite as a ranged version of the Axiomorph.&#10;- Begun work on a dynamic world system similar to that in 25w14craftmine, thus Infiniverse is added as a JiJ dependency.&#10;- Various other minor fixes and changes." />
     <MESSAGE value="Alternate Dimension 2.1.4 - The Final 26.1.2 release.&#10;&#10;- Finished implementing subworlds and added some basic features.&#10;- Added basic support for tool tiers.&#10;- The final release for 26.1.2 - I am migrating to MCreator 2026.3 and NeoForge for Minecraft 26.3 in a new branch, which will be actively maintained for a while. The dynamic world system sadly has to be scrapped." />
     <MESSAGE value="Alternate Dimension 2.1.6 - Minecraft 26.3!&#10;&#10;- Migrated the whole codebase to 26.3. This took many, many changes and refactors of almost every file, along with the sad removal of the dynamic world system.&#10;- Changed many translations for gear materials.&#10;- More features will be added soon, this was just a port.&#10;- Various other minor fixes and changes." />
-    <option name="LAST_COMMIT_MESSAGE" value="Alternate Dimension 2.1.6 - Minecraft 26.3!&#10;&#10;- Migrated the whole codebase to 26.3. This took many, many changes and refactors of almost every file, along with the sad removal of the dynamic world system.&#10;- Changed many translations for gear materials.&#10;- More features will be added soon, this was just a port.&#10;- Various other minor fixes and changes." />
+    <MESSAGE value="Rebuilt the project after 2.1.6" />
+    <option name="LAST_COMMIT_MESSAGE" value="Rebuilt the project after 2.1.6" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

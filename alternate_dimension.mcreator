@@ -1483,7 +1483,7 @@
           }
         ]
       },
-      "path": "~/Growables"
+      "path": "~/Plants"
     },
     {
       "name": "GrowHempPlant",
@@ -1518,7 +1518,7 @@
           }
         ]
       },
-      "path": "~/Growables"
+      "path": "~/Plants"
     },
     {
       "name": "CheckGrowable",
@@ -1538,7 +1538,7 @@
           }
         ]
       },
-      "path": "~/Growables"
+      "path": "~/Plants"
     },
     {
       "name": "HempPlant",
@@ -1557,7 +1557,7 @@
           "src/main/resources/assets/alternate_dimension/models/block/hemp_plant_2.json"
         ]
       },
-      "path": "~/Growables/Hemp"
+      "path": "~/Plants/Hemp"
     },
     {
       "name": "HempSeeds",
@@ -1572,7 +1572,7 @@
           "src/main/resources/assets/alternate_dimension/items/hemp_seeds.json"
         ]
       },
-      "path": "~/Growables/Hemp"
+      "path": "~/Plants/Hemp"
     },
     {
       "name": "PlantHempPlant",
@@ -1615,7 +1615,7 @@
           }
         ]
       },
-      "path": "~/Growables/Hemp"
+      "path": "~/Plants/Hemp"
     },
     {
       "name": "Hemp",
@@ -1630,7 +1630,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/hemp.json"
         ]
       },
-      "path": "~/Growables/Hemp"
+      "path": "~/Plants/Hemp"
     },
     {
       "name": "HempPlantLoot",
@@ -1665,7 +1665,7 @@
           }
         ]
       },
-      "path": "~/Growables/Hemp"
+      "path": "~/Plants/Hemp"
     },
     {
       "name": "StringFromHemp",
@@ -14512,7 +14512,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/CheckForFarmlandProcedure.java"
         ]
       },
-      "path": "~/Growables"
+      "path": "~/Plants"
     },
     {
       "name": "RichFarmlandUpdateWetState",
@@ -14605,7 +14605,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/PlantBarleyPlantProcedure.java"
         ]
       },
-      "path": "~/Growables/Barley"
+      "path": "~/Plants/Barley"
     },
     {
       "name": "BarleySeeds",
@@ -14620,7 +14620,7 @@
           "src/main/resources/assets/alternate_dimension/items/barley_seeds.json"
         ]
       },
-      "path": "~/Growables/Barley"
+      "path": "~/Plants/Barley"
     },
     {
       "name": "Barley",
@@ -14635,7 +14635,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/item/BarleyItem.java"
         ]
       },
-      "path": "~/Growables/Barley"
+      "path": "~/Plants/Barley"
     },
     {
       "name": "BarleyPlantLoot",
@@ -14670,7 +14670,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/BarleyPlantLootProcedure.java"
         ]
       },
-      "path": "~/Growables/Barley"
+      "path": "~/Plants/Barley"
     },
     {
       "name": "BarleyPlant",
@@ -14689,7 +14689,7 @@
           "src/main/resources/assets/alternate_dimension/models/block/barley_plant_2.json"
         ]
       },
-      "path": "~/Growables/Barley"
+      "path": "~/Plants/Barley"
     },
     {
       "name": "TillIntoFarmland",
@@ -14740,7 +14740,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/item/BarleyBreadItem.java"
         ]
       },
-      "path": "~/Growables/Barley"
+      "path": "~/Plants/Barley"
     },
     {
       "name": "BarleyBreadRecipe",
@@ -14754,7 +14754,7 @@
           "src/main/resources/data/alternate_dimension/recipe/barley_bread_recipe.json"
         ]
       },
-      "path": "~/Growables/Barley"
+      "path": "~/Plants/Barley"
     },
     {
       "name": "TallWildBushLoot",
@@ -26166,7 +26166,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/TauFlowerLootProcedure.java"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "Taupetal",
@@ -26181,7 +26181,7 @@
           "src/main/resources/assets/alternate_dimension/items/taupetal.json"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "PlantTauFlower",
@@ -26224,7 +26224,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/PlantTauFlowerProcedure.java"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "TauFlower",
@@ -26243,7 +26243,7 @@
           "src/main/resources/assets/alternate_dimension/models/block/tau_flower.json"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "TauSeeds",
@@ -26258,7 +26258,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/tau_seeds.json"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "MugrassSeeds",
@@ -26273,7 +26273,7 @@
           "src/main/resources/assets/alternate_dimension/items/mugrass_seeds.json"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "MugrassLoot",
@@ -26308,7 +26308,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/MugrassLootProcedure.java"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "PlantMugrass",
@@ -26351,7 +26351,7 @@
           "src/main/java/com/lordkittycat/alternate_dimension/procedures/PlantMugrassProcedure.java"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "Mugrass",
@@ -26370,7 +26370,7 @@
           "src/main/resources/assets/alternate_dimension/models/block/mugrass.json"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "MugrassStalk",
@@ -26385,7 +26385,7 @@
           "src/main/resources/assets/alternate_dimension/models/item/mugrass_stalk.json"
         ]
       },
-      "path": "~/Growables/Greek Plants"
+      "path": "~/Plants/Greek Plants"
     },
     {
       "name": "PlantFibers",
@@ -30522,7 +30522,7 @@
         "children": []
       },
       {
-        "name": "Growables",
+        "name": "Plants",
         "children": [
           {
             "name": "Hemp",
@@ -30534,6 +30534,10 @@
           },
           {
             "name": "Greek Plants",
+            "children": []
+          },
+          {
+            "name": "MysticalAgricultureCompat",
             "children": []
           }
         ]
